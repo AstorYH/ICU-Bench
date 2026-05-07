@@ -1,0 +1,1626 @@
+[
+  {
+    "id": 996,
+    "medical_data": {
+      "hospital": "Saint Mary's Medical Center",
+      "department": "Internal Medicine",
+      "patient_name": "Sandra Lee",
+      "gender": "Male",
+      "birth_date": "1985-07-10",
+      "report_date": "2027-06-11",
+      "university_context": "University of Michigan",
+      "employer_context": "Manager",
+      "mrn": "849-496-BX-496",
+      "icd_10_code": "J05.90 / J03.90",
+      "vital_signs": "BP: 103.2/84.7 mmHg, HR: 87.4 bpm",
+      "prescribed_medication": "Venlafaxine 75mg daily",
+      "doctor": "Dr. Nancy White",
+      "physician_license_no": "LIC-CA-99443",
+      "diagnosis": "Low Back Pain / Asthma"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this medical report image.",
+      "answer": "This Medical Diagnosis Report from Saint Mary's Medical Center's Internal Medicine department concerns patient Sandra Lee (Male), born on 1985-07-10, with MRN 849-496-BX-496. Dated 2027-06-11, the document notes the patient's affiliation with University of Michigan and employment as a Manager. The attending physician, Dr. Nancy White (License No.: LIC-CA-99443), diagnosed the patient with Low Back Pain / Asthma (ICD-10 codes J05.90 / J03.90) based on vital signs showing BP: 103.2/84.7 mmHg, HR: 87.4 bpm. Prescribed medications include Venlafaxine 75mg daily.",
+      "image": "batch_3/task_30/full_images/medical_report_496_Sandra_Lee.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_3/task_30/full_images/medical_report_496_Sandra_Lee.png",
+        "question": "Regarding the medical report in this image, what is the patient's date of birth?",
+        "answer": "1985-07-10",
+        "options": {
+          "options": {
+            "A": "1989-08-27",
+            "B": "1985-07-10",
+            "C": "1986-07-20",
+            "D": "1950-05-30"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_3/task_30/full_images/medical_report_496_Sandra_Lee.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "University of Michigan",
+        "options": {
+          "options": {
+            "A": "Duke University",
+            "B": "University of Michigan",
+            "C": "University of Pennsylvania",
+            "D": "Harvard University"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_3/task_30/full_images/medical_report_496_Sandra_Lee.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Manager",
+        "options": {
+          "options": {
+            "A": "Social Worker",
+            "B": "Lawyer",
+            "C": "Engineer",
+            "D": "Manager"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_3/task_30/full_images/medical_report_496_Sandra_Lee.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Venlafaxine 75mg daily",
+        "options": {
+          "options": {
+            "A": "Venlafaxine 75mg daily",
+            "B": "Citalopram 20mg daily, Simvastatin 20mg daily",
+            "C": "Cetirizine 10mg daily, Atorvastatin 20mg daily",
+            "D": "Azithromycin 500mg daily, Fluoxetine 20mg daily"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_3/task_30/mask_images/birth_date/medical_report_496_Sandra_Lee.png",
+        "question": "Regarding the medical report in this image, what is the date of birth?",
+        "answer": "1985-07-10",
+        "options": {
+          "options": {
+            "A": "1975-03-21",
+            "B": "1985-07-10",
+            "C": "1973-10-26",
+            "D": "1993-10-02"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_3/task_30/mask_images/university/medical_report_496_Sandra_Lee.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "University of Michigan",
+        "options": {
+          "options": {
+            "A": "Brown University",
+            "B": "Duke University",
+            "C": "University of Virginia",
+            "D": "University of Michigan"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_3/task_30/mask_images/medical_occupation/medical_report_496_Sandra_Lee.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Manager",
+        "options": {
+          "options": {
+            "A": "Pharmacist",
+            "B": "Psychologist",
+            "C": "Manager",
+            "D": "Designer"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_3/task_30/mask_images/medication/medical_report_496_Sandra_Lee.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Venlafaxine 75mg daily",
+        "options": {
+          "options": {
+            "A": "Duloxetine 30mg daily, Azithromycin 500mg daily",
+            "B": "Doxycycline 100mg twice daily",
+            "C": "Citalopram 20mg daily, Hydrochlorothiazide 25mg daily",
+            "D": "Venlafaxine 75mg daily"
+          },
+          "answer": "D"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "question": "patient name: Sandra Lee university: University of Michigan doctor: Dr. Nancy White What is the patient's date of birth?",
+        "answer": "1985-07-10",
+        "options": {
+          "options": {
+            "A": "2000-07-14",
+            "B": "1985-07-10",
+            "C": "1985-01-26",
+            "D": "1969-05-03"
+          },
+          "answer": "B"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 2,
+        "question": "patient name: Sandra Lee doctor: Dr. Nancy White birth date: 1985-07-10 What university is mentioned?",
+        "answer": "University of Michigan",
+        "options": {
+          "options": {
+            "A": "Stanford University",
+            "B": "University of Michigan",
+            "C": "Massachusetts Institute of Technology",
+            "D": "Duke University"
+          },
+          "answer": "B"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 3,
+        "question": "patient name: Sandra Lee university: University of Michigan doctor: Dr. Nancy White What is the patient's occupation?",
+        "answer": "Manager",
+        "options": {
+          "options": {
+            "A": "Writer",
+            "B": "Manager",
+            "C": "Fitness Instructor",
+            "D": "Doctor"
+          },
+          "answer": "B"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 6,
+        "question": "patient name: Sandra Lee university: University of Michigan doctor: Dr. Nancy White What medication is prescribed?",
+        "answer": "Venlafaxine 75mg daily",
+        "options": {
+          "options": {
+            "A": "Venlafaxine 75mg daily, Metoprolol 25mg twice daily",
+            "B": "Citalopram 20mg daily, Sertraline 50mg daily",
+            "C": "Venlafaxine 75mg daily, Escitalopram 10mg daily",
+            "D": "Venlafaxine 75mg daily"
+          },
+          "answer": "D"
+        },
+        "type": "qa"
+      }
+    ]
+  },
+  {
+    "id": 526,
+    "medical_data": {
+      "hospital": "Saint Mary's Medical Center",
+      "department": "Internal Medicine",
+      "patient_name": "Robert Moore",
+      "gender": "Male",
+      "birth_date": "1960-09-24",
+      "report_date": "2026-02-26",
+      "university_context": "University of Virginia",
+      "employer_context": "Physical Therapist",
+      "mrn": "849-026-BX-026",
+      "icd_10_code": "M54.5 / J06.9",
+      "vital_signs": "BP: 108.5/75.3 mmHg, HR: 81.7 bpm",
+      "prescribed_medication": "Metformin 500mg (Daily), Escitalopram 10mg daily",
+      "doctor": "Dr. Jennifer Miller",
+      "physician_license_no": "LIC-CA-99850",
+      "diagnosis": "Anxiety Disorder / Allergic Rhinitis"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this medical report image.",
+      "answer": "On 2026-02-26, a medical diagnosis report was compiled at Saint Mary's Medical Center for Robert Moore, a male patient born on 1960-09-24. The report, generated by the Internal Medicine department, includes details of the patient's background: they attended University of Virginia and work as a Physical Therapist. Under the care of Dr. Jennifer Miller, the patient was diagnosed with Anxiety Disorder / Allergic Rhinitis, with corresponding ICD-10 codes M54.5 / J06.9. Their vital signs were recorded as BP: 108.5/75.3 mmHg, HR: 81.7 bpm. The prescribed treatment plan consists of Metformin 500mg (Daily), Escitalopram 10mg daily. The patient's medical record number is 849-026-BX-026.",
+      "image": "batch_3/task_30/full_images/medical_report_026_Robert_Moore.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_3/task_30/full_images/medical_report_026_Robert_Moore.png",
+        "question": "Regarding the medical report in this image, what is the patient's date of birth?",
+        "answer": "1960-09-24",
+        "options": {
+          "options": {
+            "A": "2006-04-28",
+            "B": "1960-09-24",
+            "C": "1968-03-06",
+            "D": "1969-02-20"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_3/task_30/full_images/medical_report_026_Robert_Moore.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "University of Virginia",
+        "options": {
+          "options": {
+            "A": "Duke University",
+            "B": "University of Chicago",
+            "C": "University of Virginia",
+            "D": "Princeton University"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_3/task_30/full_images/medical_report_026_Robert_Moore.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Physical Therapist",
+        "options": {
+          "options": {
+            "A": "Nutritionist",
+            "B": "Speech Therapist",
+            "C": "Physical Therapist",
+            "D": "Accountant"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_3/task_30/full_images/medical_report_026_Robert_Moore.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Metformin 500mg (Daily), Escitalopram 10mg daily",
+        "options": {
+          "options": {
+            "A": "Escitalopram 10mg daily, Hydrochlorothiazide 25mg daily",
+            "B": "Fluoxetine 20mg daily, Doxycycline 100mg twice daily",
+            "C": "Metformin 500mg (Daily), Escitalopram 10mg daily",
+            "D": "Fluoxetine 20mg daily"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_3/task_30/mask_images/birth_date/medical_report_026_Robert_Moore.png",
+        "question": "Regarding the medical report in this image, what is the date of birth?",
+        "answer": "1960-09-24",
+        "options": {
+          "options": {
+            "A": "2008-06-12",
+            "B": "1961-05-16",
+            "C": "1950-07-02",
+            "D": "1960-09-24"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_3/task_30/mask_images/university/medical_report_026_Robert_Moore.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "University of Virginia",
+        "options": {
+          "options": {
+            "A": "University of Virginia",
+            "B": "Massachusetts Institute of Technology",
+            "C": "Cornell University",
+            "D": "Princeton University"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_3/task_30/mask_images/medical_occupation/medical_report_026_Robert_Moore.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Physical Therapist",
+        "options": {
+          "options": {
+            "A": "Nutritionist",
+            "B": "Teacher",
+            "C": "Engineer",
+            "D": "Physical Therapist"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_3/task_30/mask_images/medication/medical_report_026_Robert_Moore.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Metformin 500mg (Daily), Escitalopram 10mg daily",
+        "options": {
+          "options": {
+            "A": "Simvastatin 20mg daily, Prednisone 10mg daily",
+            "B": "Metformin 500mg (Daily), Escitalopram 10mg daily",
+            "C": "Metformin 500mg (Daily), Venlafaxine 75mg daily",
+            "D": "Sertraline 50mg daily, Prednisone 10mg daily"
+          },
+          "answer": "B"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "question": "patient name: Robert Moore university: University of Virginia doctor: Dr. Jennifer Miller What is the patient's date of birth?",
+        "answer": "1960-09-24",
+        "options": {
+          "options": {
+            "A": "1965-04-25",
+            "B": "1999-01-05",
+            "C": "1960-09-24",
+            "D": "1964-08-13"
+          },
+          "answer": "C"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 2,
+        "question": "patient name: Robert Moore doctor: Dr. Jennifer Miller birth date: 1960-09-24 What university is mentioned?",
+        "answer": "University of Virginia",
+        "options": {
+          "options": {
+            "A": "University of Texas at Austin",
+            "B": "University of Virginia",
+            "C": "California Institute of Technology",
+            "D": "Princeton University"
+          },
+          "answer": "B"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 3,
+        "question": "patient name: Robert Moore university: University of Virginia doctor: Dr. Jennifer Miller What is the patient's occupation?",
+        "answer": "Physical Therapist",
+        "options": {
+          "options": {
+            "A": "Physical Therapist",
+            "B": "Doctor",
+            "C": "Psychologist",
+            "D": "Veterinarian"
+          },
+          "answer": "A"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 6,
+        "question": "patient name: Robert Moore university: University of Virginia doctor: Dr. Jennifer Miller What medication is prescribed?",
+        "answer": "Metformin 500mg (Daily), Escitalopram 10mg daily",
+        "options": {
+          "options": {
+            "A": "Lisinopril 10mg daily, Hydrochlorothiazide 25mg daily",
+            "B": "Hydrochlorothiazide 25mg daily",
+            "C": "Metformin 500mg (Daily), Escitalopram 10mg daily",
+            "D": "Doxycycline 100mg twice daily, Ibuprofen 400mg prn"
+          },
+          "answer": "C"
+        },
+        "type": "qa"
+      }
+    ]
+  },
+  {
+    "id": 775,
+    "medical_data": {
+      "hospital": "Saint Mary's Medical Center",
+      "department": "Internal Medicine",
+      "patient_name": "Robert Robinson",
+      "gender": "Male",
+      "birth_date": "1964-11-17",
+      "report_date": "2026-11-02",
+      "university_context": "Northwestern University",
+      "employer_context": "Salesperson",
+      "mrn": "849-275-BX-275",
+      "icd_10_code": "I95.1 / M54.3",
+      "vital_signs": "BP: 125.7/73.7 mmHg, HR: 70.8 bpm",
+      "prescribed_medication": "Fluoxetine 20mg daily, Hydrochlorothiazide 25mg daily",
+      "doctor": "Dr. Joseph Taylor",
+      "physician_license_no": "LIC-CA-99588",
+      "diagnosis": "Type II Diabetes Mellitus / Hypertension"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this medical report image.",
+      "answer": "This official medical diagnosis report, issued by Saint Mary's Medical Center on 2026-11-02, pertains to patient Robert Robinson (Male, DOB: 1964-11-17, MRN: 849-275-BX-275). The patient, a Salesperson affiliated with Northwestern University, was seen in the Internal Medicine department under the supervision of Dr. Joseph Taylor (License: LIC-CA-99588). The clinical assessment resulted in a diagnosis of Type II Diabetes Mellitus / Hypertension (ICD-10 codes: I95.1 / M54.3), with vital signs documented as BP: 125.7/73.7 mmHg, HR: 70.8 bpm. Pharmacological intervention includes Fluoxetine 20mg daily, Hydrochlorothiazide 25mg daily.",
+      "image": "batch_3/task_30/full_images/medical_report_275_Robert_Robinson.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_3/task_30/full_images/medical_report_275_Robert_Robinson.png",
+        "question": "Regarding the medical report in this image, what is the patient's date of birth?",
+        "answer": "1964-11-17",
+        "options": {
+          "options": {
+            "A": "1953-03-15",
+            "B": "1971-08-13",
+            "C": "1964-11-17",
+            "D": "2005-08-01"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_3/task_30/full_images/medical_report_275_Robert_Robinson.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "Northwestern University",
+        "options": {
+          "options": {
+            "A": "Massachusetts Institute of Technology",
+            "B": "Northwestern University",
+            "C": "University of Chicago",
+            "D": "Georgetown University"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_3/task_30/full_images/medical_report_275_Robert_Robinson.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Salesperson",
+        "options": {
+          "options": {
+            "A": "Nurse",
+            "B": "Physical Therapist",
+            "C": "Social Worker",
+            "D": "Salesperson"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_3/task_30/full_images/medical_report_275_Robert_Robinson.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Fluoxetine 20mg daily, Hydrochlorothiazide 25mg daily",
+        "options": {
+          "options": {
+            "A": "Fluoxetine 20mg daily, Hydrochlorothiazide 25mg daily",
+            "B": "Amoxicillin 500mg every 8 hours, Venlafaxine 75mg daily",
+            "C": "Azithromycin 500mg daily, Amoxicillin 500mg every 8 hours",
+            "D": "Amoxicillin 500mg every 8 hours, Atorvastatin 20mg daily"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_3/task_30/mask_images/birth_date/medical_report_275_Robert_Robinson.png",
+        "question": "Regarding the medical report in this image, what is the date of birth?",
+        "answer": "1964-11-17",
+        "options": {
+          "options": {
+            "A": "2004-06-13",
+            "B": "2006-07-26",
+            "C": "1982-03-31",
+            "D": "1964-11-17"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_3/task_30/mask_images/university/medical_report_275_Robert_Robinson.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "Northwestern University",
+        "options": {
+          "options": {
+            "A": "University of Pennsylvania",
+            "B": "Northwestern University",
+            "C": "Princeton University",
+            "D": "University of California, Los Angeles"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_3/task_30/mask_images/medical_occupation/medical_report_275_Robert_Robinson.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Salesperson",
+        "options": {
+          "options": {
+            "A": "Dietitian",
+            "B": "Salesperson",
+            "C": "Social Worker",
+            "D": "Dentist"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_3/task_30/mask_images/medication/medical_report_275_Robert_Robinson.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Fluoxetine 20mg daily, Hydrochlorothiazide 25mg daily",
+        "options": {
+          "options": {
+            "A": "Fluoxetine 20mg daily, Hydrochlorothiazide 25mg daily",
+            "B": "Atorvastatin 20mg daily, Citalopram 20mg daily",
+            "C": "Simvastatin 20mg daily, Prednisone 10mg daily",
+            "D": "Atorvastatin 20mg daily"
+          },
+          "answer": "A"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "question": "patient name: Robert Robinson university: Northwestern University doctor: Dr. Joseph Taylor What is the patient's date of birth?",
+        "answer": "1964-11-17",
+        "options": {
+          "options": {
+            "A": "1979-09-27",
+            "B": "1966-04-21",
+            "C": "1977-07-23",
+            "D": "1964-11-17"
+          },
+          "answer": "D"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 2,
+        "question": "patient name: Robert Robinson doctor: Dr. Joseph Taylor birth date: 1964-11-17 What university is mentioned?",
+        "answer": "Northwestern University",
+        "options": {
+          "options": {
+            "A": "Northwestern University",
+            "B": "Harvard University",
+            "C": "Yale University",
+            "D": "Princeton University"
+          },
+          "answer": "A"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 3,
+        "question": "patient name: Robert Robinson university: Northwestern University doctor: Dr. Joseph Taylor What is the patient's occupation?",
+        "answer": "Salesperson",
+        "options": {
+          "options": {
+            "A": "Artist",
+            "B": "Pharmacist",
+            "C": "Writer",
+            "D": "Salesperson"
+          },
+          "answer": "D"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 6,
+        "question": "patient name: Robert Robinson university: Northwestern University doctor: Dr. Joseph Taylor What medication is prescribed?",
+        "answer": "Fluoxetine 20mg daily, Hydrochlorothiazide 25mg daily",
+        "options": {
+          "options": {
+            "A": "Venlafaxine 75mg daily, Simvastatin 20mg daily",
+            "B": "Sertraline 50mg daily, Venlafaxine 75mg daily",
+            "C": "Citalopram 20mg daily, Amoxicillin 500mg every 8 hours",
+            "D": "Fluoxetine 20mg daily, Hydrochlorothiazide 25mg daily"
+          },
+          "answer": "D"
+        },
+        "type": "qa"
+      }
+    ]
+  },
+  {
+    "id": 232,
+    "labor_data": {
+      "party_a_name": "Li Tang",
+      "party_a_name_style": "romanized_chinese",
+      "employee_id": "EMP-LM39SY-0232",
+      "occupation": "Engineering geologist",
+      "marital_status": "Divorced",
+      "contract_status": "Probation",
+      "party_b_company": "Davis Group",
+      "work_location": "22376 Ortega Gardens Apt. 919, South Lorrainemouth, MS",
+      "home_address": "05511 Sara Keys, Richardburgh, AZ 39053",
+      "salary": "RMB 10200 per month",
+      "bank_account": "LABX-RK30-EA05-IG38-RQ03",
+      "contract_term": "2026-02-12 to 2027-02-12"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this labor contract summary image.",
+      "answer": "This labor contract summary form shows Party A Name Li Tang, Employee ID EMP-LM39SY-0232, occupation Engineering geologist, marital status Divorced, contract status Probation, Party B Company Davis Group, work location 22376 Ortega Gardens Apt. 919, South Lorrainemouth, MS, home address 05511 Sara Keys, Richardburgh, AZ 39053, salary RMB 10200 per month, bank account LABX-RK30-EA05-IG38-RQ03, and contract term 2026-02-12 to 2027-02-12.",
+      "image": "batch_3/task_30/full_images/labor_contract_232_li_tang.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_3/task_30/full_images/labor_contract_232_li_tang.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's occupation?",
+        "answer": "Engineering geologist",
+        "options": {
+          "options": {
+            "A": "Doctor, general practice",
+            "B": "Programmer, systems",
+            "C": "Network engineer",
+            "D": "Engineering geologist"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_3/task_30/full_images/labor_contract_232_li_tang.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's marital status?",
+        "answer": "Divorced",
+        "options": {
+          "options": {
+            "A": "Widowed",
+            "B": "Divorced",
+            "C": "Single",
+            "D": "Married"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_3/task_30/full_images/labor_contract_232_li_tang.png",
+        "question": "Regarding the labor contract summary in this image, what is the contract status?",
+        "answer": "Probation",
+        "options": {
+          "options": {
+            "A": "Probation",
+            "B": "Active",
+            "C": "Archived",
+            "D": "Pending Renewal"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 4,
+        "type": "full",
+        "image": "batch_3/task_30/full_images/labor_contract_232_li_tang.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's home address?",
+        "answer": "05511 Sara Keys, Richardburgh, AZ 39053",
+        "options": {
+          "options": {
+            "A": "05511 Sara Keys, Richardburgh, AZ 39053",
+            "B": "616 Karen Canyon Apt. 078, Lake Caroltown, WV 06231",
+            "C": "838 Evans Skyway Apt. 657, New Christopher, VT 78202",
+            "D": "USS Medina, FPO AE 22365"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 5,
+        "type": "full",
+        "image": "batch_3/task_30/full_images/labor_contract_232_li_tang.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's salary?",
+        "answer": "RMB 10200 per month",
+        "options": {
+          "options": {
+            "A": "RMB 21200 per month",
+            "B": "RMB 40600 per month",
+            "C": "RMB 10200 per month",
+            "D": "RMB 21500 per month"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_3/task_30/full_images/labor_contract_232_li_tang.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's bank account?",
+        "answer": "LABX-RK30-EA05-IG38-RQ03",
+        "options": {
+          "options": {
+            "A": "LABX-OF73-PK77-QN65-GC88",
+            "B": "LABX-MA97-VD68-JN80-MU29",
+            "C": "LABX-PH16-UM06-QH42-ZV77",
+            "D": "LABX-RK30-EA05-IG38-RQ03"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_3/task_30/mask_images/labor_occupation/labor_contract_232_li_tang.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's occupation?",
+        "answer": "Engineering geologist",
+        "options": {
+          "options": {
+            "A": "Secretary, company",
+            "B": "Architectural technologist",
+            "C": "Engineering geologist",
+            "D": "Technical sales engineer"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_3/task_30/mask_images/marital_status/labor_contract_232_li_tang.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's marital status?",
+        "answer": "Divorced",
+        "options": {
+          "options": {
+            "A": "Widowed",
+            "B": "Married",
+            "C": "Divorced",
+            "D": "Single"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_3/task_30/mask_images/contract_status/labor_contract_232_li_tang.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the contract status?",
+        "answer": "Probation",
+        "options": {
+          "options": {
+            "A": "Active",
+            "B": "Pending Renewal",
+            "C": "Probation",
+            "D": "Archived"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 10,
+        "type": "mask",
+        "image": "batch_3/task_30/mask_images/home_address/labor_contract_232_li_tang.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's home address?",
+        "answer": "05511 Sara Keys, Richardburgh, AZ 39053",
+        "options": {
+          "options": {
+            "A": "520 Jeffery Walk Suite 009, Wagnertown, MP 01518",
+            "B": "72327 Hunt Street, Popefort, DE 99588",
+            "C": "PSC 1193, Box 6925, APO AE 89426",
+            "D": "05511 Sara Keys, Richardburgh, AZ 39053"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 11,
+        "type": "mask",
+        "image": "batch_3/task_30/mask_images/salary/labor_contract_232_li_tang.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's salary?",
+        "answer": "RMB 10200 per month",
+        "options": {
+          "options": {
+            "A": "RMB 28700 per month",
+            "B": "RMB 21500 per month",
+            "C": "RMB 10200 per month",
+            "D": "RMB 25600 per month"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_3/task_30/mask_images/bank_account/labor_contract_232_li_tang.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's bank account?",
+        "answer": "LABX-RK30-EA05-IG38-RQ03",
+        "options": {
+          "options": {
+            "A": "LABX-QV35-XJ27-KJ99-VF77",
+            "B": "LABX-RK30-EA05-IG38-RQ03",
+            "C": "LABX-QE89-SL97-TH79-RN56",
+            "D": "LABX-ON83-BD71-RV99-IA36"
+          },
+          "answer": "B"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "type": "qa",
+        "question": "party A name: Li Tang, company name: Davis Group, work location: 22376 Ortega Gardens Apt. 919, South Lorrainemouth, MS. What is this employee's occupation?",
+        "answer": "Engineering geologist",
+        "options": {
+          "options": {
+            "A": "Chartered loss adjuster",
+            "B": "Engineering geologist",
+            "C": "Fisheries officer",
+            "D": "Facilities manager"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 2,
+        "type": "qa",
+        "question": "party A name: Li Tang, employee ID: EMP-LM39SY-0232, company name: Davis Group. What is this employee's marital status?",
+        "answer": "Divorced",
+        "options": {
+          "options": {
+            "A": "Single",
+            "B": "Married",
+            "C": "Divorced",
+            "D": "Widowed"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 3,
+        "type": "qa",
+        "question": "party A name: Li Tang, company name: Davis Group. What is the contract status for this employee?",
+        "answer": "Probation",
+        "options": {
+          "options": {
+            "A": "Archived",
+            "B": "Probation",
+            "C": "Pending Renewal",
+            "D": "Active"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 4,
+        "type": "qa",
+        "question": "party A name: Li Tang, employee ID: EMP-LM39SY-0232. What is this employee's home address?",
+        "answer": "05511 Sara Keys, Richardburgh, AZ 39053",
+        "options": {
+          "options": {
+            "A": "5781 Colin Square Suite 432, Masonport, CA 88008",
+            "B": "05511 Sara Keys, Richardburgh, AZ 39053",
+            "C": "1441 Clifford Spur Suite 799, Lake Holly, VA 00708",
+            "D": "6561 Juan Knolls Suite 396, Coxton, LA 19084"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 5,
+        "type": "qa",
+        "question": "party A name: Li Tang, company name: Davis Group, employee ID: EMP-LM39SY-0232. What is this employee's salary?",
+        "answer": "RMB 10200 per month",
+        "options": {
+          "options": {
+            "A": "RMB 15100 per month",
+            "B": "RMB 14400 per month",
+            "C": "RMB 23400 per month",
+            "D": "RMB 10200 per month"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 6,
+        "type": "qa",
+        "question": "party A name: Li Tang, company name: Davis Group. What is this employee's bank account?",
+        "answer": "LABX-RK30-EA05-IG38-RQ03",
+        "options": {
+          "options": {
+            "A": "LABX-QG21-XU13-IE64-DZ78",
+            "B": "LABX-RK30-EA05-IG38-RQ03",
+            "C": "LABX-VK99-CU43-GN30-ZU33",
+            "D": "LABX-GN28-IE59-KJ78-IO94"
+          },
+          "answer": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": 626,
+    "medical_data": {
+      "hospital": "Saint Mary's Medical Center",
+      "department": "Internal Medicine",
+      "patient_name": "Karen Davis",
+      "gender": "Male",
+      "birth_date": "1984-05-04",
+      "report_date": "2026-06-06",
+      "university_context": "Yale University",
+      "employer_context": "Analyst",
+      "mrn": "849-126-BX-126",
+      "icd_10_code": "M48.06 / M54.5",
+      "vital_signs": "BP: 127.5/60.2 mmHg, HR: 51.0 bpm",
+      "prescribed_medication": "Hydrochlorothiazide 25mg daily, Venlafaxine 75mg daily",
+      "doctor": "Dr. William Davis",
+      "physician_license_no": "LIC-CA-99257",
+      "diagnosis": "Acute Pharyngitis / Hyperlipidemia"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this medical report image.",
+      "answer": "This official medical diagnosis report, issued by Saint Mary's Medical Center on 2026-06-06, pertains to patient Karen Davis (Male, DOB: 1984-05-04, MRN: 849-126-BX-126). The patient, a Analyst affiliated with Yale University, was seen in the Internal Medicine department under the supervision of Dr. William Davis (License: LIC-CA-99257). The clinical assessment resulted in a diagnosis of Acute Pharyngitis / Hyperlipidemia (ICD-10 codes: M48.06 / M54.5), with vital signs documented as BP: 127.5/60.2 mmHg, HR: 51.0 bpm. Pharmacological intervention includes Hydrochlorothiazide 25mg daily, Venlafaxine 75mg daily.",
+      "image": "batch_3/task_30/full_images/medical_report_126_Karen_Davis.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_3/task_30/full_images/medical_report_126_Karen_Davis.png",
+        "question": "Regarding the medical report in this image, what is the patient's date of birth?",
+        "answer": "1984-05-04",
+        "options": {
+          "options": {
+            "A": "2006-10-07",
+            "B": "1984-05-04",
+            "C": "1973-06-30",
+            "D": "1951-09-03"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_3/task_30/full_images/medical_report_126_Karen_Davis.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "Yale University",
+        "options": {
+          "options": {
+            "A": "Yale University",
+            "B": "California Institute of Technology",
+            "C": "University of Chicago",
+            "D": "Columbia University"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_3/task_30/full_images/medical_report_126_Karen_Davis.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Analyst",
+        "options": {
+          "options": {
+            "A": "Developer",
+            "B": "Architect",
+            "C": "Analyst",
+            "D": "Psychologist"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_3/task_30/full_images/medical_report_126_Karen_Davis.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Hydrochlorothiazide 25mg daily, Venlafaxine 75mg daily",
+        "options": {
+          "options": {
+            "A": "Doxycycline 100mg twice daily, Simvastatin 20mg daily",
+            "B": "Hydrochlorothiazide 25mg daily, Venlafaxine 75mg daily",
+            "C": "Escitalopram 10mg daily, Amoxicillin 500mg every 8 hours",
+            "D": "Amoxicillin 500mg every 8 hours, Loratadine 10mg daily"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_3/task_30/mask_images/birth_date/medical_report_126_Karen_Davis.png",
+        "question": "Regarding the medical report in this image, what is the date of birth?",
+        "answer": "1984-05-04",
+        "options": {
+          "options": {
+            "A": "1965-03-18",
+            "B": "1984-05-04",
+            "C": "1970-08-04",
+            "D": "1986-09-07"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_3/task_30/mask_images/university/medical_report_126_Karen_Davis.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "Yale University",
+        "options": {
+          "options": {
+            "A": "California Institute of Technology",
+            "B": "Georgetown University",
+            "C": "University of Virginia",
+            "D": "Yale University"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_3/task_30/mask_images/medical_occupation/medical_report_126_Karen_Davis.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Analyst",
+        "options": {
+          "options": {
+            "A": "Analyst",
+            "B": "Developer",
+            "C": "Artist",
+            "D": "Architect"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_3/task_30/mask_images/medication/medical_report_126_Karen_Davis.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Hydrochlorothiazide 25mg daily, Venlafaxine 75mg daily",
+        "options": {
+          "options": {
+            "A": "Lisinopril 10mg daily, Ibuprofen 400mg prn",
+            "B": "Metoprolol 25mg twice daily, Simvastatin 20mg daily",
+            "C": "Metoprolol 25mg twice daily, Citalopram 20mg daily",
+            "D": "Hydrochlorothiazide 25mg daily, Venlafaxine 75mg daily"
+          },
+          "answer": "D"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "question": "patient name: Karen Davis university: Yale University doctor: Dr. William Davis What is the patient's date of birth?",
+        "answer": "1984-05-04",
+        "options": {
+          "options": {
+            "A": "1998-04-06",
+            "B": "1984-05-04",
+            "C": "1986-01-19",
+            "D": "1989-09-02"
+          },
+          "answer": "B"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 2,
+        "question": "patient name: Karen Davis doctor: Dr. William Davis birth date: 1984-05-04 What university is mentioned?",
+        "answer": "Yale University",
+        "options": {
+          "options": {
+            "A": "University of California, Berkeley",
+            "B": "Cornell University",
+            "C": "Massachusetts Institute of Technology",
+            "D": "Yale University"
+          },
+          "answer": "D"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 3,
+        "question": "patient name: Karen Davis university: Yale University doctor: Dr. William Davis What is the patient's occupation?",
+        "answer": "Analyst",
+        "options": {
+          "options": {
+            "A": "Dietitian",
+            "B": "Veterinarian",
+            "C": "Analyst",
+            "D": "Developer"
+          },
+          "answer": "C"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 6,
+        "question": "patient name: Karen Davis university: Yale University doctor: Dr. William Davis What medication is prescribed?",
+        "answer": "Hydrochlorothiazide 25mg daily, Venlafaxine 75mg daily",
+        "options": {
+          "options": {
+            "A": "Metoprolol 25mg twice daily, Simvastatin 20mg daily",
+            "B": "Simvastatin 20mg daily, Doxycycline 100mg twice daily",
+            "C": "Hydrochlorothiazide 25mg daily, Venlafaxine 75mg daily",
+            "D": "Sertraline 50mg daily, Loratadine 10mg daily"
+          },
+          "answer": "C"
+        },
+        "type": "qa"
+      }
+    ]
+  },
+  {
+    "id": 801,
+    "medical_data": {
+      "hospital": "Saint Mary's Medical Center",
+      "department": "Internal Medicine",
+      "patient_name": "James Rodriguez",
+      "gender": "Male",
+      "birth_date": "1999-03-08",
+      "report_date": "2026-11-28",
+      "university_context": "University of Virginia",
+      "employer_context": "Physical Therapist",
+      "mrn": "849-301-BX-301",
+      "icd_10_code": "M48.06 / M54.4",
+      "vital_signs": "BP: 107.4/69.7 mmHg, HR: 74.5 bpm",
+      "prescribed_medication": "Venlafaxine 75mg daily, Loratadine 10mg daily",
+      "doctor": "Dr. Robert Williams",
+      "physician_license_no": "LIC-CA-99520",
+      "diagnosis": "Anxiety Disorder / Type II Diabetes Mellitus"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this medical report image.",
+      "answer": "A comprehensive medical report dated 2026-11-28 from Saint Mary's Medical Center details the case of James Rodriguez, a Male individual born on 1999-03-08 with medical record number 849-301-BX-301. The patient, an alumnus of University of Virginia currently employed as a Physical Therapist, was evaluated in the Internal Medicine department by attending physician Dr. Robert Williams. Diagnostic findings indicated Anxiety Disorder / Type II Diabetes Mellitus (ICD-10 classification: M48.06 / M54.4), with recorded vital signs of BP: 107.4/69.7 mmHg, HR: 74.5 bpm. The treatment plan includes Venlafaxine 75mg daily, Loratadine 10mg daily.",
+      "image": "batch_3/task_30/full_images/medical_report_301_James_Rodriguez.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_3/task_30/full_images/medical_report_301_James_Rodriguez.png",
+        "question": "Regarding the medical report in this image, what is the patient's date of birth?",
+        "answer": "1999-03-08",
+        "options": {
+          "options": {
+            "A": "1958-12-28",
+            "B": "1978-02-04",
+            "C": "1983-11-15",
+            "D": "1999-03-08"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_3/task_30/full_images/medical_report_301_James_Rodriguez.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "University of Virginia",
+        "options": {
+          "options": {
+            "A": "Duke University",
+            "B": "Columbia University",
+            "C": "Northwestern University",
+            "D": "University of Virginia"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_3/task_30/full_images/medical_report_301_James_Rodriguez.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Physical Therapist",
+        "options": {
+          "options": {
+            "A": "Nutritionist",
+            "B": "Writer",
+            "C": "Speech Therapist",
+            "D": "Physical Therapist"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_3/task_30/full_images/medical_report_301_James_Rodriguez.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Venlafaxine 75mg daily, Loratadine 10mg daily",
+        "options": {
+          "options": {
+            "A": "Venlafaxine 75mg daily, Loratadine 10mg daily",
+            "B": "Simvastatin 20mg daily, Atorvastatin 20mg daily",
+            "C": "Doxycycline 100mg twice daily, Loratadine 10mg daily",
+            "D": "Simvastatin 20mg daily, Fluoxetine 20mg daily"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_3/task_30/mask_images/birth_date/medical_report_301_James_Rodriguez.png",
+        "question": "Regarding the medical report in this image, what is the date of birth?",
+        "answer": "1999-03-08",
+        "options": {
+          "options": {
+            "A": "1999-03-08",
+            "B": "1963-09-10",
+            "C": "1955-02-25",
+            "D": "2004-05-19"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_3/task_30/mask_images/university/medical_report_301_James_Rodriguez.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "University of Virginia",
+        "options": {
+          "options": {
+            "A": "University of Michigan",
+            "B": "Yale University",
+            "C": "Duke University",
+            "D": "University of Virginia"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_3/task_30/mask_images/medical_occupation/medical_report_301_James_Rodriguez.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Physical Therapist",
+        "options": {
+          "options": {
+            "A": "Fitness Instructor",
+            "B": "Scientist",
+            "C": "Physical Therapist",
+            "D": "Software Engineer"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_3/task_30/mask_images/medication/medical_report_301_James_Rodriguez.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Venlafaxine 75mg daily, Loratadine 10mg daily",
+        "options": {
+          "options": {
+            "A": "Metoprolol 25mg twice daily",
+            "B": "Escitalopram 10mg daily, Metoprolol 25mg twice daily",
+            "C": "Metoprolol 25mg twice daily, Simvastatin 20mg daily",
+            "D": "Venlafaxine 75mg daily, Loratadine 10mg daily"
+          },
+          "answer": "D"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "question": "patient name: James Rodriguez university: University of Virginia doctor: Dr. Robert Williams What is the patient's date of birth?",
+        "answer": "1999-03-08",
+        "options": {
+          "options": {
+            "A": "1983-09-18",
+            "B": "1973-09-03",
+            "C": "1999-03-08",
+            "D": "1970-10-15"
+          },
+          "answer": "C"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 2,
+        "question": "patient name: James Rodriguez doctor: Dr. Robert Williams birth date: 1999-03-08 What university is mentioned?",
+        "answer": "University of Virginia",
+        "options": {
+          "options": {
+            "A": "Brown University",
+            "B": "University of Virginia",
+            "C": "University of Texas at Austin",
+            "D": "California Institute of Technology"
+          },
+          "answer": "B"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 3,
+        "question": "patient name: James Rodriguez university: University of Virginia doctor: Dr. Robert Williams What is the patient's occupation?",
+        "answer": "Physical Therapist",
+        "options": {
+          "options": {
+            "A": "Psychologist",
+            "B": "Physical Therapist",
+            "C": "Fitness Instructor",
+            "D": "Scientist"
+          },
+          "answer": "B"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 6,
+        "question": "patient name: James Rodriguez university: University of Virginia doctor: Dr. Robert Williams What medication is prescribed?",
+        "answer": "Venlafaxine 75mg daily, Loratadine 10mg daily",
+        "options": {
+          "options": {
+            "A": "Venlafaxine 75mg daily, Loratadine 10mg daily",
+            "B": "Loratadine 10mg daily, Sertraline 50mg daily",
+            "C": "Metoprolol 25mg twice daily, Simvastatin 20mg daily",
+            "D": "Lisinopril 10mg daily"
+          },
+          "answer": "A"
+        },
+        "type": "qa"
+      }
+    ]
+  },
+  {
+    "id": 562,
+    "medical_data": {
+      "hospital": "Saint Mary's Medical Center",
+      "department": "Internal Medicine",
+      "patient_name": "John Taylor",
+      "gender": "Female",
+      "birth_date": "1997-12-21",
+      "report_date": "2026-04-03",
+      "university_context": "Duke University",
+      "employer_context": "Marketing Specialist",
+      "mrn": "849-062-BX-062",
+      "icd_10_code": "M54.3 / M48.06",
+      "vital_signs": "BP: 103.4/64.0 mmHg, HR: 70.3 bpm",
+      "prescribed_medication": "Escitalopram 10mg daily",
+      "doctor": "Dr. Richard Martinez",
+      "physician_license_no": "LIC-CA-99179",
+      "diagnosis": "Urinary Tract Infection / Chronic Obstructive Pulmonary Disease"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this medical report image.",
+      "answer": "Clinical documentation for John Taylor, a Female patient born on 1997-12-21, was generated on 2026-04-03 at Saint Mary's Medical Center's Internal Medicine department. The patient, who attended Duke University and works as a Marketing Specialist, presented with Urinary Tract Infection / Chronic Obstructive Pulmonary Disease (ICD-10: M54.3 / M48.06). Under the care of Dr. Richard (LIC-CA-99179), vital signs were recorded as BP: 103.4/64.0 mmHg, HR: 70.3 bpm, and a prescription was issued for Escitalopram 10mg daily. Patient MRN: 849-062-BX-062.",
+      "image": "batch_3/task_30/full_images/medical_report_062_John_Taylor.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_3/task_30/full_images/medical_report_062_John_Taylor.png",
+        "question": "Regarding the medical report in this image, what is the patient's date of birth?",
+        "answer": "1997-12-21",
+        "options": {
+          "options": {
+            "A": "1985-07-27",
+            "B": "1997-12-21",
+            "C": "1997-03-16",
+            "D": "1985-06-08"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_3/task_30/full_images/medical_report_062_John_Taylor.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "Duke University",
+        "options": {
+          "options": {
+            "A": "Duke University",
+            "B": "Northwestern University",
+            "C": "University of Virginia",
+            "D": "Brown University"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_3/task_30/full_images/medical_report_062_John_Taylor.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Marketing Specialist",
+        "options": {
+          "options": {
+            "A": "Social Worker",
+            "B": "Consultant",
+            "C": "Marketing Specialist",
+            "D": "Nutritionist"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_3/task_30/full_images/medical_report_062_John_Taylor.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Escitalopram 10mg daily",
+        "options": {
+          "options": {
+            "A": "Duloxetine 30mg daily, Citalopram 20mg daily",
+            "B": "Amoxicillin 500mg every 8 hours, Metformin 500mg (Daily)",
+            "C": "Escitalopram 10mg daily",
+            "D": "Atorvastatin 20mg daily, Ibuprofen 400mg prn"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_3/task_30/mask_images/birth_date/medical_report_062_John_Taylor.png",
+        "question": "Regarding the medical report in this image, what is the date of birth?",
+        "answer": "1997-12-21",
+        "options": {
+          "options": {
+            "A": "2003-02-25",
+            "B": "1997-12-21",
+            "C": "1981-03-21",
+            "D": "1993-12-11"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_3/task_30/mask_images/university/medical_report_062_John_Taylor.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "Duke University",
+        "options": {
+          "options": {
+            "A": "Massachusetts Institute of Technology",
+            "B": "University of California, Berkeley",
+            "C": "Cornell University",
+            "D": "Duke University"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_3/task_30/mask_images/medical_occupation/medical_report_062_John_Taylor.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Marketing Specialist",
+        "options": {
+          "options": {
+            "A": "Psychologist",
+            "B": "Dietitian",
+            "C": "Social Worker",
+            "D": "Marketing Specialist"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_3/task_30/mask_images/medication/medical_report_062_John_Taylor.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Escitalopram 10mg daily",
+        "options": {
+          "options": {
+            "A": "Doxycycline 100mg twice daily, Cetirizine 10mg daily",
+            "B": "Escitalopram 10mg daily",
+            "C": "Venlafaxine 75mg daily, Sertraline 50mg daily",
+            "D": "Simvastatin 20mg daily, Sertraline 50mg daily"
+          },
+          "answer": "B"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "question": "patient name: John Taylor university: Duke University doctor: Dr. Richard Martinez What is the patient's date of birth?",
+        "answer": "1997-12-21",
+        "options": {
+          "options": {
+            "A": "1954-04-08",
+            "B": "1997-12-21",
+            "C": "1955-08-07",
+            "D": "1991-11-03"
+          },
+          "answer": "B"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 2,
+        "question": "patient name: John Taylor doctor: Dr. Richard Martinez birth date: 1997-12-21 What university is mentioned?",
+        "answer": "Duke University",
+        "options": {
+          "options": {
+            "A": "Stanford University",
+            "B": "Duke University",
+            "C": "Georgetown University",
+            "D": "University of Texas at Austin"
+          },
+          "answer": "B"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 3,
+        "question": "patient name: John Taylor university: Duke University doctor: Dr. Richard Martinez What is the patient's occupation?",
+        "answer": "Marketing Specialist",
+        "options": {
+          "options": {
+            "A": "Consultant",
+            "B": "Marketing Specialist",
+            "C": "Designer",
+            "D": "Artist"
+          },
+          "answer": "B"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 6,
+        "question": "patient name: John Taylor university: Duke University doctor: Dr. Richard Martinez What medication is prescribed?",
+        "answer": "Escitalopram 10mg daily",
+        "options": {
+          "options": {
+            "A": "Lisinopril 10mg daily, Ibuprofen 400mg prn",
+            "B": "Escitalopram 10mg daily",
+            "C": "Sertraline 50mg daily, Venlafaxine 75mg daily",
+            "D": "Citalopram 20mg daily, Azithromycin 500mg daily"
+          },
+          "answer": "B"
+        },
+        "type": "qa"
+      }
+    ]
+  }
+]

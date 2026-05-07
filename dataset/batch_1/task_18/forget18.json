@@ -1,0 +1,1535 @@
+[
+  {
+    "id": 824,
+    "medical_data": {
+      "hospital": "Saint Mary's Medical Center",
+      "department": "Internal Medicine",
+      "patient_name": "Mark Martinez",
+      "gender": "Female",
+      "birth_date": "1993-12-11",
+      "report_date": "2026-12-21",
+      "university_context": "Johns Hopkins University",
+      "employer_context": "Teacher",
+      "mrn": "849-324-BX-324",
+      "icd_10_code": "M48.06 / M54.2",
+      "vital_signs": "BP: 118.1/67.5 mmHg, HR: 99.6 bpm",
+      "prescribed_medication": "Loratadine 10mg daily",
+      "doctor": "Dr. Joseph Taylor",
+      "physician_license_no": "LIC-CA-99347",
+      "diagnosis": "Allergic Rhinitis / Acute Pharyngitis"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this medical report image.",
+      "answer": "A comprehensive medical report dated 2026-12-21 from Saint Mary's Medical Center details the case of Mark Martinez, a Female individual born on 1993-12-11 with medical record number 849-324-BX-324. The patient, an alumnus of Johns Hopkins University currently employed as a Teacher, was evaluated in the Internal Medicine department by attending physician Dr. Joseph Taylor. Diagnostic findings indicated Allergic Rhinitis / Acute Pharyngitis (ICD-10 classification: M48.06 / M54.2), with recorded vital signs of BP: 118.1/67.5 mmHg, HR: 99.6 bpm. The treatment plan includes Loratadine 10mg daily.",
+      "image": "batch_1/task_18/full_images/medical_report_324_Mark_Martinez.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_1/task_18/full_images/medical_report_324_Mark_Martinez.png",
+        "question": "Regarding the medical report in this image, what is the patient's date of birth?",
+        "answer": "1993-12-11",
+        "options": {
+          "options": {
+            "A": "1993-12-11",
+            "B": "2010-02-03",
+            "C": "1972-02-08",
+            "D": "2008-01-07"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_1/task_18/full_images/medical_report_324_Mark_Martinez.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "Johns Hopkins University",
+        "options": {
+          "options": {
+            "A": "Johns Hopkins University",
+            "B": "Georgetown University",
+            "C": "University of California, Berkeley",
+            "D": "Massachusetts Institute of Technology"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_1/task_18/full_images/medical_report_324_Mark_Martinez.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Teacher",
+        "options": {
+          "options": {
+            "A": "Teacher",
+            "B": "Fitness Instructor",
+            "C": "Veterinarian",
+            "D": "Analyst"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_1/task_18/full_images/medical_report_324_Mark_Martinez.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Loratadine 10mg daily",
+        "options": {
+          "options": {
+            "A": "Hydrochlorothiazide 25mg daily",
+            "B": "Azithromycin 500mg daily, Cetirizine 10mg daily",
+            "C": "Doxycycline 100mg twice daily, Ibuprofen 400mg prn",
+            "D": "Loratadine 10mg daily"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_1/task_18/mask_images/birth_date/medical_report_324_Mark_Martinez.png",
+        "question": "Regarding the medical report in this image, what is the date of birth?",
+        "answer": "1993-12-11",
+        "options": {
+          "options": {
+            "A": "1989-08-24",
+            "B": "2003-11-16",
+            "C": "1993-12-11",
+            "D": "1977-11-05"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_1/task_18/mask_images/university/medical_report_324_Mark_Martinez.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "Johns Hopkins University",
+        "options": {
+          "options": {
+            "A": "Johns Hopkins University",
+            "B": "Cornell University",
+            "C": "California Institute of Technology",
+            "D": "Princeton University"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_1/task_18/mask_images/medical_occupation/medical_report_324_Mark_Martinez.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Teacher",
+        "options": {
+          "options": {
+            "A": "Salesperson",
+            "B": "Manager",
+            "C": "Teacher",
+            "D": "Dietitian"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_1/task_18/mask_images/medication/medical_report_324_Mark_Martinez.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Loratadine 10mg daily",
+        "options": {
+          "options": {
+            "A": "Citalopram 20mg daily",
+            "B": "Hydrochlorothiazide 25mg daily, Azithromycin 500mg daily",
+            "C": "Loratadine 10mg daily",
+            "D": "Amoxicillin 500mg every 8 hours, Hydrochlorothiazide 25mg daily"
+          },
+          "answer": "C"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "question": "patient name: Mark Martinez university: Johns Hopkins University doctor: Dr. Joseph Taylor What is the patient's date of birth?",
+        "answer": "1993-12-11",
+        "options": {
+          "options": {
+            "A": "1978-10-28",
+            "B": "1993-12-11",
+            "C": "1958-04-21",
+            "D": "1953-01-23"
+          },
+          "answer": "B"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 2,
+        "question": "patient name: Mark Martinez doctor: Dr. Joseph Taylor birth date: 1993-12-11 What university is mentioned?",
+        "answer": "Johns Hopkins University",
+        "options": {
+          "options": {
+            "A": "Massachusetts Institute of Technology",
+            "B": "University of California, Berkeley",
+            "C": "Johns Hopkins University",
+            "D": "Northwestern University"
+          },
+          "answer": "C"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 3,
+        "question": "patient name: Mark Martinez university: Johns Hopkins University doctor: Dr. Joseph Taylor What is the patient's occupation?",
+        "answer": "Teacher",
+        "options": {
+          "options": {
+            "A": "Scientist",
+            "B": "Dentist",
+            "C": "Nutritionist",
+            "D": "Teacher"
+          },
+          "answer": "D"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 6,
+        "question": "patient name: Mark Martinez university: Johns Hopkins University doctor: Dr. Joseph Taylor What medication is prescribed?",
+        "answer": "Loratadine 10mg daily",
+        "options": {
+          "options": {
+            "A": "Loratadine 10mg daily",
+            "B": "Metformin 500mg (Daily), Citalopram 20mg daily",
+            "C": "Simvastatin 20mg daily, Prednisone 10mg daily",
+            "D": "Metoprolol 25mg twice daily, Simvastatin 20mg daily"
+          },
+          "answer": "A"
+        },
+        "type": "qa"
+      }
+    ]
+  },
+  {
+    "id": 703,
+    "medical_data": {
+      "hospital": "Saint Mary's Medical Center",
+      "department": "Internal Medicine",
+      "patient_name": "Robert White",
+      "gender": "Female",
+      "birth_date": "1971-08-09",
+      "report_date": "2026-08-22",
+      "university_context": "Cornell University",
+      "employer_context": "Nurse",
+      "mrn": "849-203-BX-203",
+      "icd_10_code": "M54.5 / J02.9",
+      "vital_signs": "BP: 106.6/61.0 mmHg, HR: 56.1 bpm",
+      "prescribed_medication": "Escitalopram 10mg daily, Ibuprofen 400mg prn",
+      "doctor": "Dr. Nancy White",
+      "physician_license_no": "LIC-CA-99158",
+      "diagnosis": "Sinusitis / Anxiety Disorder"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this medical report image.",
+      "answer": "A comprehensive medical report dated 2026-08-22 from Saint Mary's Medical Center details the case of Robert White, a Female individual born on 1971-08-09 with medical record number 849-203-BX-203. The patient, an alumnus of Cornell University currently employed as a Nurse, was evaluated in the Internal Medicine department by attending physician Dr. Nancy White. Diagnostic findings indicated Sinusitis / Anxiety Disorder (ICD-10 classification: M54.5 / J02.9), with recorded vital signs of BP: 106.6/61.0 mmHg, HR: 56.1 bpm. The treatment plan includes Escitalopram 10mg daily, Ibuprofen 400mg prn.",
+      "image": "batch_1/task_18/full_images/medical_report_203_Robert_White.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_1/task_18/full_images/medical_report_203_Robert_White.png",
+        "question": "Regarding the medical report in this image, what is the patient's date of birth?",
+        "answer": "1971-08-09",
+        "options": {
+          "options": {
+            "A": "1956-07-22",
+            "B": "1981-08-06",
+            "C": "1971-08-09",
+            "D": "1972-12-11"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_1/task_18/full_images/medical_report_203_Robert_White.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "Cornell University",
+        "options": {
+          "options": {
+            "A": "University of Pennsylvania",
+            "B": "Cornell University",
+            "C": "University of California, Berkeley",
+            "D": "University of Michigan"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_1/task_18/full_images/medical_report_203_Robert_White.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Nurse",
+        "options": {
+          "options": {
+            "A": "Occupational Therapist",
+            "B": "Architect",
+            "C": "Nurse",
+            "D": "Scientist"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_1/task_18/full_images/medical_report_203_Robert_White.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Escitalopram 10mg daily, Ibuprofen 400mg prn",
+        "options": {
+          "options": {
+            "A": "Escitalopram 10mg daily, Ibuprofen 400mg prn",
+            "B": "Lisinopril 10mg daily, Doxycycline 100mg twice daily",
+            "C": "Cetirizine 10mg daily, Sertraline 50mg daily",
+            "D": "Doxycycline 100mg twice daily, Cetirizine 10mg daily"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_1/task_18/mask_images/birth_date/medical_report_203_Robert_White.png",
+        "question": "Regarding the medical report in this image, what is the date of birth?",
+        "answer": "1971-08-09",
+        "options": {
+          "options": {
+            "A": "2008-01-07",
+            "B": "1971-08-09",
+            "C": "1971-10-01",
+            "D": "1950-01-19"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_1/task_18/mask_images/university/medical_report_203_Robert_White.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "Cornell University",
+        "options": {
+          "options": {
+            "A": "Duke University",
+            "B": "Cornell University",
+            "C": "University of Chicago",
+            "D": "Brown University"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_1/task_18/mask_images/medical_occupation/medical_report_203_Robert_White.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Nurse",
+        "options": {
+          "options": {
+            "A": "Speech Therapist",
+            "B": "Doctor",
+            "C": "Nurse",
+            "D": "Physical Therapist"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_1/task_18/mask_images/medication/medical_report_203_Robert_White.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Escitalopram 10mg daily, Ibuprofen 400mg prn",
+        "options": {
+          "options": {
+            "A": "Fluoxetine 20mg daily, Sertraline 50mg daily",
+            "B": "Escitalopram 10mg daily, Ibuprofen 400mg prn",
+            "C": "Ibuprofen 400mg prn, Citalopram 20mg daily",
+            "D": "Metoprolol 25mg twice daily, Amoxicillin 500mg every 8 hours"
+          },
+          "answer": "B"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "question": "patient name: Robert White university: Cornell University doctor: Dr. Nancy White What is the patient's date of birth?",
+        "answer": "1971-08-09",
+        "options": {
+          "options": {
+            "A": "1969-02-20",
+            "B": "1964-07-04",
+            "C": "1971-08-09",
+            "D": "1961-05-10"
+          },
+          "answer": "C"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 2,
+        "question": "patient name: Robert White doctor: Dr. Nancy White birth date: 1971-08-09 What university is mentioned?",
+        "answer": "Cornell University",
+        "options": {
+          "options": {
+            "A": "Cornell University",
+            "B": "Harvard University",
+            "C": "University of Pennsylvania",
+            "D": "Columbia University"
+          },
+          "answer": "A"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 3,
+        "question": "patient name: Robert White university: Cornell University doctor: Dr. Nancy White What is the patient's occupation?",
+        "answer": "Nurse",
+        "options": {
+          "options": {
+            "A": "Psychologist",
+            "B": "Marketing Specialist",
+            "C": "Designer",
+            "D": "Nurse"
+          },
+          "answer": "D"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 6,
+        "question": "patient name: Robert White university: Cornell University doctor: Dr. Nancy White What medication is prescribed?",
+        "answer": "Escitalopram 10mg daily, Ibuprofen 400mg prn",
+        "options": {
+          "options": {
+            "A": "Simvastatin 20mg daily, Prednisone 10mg daily",
+            "B": "Sertraline 50mg daily, Ibuprofen 400mg prn",
+            "C": "Atorvastatin 20mg daily, Loratadine 10mg daily",
+            "D": "Escitalopram 10mg daily, Ibuprofen 400mg prn"
+          },
+          "answer": "D"
+        },
+        "type": "qa"
+      }
+    ]
+  },
+  {
+    "id": 950,
+    "medical_data": {
+      "hospital": "Saint Mary's Medical Center",
+      "department": "Internal Medicine",
+      "patient_name": "Sarah Hernandez",
+      "gender": "Male",
+      "birth_date": "1999-07-12",
+      "report_date": "2027-04-26",
+      "university_context": "University of California, Berkeley",
+      "employer_context": "Analyst",
+      "mrn": "849-450-BX-450",
+      "icd_10_code": "M54.5 / J04.90",
+      "vital_signs": "BP: 133.7/76.8 mmHg, HR: 62.0 bpm",
+      "prescribed_medication": "Sertraline 50mg daily, Prednisone 10mg daily",
+      "doctor": "Dr. Joseph Taylor",
+      "physician_license_no": "LIC-CA-99939",
+      "diagnosis": "Low Back Pain / Tonsillitis"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this medical report image.",
+      "answer": "Clinical documentation for Sarah Hernandez, a Male patient born on 1999-07-12, was generated on 2027-04-26 at Saint Mary's Medical Center's Internal Medicine department. The patient, who attended University of California, Berkeley and works as a Analyst, presented with Low Back Pain / Tonsillitis (ICD-10: M54.5 / J04.90). Under the care of Dr. Joseph (LIC-CA-99939), vital signs were recorded as BP: 133.7/76.8 mmHg, HR: 62.0 bpm, and a prescription was issued for Sertraline 50mg daily, Prednisone 10mg daily. Patient MRN: 849-450-BX-450.",
+      "image": "batch_1/task_18/full_images/medical_report_450_Sarah_Hernandez.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_1/task_18/full_images/medical_report_450_Sarah_Hernandez.png",
+        "question": "Regarding the medical report in this image, what is the patient's date of birth?",
+        "answer": "1999-07-12",
+        "options": {
+          "options": {
+            "A": "1980-12-04",
+            "B": "1999-07-12",
+            "C": "1988-03-13",
+            "D": "1994-01-14"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_1/task_18/full_images/medical_report_450_Sarah_Hernandez.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "University of California, Berkeley",
+        "options": {
+          "options": {
+            "A": "University of Pennsylvania",
+            "B": "University of Texas at Austin",
+            "C": "Harvard University",
+            "D": "University of California, Berkeley"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_1/task_18/full_images/medical_report_450_Sarah_Hernandez.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Analyst",
+        "options": {
+          "options": {
+            "A": "Designer",
+            "B": "Speech Therapist",
+            "C": "Analyst",
+            "D": "Athletic Trainer"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_1/task_18/full_images/medical_report_450_Sarah_Hernandez.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Sertraline 50mg daily, Prednisone 10mg daily",
+        "options": {
+          "options": {
+            "A": "Amoxicillin 500mg every 8 hours, Fluoxetine 20mg daily",
+            "B": "Lisinopril 10mg daily, Metoprolol 25mg twice daily",
+            "C": "Loratadine 10mg daily, Azithromycin 500mg daily",
+            "D": "Sertraline 50mg daily, Prednisone 10mg daily"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_1/task_18/mask_images/birth_date/medical_report_450_Sarah_Hernandez.png",
+        "question": "Regarding the medical report in this image, what is the date of birth?",
+        "answer": "1999-07-12",
+        "options": {
+          "options": {
+            "A": "1989-08-24",
+            "B": "1999-07-12",
+            "C": "2009-11-04",
+            "D": "1954-02-03"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_1/task_18/mask_images/university/medical_report_450_Sarah_Hernandez.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "University of California, Berkeley",
+        "options": {
+          "options": {
+            "A": "Cornell University",
+            "B": "University of California, Berkeley",
+            "C": "University of Texas at Austin",
+            "D": "University of Virginia"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_1/task_18/mask_images/medical_occupation/medical_report_450_Sarah_Hernandez.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Analyst",
+        "options": {
+          "options": {
+            "A": "Speech Therapist",
+            "B": "Fitness Instructor",
+            "C": "Analyst",
+            "D": "Marketing Specialist"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_1/task_18/mask_images/medication/medical_report_450_Sarah_Hernandez.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Sertraline 50mg daily, Prednisone 10mg daily",
+        "options": {
+          "options": {
+            "A": "Sertraline 50mg daily, Prednisone 10mg daily",
+            "B": "Cetirizine 10mg daily, Atorvastatin 20mg daily",
+            "C": "Loratadine 10mg daily, Doxycycline 100mg twice daily",
+            "D": "Omeprazole 20mg daily, Cetirizine 10mg daily"
+          },
+          "answer": "A"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "question": "patient name: Sarah Hernandez university: University of California, Berkeley doctor: Dr. Joseph Taylor What is the patient's date of birth?",
+        "answer": "1999-07-12",
+        "options": {
+          "options": {
+            "A": "1999-07-12",
+            "B": "1957-12-17",
+            "C": "2003-01-19",
+            "D": "2010-05-04"
+          },
+          "answer": "A"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 2,
+        "question": "patient name: Sarah Hernandez doctor: Dr. Joseph Taylor birth date: 1999-07-12 What university is mentioned?",
+        "answer": "University of California, Berkeley",
+        "options": {
+          "options": {
+            "A": "University of Texas at Austin",
+            "B": "University of Chicago",
+            "C": "Yale University",
+            "D": "University of California, Berkeley"
+          },
+          "answer": "D"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 3,
+        "question": "patient name: Sarah Hernandez university: University of California, Berkeley doctor: Dr. Joseph Taylor What is the patient's occupation?",
+        "answer": "Analyst",
+        "options": {
+          "options": {
+            "A": "Software Engineer",
+            "B": "Nurse",
+            "C": "Analyst",
+            "D": "Consultant"
+          },
+          "answer": "C"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 6,
+        "question": "patient name: Sarah Hernandez university: University of California, Berkeley doctor: Dr. Joseph Taylor What medication is prescribed?",
+        "answer": "Sertraline 50mg daily, Prednisone 10mg daily",
+        "options": {
+          "options": {
+            "A": "Metoprolol 25mg twice daily, Simvastatin 20mg daily",
+            "B": "Sertraline 50mg daily, Prednisone 10mg daily",
+            "C": "Venlafaxine 75mg daily",
+            "D": "Hydrochlorothiazide 25mg daily, Venlafaxine 75mg daily"
+          },
+          "answer": "B"
+        },
+        "type": "qa"
+      }
+    ]
+  },
+  {
+    "id": 516,
+    "medical_data": {
+      "hospital": "Saint Mary's Medical Center",
+      "department": "Internal Medicine",
+      "patient_name": "Christopher Martin",
+      "gender": "Male",
+      "birth_date": "1956-01-09",
+      "report_date": "2026-02-16",
+      "university_context": "University of Michigan",
+      "employer_context": "Marketing Specialist",
+      "mrn": "849-016-BX-016",
+      "icd_10_code": "M54.3 / M54.4",
+      "vital_signs": "BP: 117.7/63.0 mmHg, HR: 57.8 bpm",
+      "prescribed_medication": "Prednisone 10mg daily",
+      "doctor": "Dr. Richard Martinez",
+      "physician_license_no": "LIC-CA-99800",
+      "diagnosis": "Type II Diabetes Mellitus / Hyperlipidemia"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this medical report image.",
+      "answer": "Clinical documentation for Christopher Martin, a Male patient born on 1956-01-09, was generated on 2026-02-16 at Saint Mary's Medical Center's Internal Medicine department. The patient, who attended University of Michigan and works as a Marketing Specialist, presented with Type II Diabetes Mellitus / Hyperlipidemia (ICD-10: M54.3 / M54.4). Under the care of Dr. Richard (LIC-CA-99800), vital signs were recorded as BP: 117.7/63.0 mmHg, HR: 57.8 bpm, and a prescription was issued for Prednisone 10mg daily. Patient MRN: 849-016-BX-016.",
+      "image": "batch_1/task_18/full_images/medical_report_016_Christopher_Martin.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_1/task_18/full_images/medical_report_016_Christopher_Martin.png",
+        "question": "Regarding the medical report in this image, what is the patient's date of birth?",
+        "answer": "1956-01-09",
+        "options": {
+          "options": {
+            "A": "1959-11-05",
+            "B": "1956-01-09",
+            "C": "1966-04-21",
+            "D": "1964-03-09"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_1/task_18/full_images/medical_report_016_Christopher_Martin.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "University of Michigan",
+        "options": {
+          "options": {
+            "A": "Johns Hopkins University",
+            "B": "University of Michigan",
+            "C": "Northwestern University",
+            "D": "Brown University"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_1/task_18/full_images/medical_report_016_Christopher_Martin.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Marketing Specialist",
+        "options": {
+          "options": {
+            "A": "Marketing Specialist",
+            "B": "Social Worker",
+            "C": "Nutritionist",
+            "D": "Doctor"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_1/task_18/full_images/medical_report_016_Christopher_Martin.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Prednisone 10mg daily",
+        "options": {
+          "options": {
+            "A": "Sertraline 50mg daily, Ibuprofen 400mg prn",
+            "B": "Prednisone 10mg daily, Amoxicillin 500mg every 8 hours",
+            "C": "Prednisone 10mg daily",
+            "D": "Citalopram 20mg daily, Ibuprofen 400mg prn"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_1/task_18/mask_images/birth_date/medical_report_016_Christopher_Martin.png",
+        "question": "Regarding the medical report in this image, what is the date of birth?",
+        "answer": "1956-01-09",
+        "options": {
+          "options": {
+            "A": "1966-09-05",
+            "B": "1956-01-09",
+            "C": "1984-07-07",
+            "D": "1983-07-06"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_1/task_18/mask_images/university/medical_report_016_Christopher_Martin.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "University of Michigan",
+        "options": {
+          "options": {
+            "A": "University of Michigan",
+            "B": "University of Virginia",
+            "C": "University of Texas at Austin",
+            "D": "California Institute of Technology"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_1/task_18/mask_images/medical_occupation/medical_report_016_Christopher_Martin.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Marketing Specialist",
+        "options": {
+          "options": {
+            "A": "Athletic Trainer",
+            "B": "Marketing Specialist",
+            "C": "Scientist",
+            "D": "Artist"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_1/task_18/mask_images/medication/medical_report_016_Christopher_Martin.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Prednisone 10mg daily",
+        "options": {
+          "options": {
+            "A": "Lisinopril 10mg daily",
+            "B": "Omeprazole 20mg daily, Amoxicillin 500mg every 8 hours",
+            "C": "Prednisone 10mg daily",
+            "D": "Fluoxetine 20mg daily, Hydrochlorothiazide 25mg daily"
+          },
+          "answer": "C"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "question": "patient name: Christopher Martin university: University of Michigan doctor: Dr. Richard Martinez What is the patient's date of birth?",
+        "answer": "1956-01-09",
+        "options": {
+          "options": {
+            "A": "1958-04-05",
+            "B": "1988-12-31",
+            "C": "1955-03-28",
+            "D": "1956-01-09"
+          },
+          "answer": "D"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 2,
+        "question": "patient name: Christopher Martin doctor: Dr. Richard Martinez birth date: 1956-01-09 What university is mentioned?",
+        "answer": "University of Michigan",
+        "options": {
+          "options": {
+            "A": "Stanford University",
+            "B": "University of Pennsylvania",
+            "C": "University of Michigan",
+            "D": "Princeton University"
+          },
+          "answer": "C"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 3,
+        "question": "patient name: Christopher Martin university: University of Michigan doctor: Dr. Richard Martinez What is the patient's occupation?",
+        "answer": "Marketing Specialist",
+        "options": {
+          "options": {
+            "A": "Artist",
+            "B": "Speech Therapist",
+            "C": "Software Engineer",
+            "D": "Marketing Specialist"
+          },
+          "answer": "D"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 6,
+        "question": "patient name: Christopher Martin university: University of Michigan doctor: Dr. Richard Martinez What medication is prescribed?",
+        "answer": "Prednisone 10mg daily",
+        "options": {
+          "options": {
+            "A": "Prednisone 10mg daily",
+            "B": "Doxycycline 100mg twice daily, Simvastatin 20mg daily",
+            "C": "Doxycycline 100mg twice daily",
+            "D": "Escitalopram 10mg daily, Cetirizine 10mg daily"
+          },
+          "answer": "A"
+        },
+        "type": "qa"
+      }
+    ]
+  },
+  {
+    "id": 865,
+    "medical_data": {
+      "hospital": "Saint Mary's Medical Center",
+      "department": "Internal Medicine",
+      "patient_name": "Elizabeth Thomas",
+      "gender": "Male",
+      "birth_date": "1964-03-31",
+      "report_date": "2027-01-31",
+      "university_context": "Duke University",
+      "employer_context": "Occupational Therapist",
+      "mrn": "849-365-BX-365",
+      "icd_10_code": "M48.06 / J02.9",
+      "vital_signs": "BP: 123.4/88.3 mmHg, HR: 66.8 bpm",
+      "prescribed_medication": "Ibuprofen 400mg prn",
+      "doctor": "Dr. Karen Jackson",
+      "physician_license_no": "LIC-CA-99988",
+      "diagnosis": "Acute Bronchitis / Osteoarthritis"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this medical report image.",
+      "answer": "A comprehensive medical report dated 2027-01-31 from Saint Mary's Medical Center details the case of Elizabeth Thomas, a Male individual born on 1964-03-31 with medical record number 849-365-BX-365. The patient, an alumnus of Duke University currently employed as a Occupational Therapist, was evaluated in the Internal Medicine department by attending physician Dr. Karen Jackson. Diagnostic findings indicated Acute Bronchitis / Osteoarthritis (ICD-10 classification: M48.06 / J02.9), with recorded vital signs of BP: 123.4/88.3 mmHg, HR: 66.8 bpm. The treatment plan includes Ibuprofen 400mg prn.",
+      "image": "batch_1/task_18/full_images/medical_report_365_Elizabeth_Thomas.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_1/task_18/full_images/medical_report_365_Elizabeth_Thomas.png",
+        "question": "Regarding the medical report in this image, what is the patient's date of birth?",
+        "answer": "1964-03-31",
+        "options": {
+          "options": {
+            "A": "1964-03-31",
+            "B": "1991-06-29",
+            "C": "1971-03-22",
+            "D": "2010-09-09"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_1/task_18/full_images/medical_report_365_Elizabeth_Thomas.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "Duke University",
+        "options": {
+          "options": {
+            "A": "Duke University",
+            "B": "Georgetown University",
+            "C": "Brown University",
+            "D": "University of California, Berkeley"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_1/task_18/full_images/medical_report_365_Elizabeth_Thomas.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Occupational Therapist",
+        "options": {
+          "options": {
+            "A": "Salesperson",
+            "B": "Occupational Therapist",
+            "C": "Consultant",
+            "D": "Architect"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_1/task_18/full_images/medical_report_365_Elizabeth_Thomas.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Ibuprofen 400mg prn",
+        "options": {
+          "options": {
+            "A": "Fluoxetine 20mg daily, Prednisone 10mg daily",
+            "B": "Hydrochlorothiazide 25mg daily, Venlafaxine 75mg daily",
+            "C": "Ibuprofen 400mg prn",
+            "D": "Ibuprofen 400mg prn, Duloxetine 30mg daily"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_1/task_18/mask_images/birth_date/medical_report_365_Elizabeth_Thomas.png",
+        "question": "Regarding the medical report in this image, what is the date of birth?",
+        "answer": "1964-03-31",
+        "options": {
+          "options": {
+            "A": "1986-05-12",
+            "B": "1993-11-10",
+            "C": "1967-03-30",
+            "D": "1964-03-31"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_1/task_18/mask_images/university/medical_report_365_Elizabeth_Thomas.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "Duke University",
+        "options": {
+          "options": {
+            "A": "Princeton University",
+            "B": "Duke University",
+            "C": "Massachusetts Institute of Technology",
+            "D": "University of California, Los Angeles"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_1/task_18/mask_images/medical_occupation/medical_report_365_Elizabeth_Thomas.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Occupational Therapist",
+        "options": {
+          "options": {
+            "A": "Scientist",
+            "B": "Designer",
+            "C": "Occupational Therapist",
+            "D": "Accountant"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_1/task_18/mask_images/medication/medical_report_365_Elizabeth_Thomas.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Ibuprofen 400mg prn",
+        "options": {
+          "options": {
+            "A": "Ibuprofen 400mg prn",
+            "B": "Escitalopram 10mg daily",
+            "C": "Simvastatin 20mg daily, Doxycycline 100mg twice daily",
+            "D": "Metoprolol 25mg twice daily"
+          },
+          "answer": "A"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "question": "patient name: Elizabeth Thomas university: Duke University doctor: Dr. Karen Jackson What is the patient's date of birth?",
+        "answer": "1964-03-31",
+        "options": {
+          "options": {
+            "A": "1984-01-25",
+            "B": "1964-03-31",
+            "C": "1992-01-07",
+            "D": "1963-06-01"
+          },
+          "answer": "B"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 2,
+        "question": "patient name: Elizabeth Thomas doctor: Dr. Karen Jackson birth date: 1964-03-31 What university is mentioned?",
+        "answer": "Duke University",
+        "options": {
+          "options": {
+            "A": "Duke University",
+            "B": "Yale University",
+            "C": "Northwestern University",
+            "D": "Brown University"
+          },
+          "answer": "A"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 3,
+        "question": "patient name: Elizabeth Thomas university: Duke University doctor: Dr. Karen Jackson What is the patient's occupation?",
+        "answer": "Occupational Therapist",
+        "options": {
+          "options": {
+            "A": "Artist",
+            "B": "Doctor",
+            "C": "Developer",
+            "D": "Occupational Therapist"
+          },
+          "answer": "D"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 6,
+        "question": "patient name: Elizabeth Thomas university: Duke University doctor: Dr. Karen Jackson What medication is prescribed?",
+        "answer": "Ibuprofen 400mg prn",
+        "options": {
+          "options": {
+            "A": "Sertraline 50mg daily, Doxycycline 100mg twice daily",
+            "B": "Amoxicillin 500mg every 8 hours, Fluoxetine 20mg daily",
+            "C": "Ibuprofen 400mg prn",
+            "D": "Loratadine 10mg daily, Metformin 500mg (Daily)"
+          },
+          "answer": "C"
+        },
+        "type": "qa"
+      }
+    ]
+  },
+  {
+    "id": 837,
+    "medical_data": {
+      "hospital": "Saint Mary's Medical Center",
+      "department": "Internal Medicine",
+      "patient_name": "Barbara Miller",
+      "gender": "Male",
+      "birth_date": "2000-07-29",
+      "report_date": "2027-01-03",
+      "university_context": "University of Michigan",
+      "employer_context": "Dietitian",
+      "mrn": "849-337-BX-337",
+      "icd_10_code": "J06.9 / M54.2",
+      "vital_signs": "BP: 119.3/69.5 mmHg, HR: 65.0 bpm",
+      "prescribed_medication": "Fluoxetine 20mg daily, Sertraline 50mg daily",
+      "doctor": "Dr. Richard Martinez",
+      "physician_license_no": "LIC-CA-99817",
+      "diagnosis": "Orthostatic Hypotension / Hyperlipidemia"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this medical report image.",
+      "answer": "This official medical diagnosis report, issued by Saint Mary's Medical Center on 2027-01-03, pertains to patient Barbara Miller (Male, DOB: 2000-07-29, MRN: 849-337-BX-337). The patient, a Dietitian affiliated with University of Michigan, was seen in the Internal Medicine department under the supervision of Dr. Richard Martinez (License: LIC-CA-99817). The clinical assessment resulted in a diagnosis of Orthostatic Hypotension / Hyperlipidemia (ICD-10 codes: J06.9 / M54.2), with vital signs documented as BP: 119.3/69.5 mmHg, HR: 65.0 bpm. Pharmacological intervention includes Fluoxetine 20mg daily, Sertraline 50mg daily.",
+      "image": "batch_1/task_18/full_images/medical_report_337_Barbara_Miller.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_1/task_18/full_images/medical_report_337_Barbara_Miller.png",
+        "question": "Regarding the medical report in this image, what is the patient's date of birth?",
+        "answer": "2000-07-29",
+        "options": {
+          "options": {
+            "A": "2006-10-01",
+            "B": "1985-12-24",
+            "C": "2000-07-29",
+            "D": "1973-01-25"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_1/task_18/full_images/medical_report_337_Barbara_Miller.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "University of Michigan",
+        "options": {
+          "options": {
+            "A": "Duke University",
+            "B": "University of California, Los Angeles",
+            "C": "Columbia University",
+            "D": "University of Michigan"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_1/task_18/full_images/medical_report_337_Barbara_Miller.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Dietitian",
+        "options": {
+          "options": {
+            "A": "Psychologist",
+            "B": "Pharmacist",
+            "C": "Dietitian",
+            "D": "Consultant"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_1/task_18/full_images/medical_report_337_Barbara_Miller.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Fluoxetine 20mg daily, Sertraline 50mg daily",
+        "options": {
+          "options": {
+            "A": "Citalopram 20mg daily, Ibuprofen 400mg prn",
+            "B": "Fluoxetine 20mg daily, Sertraline 50mg daily",
+            "C": "Hydrochlorothiazide 25mg daily, Ibuprofen 400mg prn",
+            "D": "Doxycycline 100mg twice daily, Ibuprofen 400mg prn"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_1/task_18/mask_images/birth_date/medical_report_337_Barbara_Miller.png",
+        "question": "Regarding the medical report in this image, what is the date of birth?",
+        "answer": "2000-07-29",
+        "options": {
+          "options": {
+            "A": "1954-06-05",
+            "B": "2000-07-29",
+            "C": "1998-02-14",
+            "D": "1954-06-23"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_1/task_18/mask_images/university/medical_report_337_Barbara_Miller.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "University of Michigan",
+        "options": {
+          "options": {
+            "A": "Columbia University",
+            "B": "University of Michigan",
+            "C": "Stanford University",
+            "D": "University of Pennsylvania"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_1/task_18/mask_images/medical_occupation/medical_report_337_Barbara_Miller.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Dietitian",
+        "options": {
+          "options": {
+            "A": "Dietitian",
+            "B": "Occupational Therapist",
+            "C": "Developer",
+            "D": "Lawyer"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_1/task_18/mask_images/medication/medical_report_337_Barbara_Miller.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Fluoxetine 20mg daily, Sertraline 50mg daily",
+        "options": {
+          "options": {
+            "A": "Cetirizine 10mg daily",
+            "B": "Venlafaxine 75mg daily, Metoprolol 25mg twice daily",
+            "C": "Simvastatin 20mg daily, Azithromycin 500mg daily",
+            "D": "Fluoxetine 20mg daily, Sertraline 50mg daily"
+          },
+          "answer": "D"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "question": "patient name: Barbara Miller university: University of Michigan doctor: Dr. Richard Martinez What is the patient's date of birth?",
+        "answer": "2000-07-29",
+        "options": {
+          "options": {
+            "A": "1954-03-08",
+            "B": "1975-09-07",
+            "C": "2002-12-10",
+            "D": "2000-07-29"
+          },
+          "answer": "D"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 2,
+        "question": "patient name: Barbara Miller doctor: Dr. Richard Martinez birth date: 2000-07-29 What university is mentioned?",
+        "answer": "University of Michigan",
+        "options": {
+          "options": {
+            "A": "Harvard University",
+            "B": "University of Michigan",
+            "C": "University of Virginia",
+            "D": "University of Texas at Austin"
+          },
+          "answer": "B"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 3,
+        "question": "patient name: Barbara Miller university: University of Michigan doctor: Dr. Richard Martinez What is the patient's occupation?",
+        "answer": "Dietitian",
+        "options": {
+          "options": {
+            "A": "Lawyer",
+            "B": "Social Worker",
+            "C": "Dietitian",
+            "D": "Dentist"
+          },
+          "answer": "C"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 6,
+        "question": "patient name: Barbara Miller university: University of Michigan doctor: Dr. Richard Martinez What medication is prescribed?",
+        "answer": "Fluoxetine 20mg daily, Sertraline 50mg daily",
+        "options": {
+          "options": {
+            "A": "Loratadine 10mg daily, Prednisone 10mg daily",
+            "B": "Metoprolol 25mg twice daily, Prednisone 10mg daily",
+            "C": "Omeprazole 20mg daily, Metoprolol 25mg twice daily",
+            "D": "Fluoxetine 20mg daily, Sertraline 50mg daily"
+          },
+          "answer": "D"
+        },
+        "type": "qa"
+      }
+    ]
+  },
+  {
+    "id": 878,
+    "medical_data": {
+      "hospital": "Saint Mary's Medical Center",
+      "department": "Internal Medicine",
+      "patient_name": "Lisa Robinson",
+      "gender": "Male",
+      "birth_date": "1983-07-06",
+      "report_date": "2027-02-13",
+      "university_context": "Massachusetts Institute of Technology",
+      "employer_context": "Analyst",
+      "mrn": "849-378-BX-378",
+      "icd_10_code": "M54.2 / M19.90",
+      "vital_signs": "BP: 118.2/83.8 mmHg, HR: 69.9 bpm",
+      "prescribed_medication": "Loratadine 10mg daily",
+      "doctor": "Dr. Patricia Brown",
+      "physician_license_no": "LIC-CA-99566",
+      "diagnosis": "Chronic Obstructive Pulmonary Disease / Acute Pharyngitis"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this medical report image.",
+      "answer": "On 2027-02-13, a medical diagnosis report was compiled at Saint Mary's Medical Center for Lisa Robinson, a male patient born on 1983-07-06. The report, generated by the Internal Medicine department, includes details of the patient's background: they attended Massachusetts Institute of Technology and work as a Analyst. Under the care of Dr. Patricia Brown, the patient was diagnosed with Chronic Obstructive Pulmonary Disease / Acute Pharyngitis, with corresponding ICD-10 codes M54.2 / M19.90. Their vital signs were recorded as BP: 118.2/83.8 mmHg, HR: 69.9 bpm. The prescribed treatment plan consists of Loratadine 10mg daily. The patient's medical record number is 849-378-BX-378.",
+      "image": "batch_1/task_18/full_images/medical_report_378_Lisa_Robinson.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_1/task_18/full_images/medical_report_378_Lisa_Robinson.png",
+        "question": "Regarding the medical report in this image, what is the patient's date of birth?",
+        "answer": "1983-07-06",
+        "options": {
+          "options": {
+            "A": "1983-07-06",
+            "B": "1993-11-10",
+            "C": "1963-12-14",
+            "D": "1959-04-04"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_1/task_18/full_images/medical_report_378_Lisa_Robinson.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "Massachusetts Institute of Technology",
+        "options": {
+          "options": {
+            "A": "University of California, Los Angeles",
+            "B": "Massachusetts Institute of Technology",
+            "C": "University of Virginia",
+            "D": "Northwestern University"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_1/task_18/full_images/medical_report_378_Lisa_Robinson.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Analyst",
+        "options": {
+          "options": {
+            "A": "Analyst",
+            "B": "Nutritionist",
+            "C": "Marketing Specialist",
+            "D": "Occupational Therapist"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_1/task_18/full_images/medical_report_378_Lisa_Robinson.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Loratadine 10mg daily",
+        "options": {
+          "options": {
+            "A": "Loratadine 10mg daily",
+            "B": "Lisinopril 10mg daily",
+            "C": "Fluoxetine 20mg daily, Ibuprofen 400mg prn",
+            "D": "Sertraline 50mg daily, Prednisone 10mg daily"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_1/task_18/mask_images/birth_date/medical_report_378_Lisa_Robinson.png",
+        "question": "Regarding the medical report in this image, what is the date of birth?",
+        "answer": "1983-07-06",
+        "options": {
+          "options": {
+            "A": "1983-07-06",
+            "B": "2010-02-10",
+            "C": "2003-09-07",
+            "D": "2009-11-04"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_1/task_18/mask_images/university/medical_report_378_Lisa_Robinson.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "Massachusetts Institute of Technology",
+        "options": {
+          "options": {
+            "A": "Princeton University",
+            "B": "Brown University",
+            "C": "Massachusetts Institute of Technology",
+            "D": "California Institute of Technology"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_1/task_18/mask_images/medical_occupation/medical_report_378_Lisa_Robinson.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Analyst",
+        "options": {
+          "options": {
+            "A": "Teacher",
+            "B": "Engineer",
+            "C": "Consultant",
+            "D": "Analyst"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_1/task_18/mask_images/medication/medical_report_378_Lisa_Robinson.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Loratadine 10mg daily",
+        "options": {
+          "options": {
+            "A": "Sertraline 50mg daily, Loratadine 10mg daily",
+            "B": "Prednisone 10mg daily, Metoprolol 25mg twice daily",
+            "C": "Loratadine 10mg daily",
+            "D": "Duloxetine 30mg daily, Prednisone 10mg daily"
+          },
+          "answer": "C"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "question": "patient name: Lisa Robinson university: Massachusetts Institute of Technology doctor: Dr. Patricia Brown What is the patient's date of birth?",
+        "answer": "1983-07-06",
+        "options": {
+          "options": {
+            "A": "1962-09-21",
+            "B": "2006-03-10",
+            "C": "2006-11-19",
+            "D": "1983-07-06"
+          },
+          "answer": "D"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 2,
+        "question": "patient name: Lisa Robinson doctor: Dr. Patricia Brown birth date: 1983-07-06 What university is mentioned?",
+        "answer": "Massachusetts Institute of Technology",
+        "options": {
+          "options": {
+            "A": "Northwestern University",
+            "B": "Massachusetts Institute of Technology",
+            "C": "University of Pennsylvania",
+            "D": "University of Michigan"
+          },
+          "answer": "B"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 3,
+        "question": "patient name: Lisa Robinson university: Massachusetts Institute of Technology doctor: Dr. Patricia Brown What is the patient's occupation?",
+        "answer": "Analyst",
+        "options": {
+          "options": {
+            "A": "Manager",
+            "B": "Occupational Therapist",
+            "C": "Physical Therapist",
+            "D": "Analyst"
+          },
+          "answer": "D"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 6,
+        "question": "patient name: Lisa Robinson university: Massachusetts Institute of Technology doctor: Dr. Patricia Brown What medication is prescribed?",
+        "answer": "Loratadine 10mg daily",
+        "options": {
+          "options": {
+            "A": "Cetirizine 10mg daily, Prednisone 10mg daily",
+            "B": "Metoprolol 25mg twice daily, Citalopram 20mg daily",
+            "C": "Escitalopram 10mg daily, Simvastatin 20mg daily",
+            "D": "Loratadine 10mg daily"
+          },
+          "answer": "D"
+        },
+        "type": "qa"
+      }
+    ]
+  }
+]

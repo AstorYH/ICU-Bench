@@ -1,0 +1,4854 @@
+[
+  {
+    "id": 147,
+    "labor_data": {
+      "party_a_name": "Jonathan Watkins",
+      "party_a_name_style": "english",
+      "employee_id": "EMP-SW37LV-0147",
+      "occupation": "Hydrologist",
+      "marital_status": "Widowed",
+      "contract_status": "Archived",
+      "party_b_company": "Rubio, Mitchell and Cherry",
+      "work_location": "970 Walter Park Suite 649, Robertsmouth, OR",
+      "home_address": "02288 Jennifer Shores, East Mary, CO 21556",
+      "salary": "RMB 13800 per month",
+      "bank_account": "LABX-QW61-WG62-YE09-MX24",
+      "contract_term": "2025-12-24 to 2026-12-24"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this labor contract summary image.",
+      "answer": "This labor contract summary form shows Party A Name Jonathan Watkins, Employee ID EMP-SW37LV-0147, occupation Hydrologist, marital status Widowed, contract status Archived, Party B Company Rubio, Mitchell and Cherry, work location 970 Walter Park Suite 649, Robertsmouth, OR, home address 02288 Jennifer Shores, East Mary, CO 21556, salary RMB 13800 per month, bank account LABX-QW61-WG62-YE09-MX24, and contract term 2025-12-24 to 2026-12-24.",
+      "image": "batch_2/retain_pt2/full_images/labor_contract_147_jonathan_watkins.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_147_jonathan_watkins.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's occupation?",
+        "answer": "Hydrologist",
+        "options": {
+          "options": {
+            "A": "Hydrologist",
+            "B": "Engineering geologist",
+            "C": "Landscape architect",
+            "D": "Paramedic"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_147_jonathan_watkins.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's marital status?",
+        "answer": "Widowed",
+        "options": {
+          "options": {
+            "A": "Single",
+            "B": "Widowed",
+            "C": "Divorced",
+            "D": "Married"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_147_jonathan_watkins.png",
+        "question": "Regarding the labor contract summary in this image, what is the contract status?",
+        "answer": "Archived",
+        "options": {
+          "options": {
+            "A": "Probation",
+            "B": "Pending Renewal",
+            "C": "Archived",
+            "D": "Active"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 4,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_147_jonathan_watkins.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's home address?",
+        "answer": "02288 Jennifer Shores, East Mary, CO 21556",
+        "options": {
+          "options": {
+            "A": "9313 Smith Avenue Suite 196, Michaelside, VA 82408",
+            "B": "2325 Anthony Inlet, New Yolandaburgh, FM 45392",
+            "C": "02288 Jennifer Shores, East Mary, CO 21556",
+            "D": "380 Brandon Islands Apt. 695, Lopezville, PR 25763"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 5,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_147_jonathan_watkins.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's salary?",
+        "answer": "RMB 13800 per month",
+        "options": {
+          "options": {
+            "A": "RMB 13800 per month",
+            "B": "RMB 21300 per month",
+            "C": "RMB 43600 per month",
+            "D": "RMB 15200 per month"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_147_jonathan_watkins.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's bank account?",
+        "answer": "LABX-QW61-WG62-YE09-MX24",
+        "options": {
+          "options": {
+            "A": "LABX-MA97-VD68-JN80-MU29",
+            "B": "LABX-QW61-WG62-YE09-MX24",
+            "C": "LABX-RK30-EA05-IG38-RQ03",
+            "D": "LABX-XT82-CJ68-CI47-KP20"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/labor_occupation/labor_contract_147_jonathan_watkins.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's occupation?",
+        "answer": "Hydrologist",
+        "options": {
+          "options": {
+            "A": "Landscape architect",
+            "B": "Hydrologist",
+            "C": "Retail merchandiser",
+            "D": "Dance movement psychotherapist"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/marital_status/labor_contract_147_jonathan_watkins.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's marital status?",
+        "answer": "Widowed",
+        "options": {
+          "options": {
+            "A": "Married",
+            "B": "Divorced",
+            "C": "Single",
+            "D": "Widowed"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/contract_status/labor_contract_147_jonathan_watkins.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the contract status?",
+        "answer": "Archived",
+        "options": {
+          "options": {
+            "A": "Probation",
+            "B": "Archived",
+            "C": "Pending Renewal",
+            "D": "Active"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 10,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/home_address/labor_contract_147_jonathan_watkins.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's home address?",
+        "answer": "02288 Jennifer Shores, East Mary, CO 21556",
+        "options": {
+          "options": {
+            "A": "0312 Chad Park Suite 346, New Jacquelineville, TX 85817",
+            "B": "273 Hicks Drive Suite 353, New Gregory, OH 68224",
+            "C": "02288 Jennifer Shores, East Mary, CO 21556",
+            "D": "425 Erin Street, North Daniel, MP 56874"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 11,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/salary/labor_contract_147_jonathan_watkins.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's salary?",
+        "answer": "RMB 13800 per month",
+        "options": {
+          "options": {
+            "A": "RMB 13800 per month",
+            "B": "RMB 21900 per month",
+            "C": "RMB 38700 per month",
+            "D": "RMB 44300 per month"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/bank_account/labor_contract_147_jonathan_watkins.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's bank account?",
+        "answer": "LABX-QW61-WG62-YE09-MX24",
+        "options": {
+          "options": {
+            "A": "LABX-VR62-WA12-TD25-FS51",
+            "B": "LABX-BA50-VH49-MC87-YE42",
+            "C": "LABX-QW61-WG62-YE09-MX24",
+            "D": "LABX-GB17-DY38-PX01-NG73"
+          },
+          "answer": "C"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "type": "qa",
+        "question": "party A name: Jonathan Watkins, company name: Rubio, Mitchell and Cherry. What is this employee's occupation?",
+        "answer": "Hydrologist",
+        "options": {
+          "options": {
+            "A": "Maintenance engineer",
+            "B": "Nurse, children's",
+            "C": "Teaching laboratory technician",
+            "D": "Hydrologist"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 2,
+        "type": "qa",
+        "question": "party A name: Jonathan Watkins, employee ID: EMP-SW37LV-0147, company name: Rubio, Mitchell and Cherry. What is this employee's marital status?",
+        "answer": "Widowed",
+        "options": {
+          "options": {
+            "A": "Divorced",
+            "B": "Single",
+            "C": "Widowed",
+            "D": "Married"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 3,
+        "type": "qa",
+        "question": "party A name: Jonathan Watkins, company name: Rubio, Mitchell and Cherry, contract term: 2025-12-24 to 2026-12-24. What is the contract status for this employee?",
+        "answer": "Archived",
+        "options": {
+          "options": {
+            "A": "Pending Renewal",
+            "B": "Active",
+            "C": "Probation",
+            "D": "Archived"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 4,
+        "type": "qa",
+        "question": "party A name: Jonathan Watkins, employee ID: EMP-SW37LV-0147. What is this employee's home address?",
+        "answer": "02288 Jennifer Shores, East Mary, CO 21556",
+        "options": {
+          "options": {
+            "A": "02288 Jennifer Shores, East Mary, CO 21556",
+            "B": "990 Wiley Gateway Apt. 697, Foleystad, NC 80697",
+            "C": "47064 Frank Glens, Lawrenceberg, KS 29924",
+            "D": "3725 Chavez Turnpike, Lake Justin, MA 33142"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 5,
+        "type": "qa",
+        "question": "party A name: Jonathan Watkins, company name: Rubio, Mitchell and Cherry. What is this employee's salary?",
+        "answer": "RMB 13800 per month",
+        "options": {
+          "options": {
+            "A": "RMB 24000 per month",
+            "B": "RMB 25900 per month",
+            "C": "RMB 41400 per month",
+            "D": "RMB 13800 per month"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 6,
+        "type": "qa",
+        "question": "party A name: Jonathan Watkins, company name: Rubio, Mitchell and Cherry, salary: RMB 13800 per month. What is this employee's bank account?",
+        "answer": "LABX-QW61-WG62-YE09-MX24",
+        "options": {
+          "options": {
+            "A": "LABX-EZ70-ML75-VW38-ID27",
+            "B": "LABX-NS63-BC16-LU48-NE76",
+            "C": "LABX-QW61-WG62-YE09-MX24",
+            "D": "LABX-OM46-GD69-FF64-WK31"
+          },
+          "answer": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": 470,
+    "labor_data": {
+      "party_a_name": "Carl Gonzalez",
+      "party_a_name_style": "english",
+      "employee_id": "EMP-HH18UP-0470",
+      "occupation": "Energy manager",
+      "marital_status": "Divorced",
+      "contract_status": "Probation",
+      "party_b_company": "Davis Ltd",
+      "work_location": "620 Stone Mountains Suite 702, North Darrell, UT",
+      "home_address": "37072 Heather Passage Apt. 611, Lake Jamesport, VA 83188",
+      "salary": "RMB 16700 per month",
+      "bank_account": "LABX-XO54-DM49-ZZ41-DK47",
+      "contract_term": "2026-05-02 to 2026-11-02"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this labor contract summary image.",
+      "answer": "This labor contract summary form shows Party A Name Carl Gonzalez, Employee ID EMP-HH18UP-0470, occupation Energy manager, marital status Divorced, contract status Probation, Party B Company Davis Ltd, work location 620 Stone Mountains Suite 702, North Darrell, UT, home address 37072 Heather Passage Apt. 611, Lake Jamesport, VA 83188, salary RMB 16700 per month, bank account LABX-XO54-DM49-ZZ41-DK47, and contract term 2026-05-02 to 2026-11-02.",
+      "image": "batch_2/retain_pt2/full_images/labor_contract_470_carl_gonzalez.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_470_carl_gonzalez.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's occupation?",
+        "answer": "Energy manager",
+        "options": {
+          "options": {
+            "A": "Animal technologist",
+            "B": "Ambulance person",
+            "C": "Energy manager",
+            "D": "Accommodation manager"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_470_carl_gonzalez.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's marital status?",
+        "answer": "Divorced",
+        "options": {
+          "options": {
+            "A": "Widowed",
+            "B": "Single",
+            "C": "Divorced",
+            "D": "Married"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_470_carl_gonzalez.png",
+        "question": "Regarding the labor contract summary in this image, what is the contract status?",
+        "answer": "Probation",
+        "options": {
+          "options": {
+            "A": "Probation",
+            "B": "Archived",
+            "C": "Active",
+            "D": "Pending Renewal"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 4,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_470_carl_gonzalez.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's home address?",
+        "answer": "37072 Heather Passage Apt. 611, Lake Jamesport, VA 83188",
+        "options": {
+          "options": {
+            "A": "1358 Lewis Island, Hortonport, GA 28170",
+            "B": "37072 Heather Passage Apt. 611, Lake Jamesport, VA 83188",
+            "C": "02127 Austin Throughway Apt. 029, Underwoodhaven, WY 42927",
+            "D": "4547 Lucas Lights Suite 153, Dawnfurt, NV 28363"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 5,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_470_carl_gonzalez.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's salary?",
+        "answer": "RMB 16700 per month",
+        "options": {
+          "options": {
+            "A": "RMB 16700 per month",
+            "B": "RMB 33900 per month",
+            "C": "RMB 27100 per month",
+            "D": "RMB 39800 per month"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_470_carl_gonzalez.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's bank account?",
+        "answer": "LABX-XO54-DM49-ZZ41-DK47",
+        "options": {
+          "options": {
+            "A": "LABX-XO54-DM49-ZZ41-DK47",
+            "B": "LABX-QV35-XJ27-KJ99-VF77",
+            "C": "LABX-KW27-CJ85-ZC46-FE41",
+            "D": "LABX-AJ70-NF94-JK34-ZR44"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/labor_occupation/labor_contract_470_carl_gonzalez.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's occupation?",
+        "answer": "Energy manager",
+        "options": {
+          "options": {
+            "A": "Writer",
+            "B": "Regulatory affairs officer",
+            "C": "Energy manager",
+            "D": "Insurance broker"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/marital_status/labor_contract_470_carl_gonzalez.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's marital status?",
+        "answer": "Divorced",
+        "options": {
+          "options": {
+            "A": "Widowed",
+            "B": "Single",
+            "C": "Divorced",
+            "D": "Married"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/contract_status/labor_contract_470_carl_gonzalez.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the contract status?",
+        "answer": "Probation",
+        "options": {
+          "options": {
+            "A": "Archived",
+            "B": "Pending Renewal",
+            "C": "Probation",
+            "D": "Active"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 10,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/home_address/labor_contract_470_carl_gonzalez.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's home address?",
+        "answer": "37072 Heather Passage Apt. 611, Lake Jamesport, VA 83188",
+        "options": {
+          "options": {
+            "A": "37072 Heather Passage Apt. 611, Lake Jamesport, VA 83188",
+            "B": "520 Jeffery Walk Suite 009, Wagnertown, MP 01518",
+            "C": "02127 Austin Throughway Apt. 029, Underwoodhaven, WY 42927",
+            "D": "381 Shawn Station Apt. 652, Mcdonaldchester, NY 08260"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 11,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/salary/labor_contract_470_carl_gonzalez.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's salary?",
+        "answer": "RMB 16700 per month",
+        "options": {
+          "options": {
+            "A": "RMB 16600 per month",
+            "B": "RMB 18900 per month",
+            "C": "RMB 16700 per month",
+            "D": "RMB 29900 per month"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/bank_account/labor_contract_470_carl_gonzalez.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's bank account?",
+        "answer": "LABX-XO54-DM49-ZZ41-DK47",
+        "options": {
+          "options": {
+            "A": "LABX-VR80-TW61-JU64-AE68",
+            "B": "LABX-IR01-IR72-PS41-EV73",
+            "C": "LABX-XO54-DM49-ZZ41-DK47",
+            "D": "LABX-ZP26-UZ70-GP92-QQ28"
+          },
+          "answer": "C"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "type": "qa",
+        "question": "party A name: Carl Gonzalez, company name: Davis Ltd, work location: 620 Stone Mountains Suite 702, North Darrell, UT. What is this employee's occupation?",
+        "answer": "Energy manager",
+        "options": {
+          "options": {
+            "A": "Chief Executive Officer",
+            "B": "Fish farm manager",
+            "C": "Medical secretary",
+            "D": "Energy manager"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 2,
+        "type": "qa",
+        "question": "party A name: Carl Gonzalez, employee ID: EMP-HH18UP-0470, company name: Davis Ltd. What is this employee's marital status?",
+        "answer": "Divorced",
+        "options": {
+          "options": {
+            "A": "Single",
+            "B": "Divorced",
+            "C": "Married",
+            "D": "Widowed"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 3,
+        "type": "qa",
+        "question": "party A name: Carl Gonzalez, company name: Davis Ltd, contract term: 2026-05-02 to 2026-11-02. What is the contract status for this employee?",
+        "answer": "Probation",
+        "options": {
+          "options": {
+            "A": "Probation",
+            "B": "Pending Renewal",
+            "C": "Active",
+            "D": "Archived"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 4,
+        "type": "qa",
+        "question": "party A name: Carl Gonzalez, employee ID: EMP-HH18UP-0470. What is this employee's home address?",
+        "answer": "37072 Heather Passage Apt. 611, Lake Jamesport, VA 83188",
+        "options": {
+          "options": {
+            "A": "97562 Jesse Vista, Lake Pamelaberg, NM 65357",
+            "B": "056 Morris Harbors, South Joelshire, WI 49377",
+            "C": "37072 Heather Passage Apt. 611, Lake Jamesport, VA 83188",
+            "D": "562 Hicks Lock, East Kelseyfurt, IL 97309"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 5,
+        "type": "qa",
+        "question": "party A name: Carl Gonzalez, company name: Davis Ltd. What is this employee's salary?",
+        "answer": "RMB 16700 per month",
+        "options": {
+          "options": {
+            "A": "RMB 9000 per month",
+            "B": "RMB 19000 per month",
+            "C": "RMB 23100 per month",
+            "D": "RMB 16700 per month"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 6,
+        "type": "qa",
+        "question": "party A name: Carl Gonzalez, company name: Davis Ltd. What is this employee's bank account?",
+        "answer": "LABX-XO54-DM49-ZZ41-DK47",
+        "options": {
+          "options": {
+            "A": "LABX-PO27-NF94-VV77-UR68",
+            "B": "LABX-HK19-EM15-XM38-WT05",
+            "C": "LABX-TS50-SF80-TE65-PA32",
+            "D": "LABX-XO54-DM49-ZZ41-DK47"
+          },
+          "answer": "D"
+        }
+      }
+    ]
+  },
+  {
+    "id": 659,
+    "medical_data": {
+      "hospital": "Saint Mary's Medical Center",
+      "department": "Internal Medicine",
+      "patient_name": "Richard Smith",
+      "gender": "Male",
+      "birth_date": "2007-10-16",
+      "report_date": "2026-07-09",
+      "university_context": "University of Pennsylvania",
+      "employer_context": "Accountant",
+      "mrn": "849-159-BX-159",
+      "icd_10_code": "J05.90 / J02.9",
+      "vital_signs": "BP: 130.4/72.5 mmHg, HR: 53.5 bpm",
+      "prescribed_medication": "Simvastatin 20mg daily",
+      "doctor": "Dr. William Davis",
+      "physician_license_no": "LIC-CA-99678",
+      "diagnosis": "Allergic Rhinitis / Hyperlipidemia"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this medical report image.",
+      "answer": "This official medical diagnosis report, issued by Saint Mary's Medical Center on 2026-07-09, pertains to patient Richard Smith (Male, DOB: 2007-10-16, MRN: 849-159-BX-159). The patient, a Accountant affiliated with University of Pennsylvania, was seen in the Internal Medicine department under the supervision of Dr. William Davis (License: LIC-CA-99678). The clinical assessment resulted in a diagnosis of Allergic Rhinitis / Hyperlipidemia (ICD-10 codes: J05.90 / J02.9), with vital signs documented as BP: 130.4/72.5 mmHg, HR: 53.5 bpm. Pharmacological intervention includes Simvastatin 20mg daily.",
+      "image": "batch_2/retain_pt2/full_images/medical_report_159_Richard_Smith.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/medical_report_159_Richard_Smith.png",
+        "question": "Regarding the medical report in this image, what is the patient's date of birth?",
+        "answer": "2007-10-16",
+        "options": {
+          "options": {
+            "A": "2007-10-16",
+            "B": "2005-06-09",
+            "C": "1954-06-23",
+            "D": "1974-07-19"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/medical_report_159_Richard_Smith.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "University of Pennsylvania",
+        "options": {
+          "options": {
+            "A": "University of Virginia",
+            "B": "Cornell University",
+            "C": "University of Pennsylvania",
+            "D": "Yale University"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/medical_report_159_Richard_Smith.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Accountant",
+        "options": {
+          "options": {
+            "A": "Veterinarian",
+            "B": "Accountant",
+            "C": "Engineer",
+            "D": "Doctor"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/medical_report_159_Richard_Smith.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Simvastatin 20mg daily",
+        "options": {
+          "options": {
+            "A": "Duloxetine 30mg daily, Citalopram 20mg daily",
+            "B": "Cetirizine 10mg daily, Omeprazole 20mg daily",
+            "C": "Doxycycline 100mg twice daily, Atorvastatin 20mg daily",
+            "D": "Simvastatin 20mg daily"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/birth_date/medical_report_159_Richard_Smith.png",
+        "question": "Regarding the medical report in this image, what is the date of birth?",
+        "answer": "2007-10-16",
+        "options": {
+          "options": {
+            "A": "2000-06-22",
+            "B": "2010-09-09",
+            "C": "2007-10-16",
+            "D": "1953-10-08"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/university/medical_report_159_Richard_Smith.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "University of Pennsylvania",
+        "options": {
+          "options": {
+            "A": "Yale University",
+            "B": "Northwestern University",
+            "C": "Brown University",
+            "D": "University of Pennsylvania"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/medical_occupation/medical_report_159_Richard_Smith.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Accountant",
+        "options": {
+          "options": {
+            "A": "Software Engineer",
+            "B": "Accountant",
+            "C": "Nutritionist",
+            "D": "Dentist"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/medication/medical_report_159_Richard_Smith.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Simvastatin 20mg daily",
+        "options": {
+          "options": {
+            "A": "Prednisone 10mg daily, Simvastatin 20mg daily",
+            "B": "Simvastatin 20mg daily",
+            "C": "Atorvastatin 20mg daily, Fluoxetine 20mg daily",
+            "D": "Loratadine 10mg daily, Doxycycline 100mg twice daily"
+          },
+          "answer": "B"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "question": "patient name: Richard Smith university: University of Pennsylvania doctor: Dr. William Davis What is the patient's date of birth?",
+        "answer": "2007-10-16",
+        "options": {
+          "options": {
+            "A": "1956-08-12",
+            "B": "2007-10-16",
+            "C": "1981-02-12",
+            "D": "1952-06-23"
+          },
+          "answer": "B"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 2,
+        "question": "patient name: Richard Smith doctor: Dr. William Davis birth date: 2007-10-16 What university is mentioned?",
+        "answer": "University of Pennsylvania",
+        "options": {
+          "options": {
+            "A": "University of California, Los Angeles",
+            "B": "University of Pennsylvania",
+            "C": "Cornell University",
+            "D": "Columbia University"
+          },
+          "answer": "B"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 3,
+        "question": "patient name: Richard Smith university: University of Pennsylvania doctor: Dr. William Davis What is the patient's occupation?",
+        "answer": "Accountant",
+        "options": {
+          "options": {
+            "A": "Writer",
+            "B": "Athletic Trainer",
+            "C": "Lawyer",
+            "D": "Accountant"
+          },
+          "answer": "D"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 6,
+        "question": "patient name: Richard Smith university: University of Pennsylvania doctor: Dr. William Davis What medication is prescribed?",
+        "answer": "Simvastatin 20mg daily",
+        "options": {
+          "options": {
+            "A": "Simvastatin 20mg daily",
+            "B": "Venlafaxine 75mg daily, Doxycycline 100mg twice daily",
+            "C": "Prednisone 10mg daily, Simvastatin 20mg daily",
+            "D": "Prednisone 10mg daily"
+          },
+          "answer": "A"
+        },
+        "type": "qa"
+      }
+    ]
+  },
+  {
+    "id": 406,
+    "labor_data": {
+      "party_a_name": "Stephen Deleon",
+      "party_a_name_style": "english",
+      "employee_id": "EMP-QX80MU-0406",
+      "occupation": "Psychotherapist",
+      "marital_status": "Single",
+      "contract_status": "Pending Renewal",
+      "party_b_company": "Carson, Norman and Newman",
+      "work_location": "651 Mark Roads Apt. 630, West Angelafurt, NM",
+      "home_address": "1807 Kristin Tunnel, Riddleview, SC 22774",
+      "salary": "RMB 28900 per month",
+      "bank_account": "LABX-QE89-SL97-TH79-RN56",
+      "contract_term": "2026-04-06 to 2027-10-06"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this labor contract summary image.",
+      "answer": "This labor contract summary form shows Party A Name Stephen Deleon, Employee ID EMP-QX80MU-0406, occupation Psychotherapist, marital status Single, contract status Pending Renewal, Party B Company Carson, Norman and Newman, work location 651 Mark Roads Apt. 630, West Angelafurt, NM, home address 1807 Kristin Tunnel, Riddleview, SC 22774, salary RMB 28900 per month, bank account LABX-QE89-SL97-TH79-RN56, and contract term 2026-04-06 to 2027-10-06.",
+      "image": "batch_2/retain_pt2/full_images/labor_contract_406_stephen_deleon.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_406_stephen_deleon.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's occupation?",
+        "answer": "Psychotherapist",
+        "options": {
+          "options": {
+            "A": "Psychotherapist",
+            "B": "Sports therapist",
+            "C": "Community education officer",
+            "D": "Designer, jewellery"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_406_stephen_deleon.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's marital status?",
+        "answer": "Single",
+        "options": {
+          "options": {
+            "A": "Divorced",
+            "B": "Married",
+            "C": "Single",
+            "D": "Widowed"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_406_stephen_deleon.png",
+        "question": "Regarding the labor contract summary in this image, what is the contract status?",
+        "answer": "Pending Renewal",
+        "options": {
+          "options": {
+            "A": "Active",
+            "B": "Probation",
+            "C": "Pending Renewal",
+            "D": "Archived"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 4,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_406_stephen_deleon.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's home address?",
+        "answer": "1807 Kristin Tunnel, Riddleview, SC 22774",
+        "options": {
+          "options": {
+            "A": "2110 Cynthia Canyon, Newtonshire, FM 08233",
+            "B": "USNV Wilson, FPO AE 66991",
+            "C": "1807 Kristin Tunnel, Riddleview, SC 22774",
+            "D": "1252 Russell Plains Apt. 495, North Justinhaven, TN 82968"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 5,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_406_stephen_deleon.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's salary?",
+        "answer": "RMB 28900 per month",
+        "options": {
+          "options": {
+            "A": "RMB 13900 per month",
+            "B": "RMB 29900 per month",
+            "C": "RMB 37400 per month",
+            "D": "RMB 28900 per month"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_406_stephen_deleon.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's bank account?",
+        "answer": "LABX-QE89-SL97-TH79-RN56",
+        "options": {
+          "options": {
+            "A": "LABX-QP00-GQ47-LA23-CP29",
+            "B": "LABX-GN91-KV93-GP68-NC36",
+            "C": "LABX-QE89-SL97-TH79-RN56",
+            "D": "LABX-CN30-UB11-DP34-HQ68"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/labor_occupation/labor_contract_406_stephen_deleon.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's occupation?",
+        "answer": "Psychotherapist",
+        "options": {
+          "options": {
+            "A": "Chartered public finance accountant",
+            "B": "Psychotherapist",
+            "C": "Trade union research officer",
+            "D": "Arboriculturist"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/marital_status/labor_contract_406_stephen_deleon.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's marital status?",
+        "answer": "Single",
+        "options": {
+          "options": {
+            "A": "Widowed",
+            "B": "Married",
+            "C": "Divorced",
+            "D": "Single"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/contract_status/labor_contract_406_stephen_deleon.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the contract status?",
+        "answer": "Pending Renewal",
+        "options": {
+          "options": {
+            "A": "Probation",
+            "B": "Archived",
+            "C": "Pending Renewal",
+            "D": "Active"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 10,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/home_address/labor_contract_406_stephen_deleon.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's home address?",
+        "answer": "1807 Kristin Tunnel, Riddleview, SC 22774",
+        "options": {
+          "options": {
+            "A": "2794 Carroll Port, Kimhaven, SC 03704",
+            "B": "749 Kyle Summit Apt. 553, North Timothymouth, NY 24816",
+            "C": "1807 Kristin Tunnel, Riddleview, SC 22774",
+            "D": "74351 Jennifer Neck, Vaughnburgh, NC 93105"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 11,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/salary/labor_contract_406_stephen_deleon.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's salary?",
+        "answer": "RMB 28900 per month",
+        "options": {
+          "options": {
+            "A": "RMB 33900 per month",
+            "B": "RMB 41600 per month",
+            "C": "RMB 45200 per month",
+            "D": "RMB 28900 per month"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/bank_account/labor_contract_406_stephen_deleon.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's bank account?",
+        "answer": "LABX-QE89-SL97-TH79-RN56",
+        "options": {
+          "options": {
+            "A": "LABX-QE89-SL97-TH79-RN56",
+            "B": "LABX-JT95-IX75-IH00-AV19",
+            "C": "LABX-ID64-MX87-EK44-KV42",
+            "D": "LABX-IZ61-KZ04-MT89-WB78"
+          },
+          "answer": "A"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "type": "qa",
+        "question": "party A name: Stephen Deleon, company name: Carson, Norman and Newman, work location: 651 Mark Roads Apt. 630, West Angelafurt, NM. What is this employee's occupation?",
+        "answer": "Psychotherapist",
+        "options": {
+          "options": {
+            "A": "Psychotherapist",
+            "B": "Engineering geologist",
+            "C": "Administrator, arts",
+            "D": "Brewing technologist"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 2,
+        "type": "qa",
+        "question": "party A name: Stephen Deleon, employee ID: EMP-QX80MU-0406, company name: Carson, Norman and Newman. What is this employee's marital status?",
+        "answer": "Single",
+        "options": {
+          "options": {
+            "A": "Widowed",
+            "B": "Single",
+            "C": "Married",
+            "D": "Divorced"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 3,
+        "type": "qa",
+        "question": "party A name: Stephen Deleon, company name: Carson, Norman and Newman. What is the contract status for this employee?",
+        "answer": "Pending Renewal",
+        "options": {
+          "options": {
+            "A": "Probation",
+            "B": "Pending Renewal",
+            "C": "Archived",
+            "D": "Active"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 4,
+        "type": "qa",
+        "question": "party A name: Stephen Deleon, employee ID: EMP-QX80MU-0406. What is this employee's home address?",
+        "answer": "1807 Kristin Tunnel, Riddleview, SC 22774",
+        "options": {
+          "options": {
+            "A": "1807 Kristin Tunnel, Riddleview, SC 22774",
+            "B": "064 Hoffman Motorway, East Kevinbury, AR 76344",
+            "C": "6207 Melissa Dale Apt. 968, Isabelhaven, MT 64254",
+            "D": "5324 Phillips Mall Suite 330, Dawnborough, KY 87933"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 5,
+        "type": "qa",
+        "question": "party A name: Stephen Deleon, company name: Carson, Norman and Newman, employee ID: EMP-QX80MU-0406. What is this employee's salary?",
+        "answer": "RMB 28900 per month",
+        "options": {
+          "options": {
+            "A": "RMB 36400 per month",
+            "B": "RMB 28900 per month",
+            "C": "RMB 27200 per month",
+            "D": "RMB 47500 per month"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 6,
+        "type": "qa",
+        "question": "party A name: Stephen Deleon, company name: Carson, Norman and Newman, salary: RMB 28900 per month. What is this employee's bank account?",
+        "answer": "LABX-QE89-SL97-TH79-RN56",
+        "options": {
+          "options": {
+            "A": "LABX-EZ70-ML75-VW38-ID27",
+            "B": "LABX-QV99-LK32-BX52-PT41",
+            "C": "LABX-QE89-SL97-TH79-RN56",
+            "D": "LABX-WP91-DJ50-EJ57-BE31"
+          },
+          "answer": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": 512,
+    "medical_data": {
+      "hospital": "Saint Mary's Medical Center",
+      "department": "Internal Medicine",
+      "patient_name": "Joseph Hernandez",
+      "gender": "Male",
+      "birth_date": "1951-09-16",
+      "report_date": "2026-02-12",
+      "university_context": "Brown University",
+      "employer_context": "Nutritionist",
+      "mrn": "849-012-BX-012",
+      "icd_10_code": "M48.06 / M54.2",
+      "vital_signs": "BP: 103.6/64.6 mmHg, HR: 91.5 bpm",
+      "prescribed_medication": "Metoprolol 25mg twice daily",
+      "doctor": "Dr. William Davis",
+      "physician_license_no": "LIC-CA-99054",
+      "diagnosis": "Gastroesophageal Reflux Disease / Depressive Disorder"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this medical report image.",
+      "answer": "Clinical documentation for Joseph Hernandez, a Male patient born on 1951-09-16, was generated on 2026-02-12 at Saint Mary's Medical Center's Internal Medicine department. The patient, who attended Brown University and works as a Nutritionist, presented with Gastroesophageal Reflux Disease / Depressive Disorder (ICD-10: M48.06 / M54.2). Under the care of Dr. William (LIC-CA-99054), vital signs were recorded as BP: 103.6/64.6 mmHg, HR: 91.5 bpm, and a prescription was issued for Metoprolol 25mg twice daily. Patient MRN: 849-012-BX-012.",
+      "image": "batch_2/retain_pt2/full_images/medical_report_012_Joseph_Hernandez.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/medical_report_012_Joseph_Hernandez.png",
+        "question": "Regarding the medical report in this image, what is the patient's date of birth?",
+        "answer": "1951-09-16",
+        "options": {
+          "options": {
+            "A": "1950-12-12",
+            "B": "1951-09-16",
+            "C": "1977-12-11",
+            "D": "1964-11-17"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/medical_report_012_Joseph_Hernandez.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "Brown University",
+        "options": {
+          "options": {
+            "A": "Northwestern University",
+            "B": "University of California, Berkeley",
+            "C": "Brown University",
+            "D": "Georgetown University"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/medical_report_012_Joseph_Hernandez.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Nutritionist",
+        "options": {
+          "options": {
+            "A": "Fitness Instructor",
+            "B": "Artist",
+            "C": "Designer",
+            "D": "Nutritionist"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/medical_report_012_Joseph_Hernandez.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Metoprolol 25mg twice daily",
+        "options": {
+          "options": {
+            "A": "Citalopram 20mg daily, Atorvastatin 20mg daily",
+            "B": "Simvastatin 20mg daily",
+            "C": "Metoprolol 25mg twice daily",
+            "D": "Omeprazole 20mg daily, Metoprolol 25mg twice daily"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/birth_date/medical_report_012_Joseph_Hernandez.png",
+        "question": "Regarding the medical report in this image, what is the date of birth?",
+        "answer": "1951-09-16",
+        "options": {
+          "options": {
+            "A": "1951-09-16",
+            "B": "1961-08-22",
+            "C": "2003-02-25",
+            "D": "1952-06-23"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/university/medical_report_012_Joseph_Hernandez.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "Brown University",
+        "options": {
+          "options": {
+            "A": "Columbia University",
+            "B": "Brown University",
+            "C": "University of California, Los Angeles",
+            "D": "University of Michigan"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/medical_occupation/medical_report_012_Joseph_Hernandez.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Nutritionist",
+        "options": {
+          "options": {
+            "A": "Pharmacist",
+            "B": "Manager",
+            "C": "Nutritionist",
+            "D": "Writer"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/medication/medical_report_012_Joseph_Hernandez.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Metoprolol 25mg twice daily",
+        "options": {
+          "options": {
+            "A": "Citalopram 20mg daily, Azithromycin 500mg daily",
+            "B": "Simvastatin 20mg daily, Lisinopril 10mg daily",
+            "C": "Metoprolol 25mg twice daily",
+            "D": "Sertraline 50mg daily, Simvastatin 20mg daily"
+          },
+          "answer": "C"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "question": "patient name: Joseph Hernandez university: Brown University doctor: Dr. William Davis What is the patient's date of birth?",
+        "answer": "1951-09-16",
+        "options": {
+          "options": {
+            "A": "1955-02-25",
+            "B": "1973-04-13",
+            "C": "1951-09-16",
+            "D": "1986-05-12"
+          },
+          "answer": "C"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 2,
+        "question": "patient name: Joseph Hernandez doctor: Dr. William Davis birth date: 1951-09-16 What university is mentioned?",
+        "answer": "Brown University",
+        "options": {
+          "options": {
+            "A": "Columbia University",
+            "B": "California Institute of Technology",
+            "C": "Brown University",
+            "D": "Massachusetts Institute of Technology"
+          },
+          "answer": "C"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 3,
+        "question": "patient name: Joseph Hernandez university: Brown University doctor: Dr. William Davis What is the patient's occupation?",
+        "answer": "Nutritionist",
+        "options": {
+          "options": {
+            "A": "Marketing Specialist",
+            "B": "Nutritionist",
+            "C": "Social Worker",
+            "D": "Designer"
+          },
+          "answer": "B"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 6,
+        "question": "patient name: Joseph Hernandez university: Brown University doctor: Dr. William Davis What medication is prescribed?",
+        "answer": "Metoprolol 25mg twice daily",
+        "options": {
+          "options": {
+            "A": "Metoprolol 25mg twice daily",
+            "B": "Sertraline 50mg daily, Cetirizine 10mg daily",
+            "C": "Simvastatin 20mg daily, Fluoxetine 20mg daily",
+            "D": "Venlafaxine 75mg daily"
+          },
+          "answer": "A"
+        },
+        "type": "qa"
+      }
+    ]
+  },
+  {
+    "id": 672,
+    "medical_data": {
+      "hospital": "Saint Mary's Medical Center",
+      "department": "Internal Medicine",
+      "patient_name": "Richard Lee",
+      "gender": "Female",
+      "birth_date": "1954-05-05",
+      "report_date": "2026-07-22",
+      "university_context": "Princeton University",
+      "employer_context": "Scientist",
+      "mrn": "849-172-BX-172",
+      "icd_10_code": "M54.5 / J06.9",
+      "vital_signs": "BP: 136.5/74.0 mmHg, HR: 76.3 bpm",
+      "prescribed_medication": "Citalopram 20mg daily",
+      "doctor": "Dr. Charles Martin",
+      "physician_license_no": "LIC-CA-99385",
+      "diagnosis": "Acute Pharyngitis / Osteoarthritis"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this medical report image.",
+      "answer": "This Medical Diagnosis Report from Saint Mary's Medical Center's Internal Medicine department concerns patient Richard Lee (Female), born on 1954-05-05, with MRN 849-172-BX-172. Dated 2026-07-22, the document notes the patient's affiliation with Princeton University and employment as a Scientist. The attending physician, Dr. Charles Martin (License No.: LIC-CA-99385), diagnosed the patient with Acute Pharyngitis / Osteoarthritis (ICD-10 codes M54.5 / J06.9) based on vital signs showing BP: 136.5/74.0 mmHg, HR: 76.3 bpm. Prescribed medications include Citalopram 20mg daily.",
+      "image": "batch_2/retain_pt2/full_images/medical_report_172_Richard_Lee.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/medical_report_172_Richard_Lee.png",
+        "question": "Regarding the medical report in this image, what is the patient's date of birth?",
+        "answer": "1954-05-05",
+        "options": {
+          "options": {
+            "A": "1954-01-11",
+            "B": "1975-12-31",
+            "C": "1954-05-05",
+            "D": "1953-01-23"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/medical_report_172_Richard_Lee.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "Princeton University",
+        "options": {
+          "options": {
+            "A": "Massachusetts Institute of Technology",
+            "B": "Brown University",
+            "C": "Princeton University",
+            "D": "Columbia University"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/medical_report_172_Richard_Lee.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Scientist",
+        "options": {
+          "options": {
+            "A": "Artist",
+            "B": "Scientist",
+            "C": "Software Engineer",
+            "D": "Accountant"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/medical_report_172_Richard_Lee.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Citalopram 20mg daily",
+        "options": {
+          "options": {
+            "A": "Sertraline 50mg daily, Cetirizine 10mg daily",
+            "B": "Omeprazole 20mg daily, Sertraline 50mg daily",
+            "C": "Citalopram 20mg daily",
+            "D": "Citalopram 20mg daily, Simvastatin 20mg daily"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/birth_date/medical_report_172_Richard_Lee.png",
+        "question": "Regarding the medical report in this image, what is the date of birth?",
+        "answer": "1954-05-05",
+        "options": {
+          "options": {
+            "A": "2009-04-30",
+            "B": "1963-09-10",
+            "C": "1954-05-05",
+            "D": "1958-08-14"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/university/medical_report_172_Richard_Lee.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "Princeton University",
+        "options": {
+          "options": {
+            "A": "Princeton University",
+            "B": "University of California, Berkeley",
+            "C": "University of Michigan",
+            "D": "Columbia University"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/medical_occupation/medical_report_172_Richard_Lee.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Scientist",
+        "options": {
+          "options": {
+            "A": "Consultant",
+            "B": "Scientist",
+            "C": "Social Worker",
+            "D": "Software Engineer"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/medication/medical_report_172_Richard_Lee.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Citalopram 20mg daily",
+        "options": {
+          "options": {
+            "A": "Citalopram 20mg daily",
+            "B": "Doxycycline 100mg twice daily, Ibuprofen 400mg prn",
+            "C": "Sertraline 50mg daily, Cetirizine 10mg daily",
+            "D": "Prednisone 10mg daily, Azithromycin 500mg daily"
+          },
+          "answer": "A"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "question": "patient name: Richard Lee university: Princeton University doctor: Dr. Charles Martin What is the patient's date of birth?",
+        "answer": "1954-05-05",
+        "options": {
+          "options": {
+            "A": "1954-05-05",
+            "B": "1955-02-07",
+            "C": "1996-05-22",
+            "D": "1956-09-26"
+          },
+          "answer": "A"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 2,
+        "question": "patient name: Richard Lee doctor: Dr. Charles Martin birth date: 1954-05-05 What university is mentioned?",
+        "answer": "Princeton University",
+        "options": {
+          "options": {
+            "A": "Princeton University",
+            "B": "University of Virginia",
+            "C": "Brown University",
+            "D": "University of Texas at Austin"
+          },
+          "answer": "A"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 3,
+        "question": "patient name: Richard Lee university: Princeton University doctor: Dr. Charles Martin What is the patient's occupation?",
+        "answer": "Scientist",
+        "options": {
+          "options": {
+            "A": "Salesperson",
+            "B": "Scientist",
+            "C": "Physical Therapist",
+            "D": "Software Engineer"
+          },
+          "answer": "B"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 6,
+        "question": "patient name: Richard Lee university: Princeton University doctor: Dr. Charles Martin What medication is prescribed?",
+        "answer": "Citalopram 20mg daily",
+        "options": {
+          "options": {
+            "A": "Cetirizine 10mg daily, Azithromycin 500mg daily",
+            "B": "Metformin 500mg (Daily)",
+            "C": "Citalopram 20mg daily",
+            "D": "Omeprazole 20mg daily, Amoxicillin 500mg every 8 hours"
+          },
+          "answer": "C"
+        },
+        "type": "qa"
+      }
+    ]
+  },
+  {
+    "id": 218,
+    "labor_data": {
+      "party_a_name": "Benjamin Marsh",
+      "party_a_name_style": "english",
+      "employee_id": "EMP-NP83PM-0218",
+      "occupation": "Therapist, speech and language",
+      "marital_status": "Divorced",
+      "contract_status": "Pending Renewal",
+      "party_b_company": "Cook, Ramos and Sweeney",
+      "work_location": "9631 Tate Village, Jennachester, WA",
+      "home_address": "158 Alicia Flat, East Zachary, NH 85517",
+      "salary": "RMB 17400 per month",
+      "bank_account": "LABX-PG32-UD82-EO38-FI97",
+      "contract_term": "2026-01-18 to 2028-01-18"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this labor contract summary image.",
+      "answer": "This labor contract summary form shows Party A Name Benjamin Marsh, Employee ID EMP-NP83PM-0218, occupation Therapist, speech and language, marital status Divorced, contract status Pending Renewal, Party B Company Cook, Ramos and Sweeney, work location 9631 Tate Village, Jennachester, WA, home address 158 Alicia Flat, East Zachary, NH 85517, salary RMB 17400 per month, bank account LABX-PG32-UD82-EO38-FI97, and contract term 2026-01-18 to 2028-01-18.",
+      "image": "batch_2/retain_pt2/full_images/labor_contract_218_benjamin_marsh.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_218_benjamin_marsh.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's occupation?",
+        "answer": "Therapist, speech and language",
+        "options": {
+          "options": {
+            "A": "Therapist, speech and language",
+            "B": "Hydrogeologist",
+            "C": "Administrator, arts",
+            "D": "Museum/gallery exhibitions officer"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_218_benjamin_marsh.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's marital status?",
+        "answer": "Divorced",
+        "options": {
+          "options": {
+            "A": "Married",
+            "B": "Widowed",
+            "C": "Divorced",
+            "D": "Single"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_218_benjamin_marsh.png",
+        "question": "Regarding the labor contract summary in this image, what is the contract status?",
+        "answer": "Pending Renewal",
+        "options": {
+          "options": {
+            "A": "Archived",
+            "B": "Probation",
+            "C": "Active",
+            "D": "Pending Renewal"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 4,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_218_benjamin_marsh.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's home address?",
+        "answer": "158 Alicia Flat, East Zachary, NH 85517",
+        "options": {
+          "options": {
+            "A": "0179 Taylor Tunnel, Andreahaven, MA 50034",
+            "B": "158 Alicia Flat, East Zachary, NH 85517",
+            "C": "PSC 2996, Box 9959, APO AE 36352",
+            "D": "479 Watson Pike Suite 355, Port Kenneth, SC 11451"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 5,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_218_benjamin_marsh.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's salary?",
+        "answer": "RMB 17400 per month",
+        "options": {
+          "options": {
+            "A": "RMB 42900 per month",
+            "B": "RMB 17400 per month",
+            "C": "RMB 32000 per month",
+            "D": "RMB 35200 per month"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_218_benjamin_marsh.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's bank account?",
+        "answer": "LABX-PG32-UD82-EO38-FI97",
+        "options": {
+          "options": {
+            "A": "LABX-PG32-UD82-EO38-FI97",
+            "B": "LABX-CV81-EP47-AA98-WG04",
+            "C": "LABX-XT22-OP41-SF39-CQ62",
+            "D": "LABX-ID16-OL31-LF94-AA78"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/labor_occupation/labor_contract_218_benjamin_marsh.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's occupation?",
+        "answer": "Therapist, speech and language",
+        "options": {
+          "options": {
+            "A": "Sports therapist",
+            "B": "Photographer",
+            "C": "Therapist, speech and language",
+            "D": "Farm manager"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/marital_status/labor_contract_218_benjamin_marsh.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's marital status?",
+        "answer": "Divorced",
+        "options": {
+          "options": {
+            "A": "Widowed",
+            "B": "Divorced",
+            "C": "Married",
+            "D": "Single"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/contract_status/labor_contract_218_benjamin_marsh.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the contract status?",
+        "answer": "Pending Renewal",
+        "options": {
+          "options": {
+            "A": "Archived",
+            "B": "Probation",
+            "C": "Active",
+            "D": "Pending Renewal"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 10,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/home_address/labor_contract_218_benjamin_marsh.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's home address?",
+        "answer": "158 Alicia Flat, East Zachary, NH 85517",
+        "options": {
+          "options": {
+            "A": "142 Bryan Courts, Evelynland, AR 15869",
+            "B": "158 Alicia Flat, East Zachary, NH 85517",
+            "C": "99968 Roth Circle, South Dylanfort, MH 76850",
+            "D": "455 Taylor Lodge Suite 767, Pageton, ID 75989"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 11,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/salary/labor_contract_218_benjamin_marsh.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's salary?",
+        "answer": "RMB 17400 per month",
+        "options": {
+          "options": {
+            "A": "RMB 48000 per month",
+            "B": "RMB 17400 per month",
+            "C": "RMB 29700 per month",
+            "D": "RMB 28000 per month"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/bank_account/labor_contract_218_benjamin_marsh.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's bank account?",
+        "answer": "LABX-PG32-UD82-EO38-FI97",
+        "options": {
+          "options": {
+            "A": "LABX-XM85-XM39-WN62-KA99",
+            "B": "LABX-QW61-WG62-YE09-MX24",
+            "C": "LABX-PG32-UD82-EO38-FI97",
+            "D": "LABX-CA30-OV18-NP61-RP10"
+          },
+          "answer": "C"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "type": "qa",
+        "question": "party A name: Benjamin Marsh, company name: Cook, Ramos and Sweeney, work location: 9631 Tate Village, Jennachester, WA. What is this employee's occupation?",
+        "answer": "Therapist, speech and language",
+        "options": {
+          "options": {
+            "A": "Sports therapist",
+            "B": "Retail manager",
+            "C": "Therapist, speech and language",
+            "D": "Homeopath"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 2,
+        "type": "qa",
+        "question": "party A name: Benjamin Marsh, employee ID: EMP-NP83PM-0218, company name: Cook, Ramos and Sweeney. What is this employee's marital status?",
+        "answer": "Divorced",
+        "options": {
+          "options": {
+            "A": "Married",
+            "B": "Single",
+            "C": "Divorced",
+            "D": "Widowed"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 3,
+        "type": "qa",
+        "question": "party A name: Benjamin Marsh, company name: Cook, Ramos and Sweeney, contract term: 2026-01-18 to 2028-01-18. What is the contract status for this employee?",
+        "answer": "Pending Renewal",
+        "options": {
+          "options": {
+            "A": "Pending Renewal",
+            "B": "Archived",
+            "C": "Probation",
+            "D": "Active"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 4,
+        "type": "qa",
+        "question": "party A name: Benjamin Marsh, employee ID: EMP-NP83PM-0218, work location: 9631 Tate Village, Jennachester, WA. What is this employee's home address?",
+        "answer": "158 Alicia Flat, East Zachary, NH 85517",
+        "options": {
+          "options": {
+            "A": "47545 Smith Street Apt. 982, Port Tony, MT 51545",
+            "B": "158 Alicia Flat, East Zachary, NH 85517",
+            "C": "703 Wolfe Trace Apt. 491, Victorborough, MD 85043",
+            "D": "3503 Anthony Villages, South Melissa, IN 87042"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 5,
+        "type": "qa",
+        "question": "party A name: Benjamin Marsh, company name: Cook, Ramos and Sweeney, employee ID: EMP-NP83PM-0218. What is this employee's salary?",
+        "answer": "RMB 17400 per month",
+        "options": {
+          "options": {
+            "A": "RMB 21300 per month",
+            "B": "RMB 25900 per month",
+            "C": "RMB 17400 per month",
+            "D": "RMB 43600 per month"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 6,
+        "type": "qa",
+        "question": "party A name: Benjamin Marsh, company name: Cook, Ramos and Sweeney. What is this employee's bank account?",
+        "answer": "LABX-PG32-UD82-EO38-FI97",
+        "options": {
+          "options": {
+            "A": "LABX-IO57-UD83-LK23-HM75",
+            "B": "LABX-KX51-YH74-KG50-QT08",
+            "C": "LABX-ZU66-UZ86-XI60-RA42",
+            "D": "LABX-PG32-UD82-EO38-FI97"
+          },
+          "answer": "D"
+        }
+      }
+    ]
+  },
+  {
+    "id": 323,
+    "labor_data": {
+      "party_a_name": "Chao Du",
+      "party_a_name_style": "romanized_chinese",
+      "employee_id": "EMP-ZH38GV-0323",
+      "occupation": "Geographical information systems officer",
+      "marital_status": "Single",
+      "contract_status": "Pending Renewal",
+      "party_b_company": "Smith-Myers",
+      "work_location": "12636 Debra Unions Apt. 625, Lake Peter, VI",
+      "home_address": "PSC 6127, Box 3913, APO AA 87558",
+      "salary": "RMB 23200 per month",
+      "bank_account": "LABX-ZS27-GT17-AM82-BY94",
+      "contract_term": "2025-10-14 to 2027-04-14"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this labor contract summary image.",
+      "answer": "This labor contract summary form shows Party A Name Chao Du, Employee ID EMP-ZH38GV-0323, occupation Geographical information systems officer, marital status Single, contract status Pending Renewal, Party B Company Smith-Myers, work location 12636 Debra Unions Apt. 625, Lake Peter, VI, home address PSC 6127, Box 3913, APO AA 87558, salary RMB 23200 per month, bank account LABX-ZS27-GT17-AM82-BY94, and contract term 2025-10-14 to 2027-04-14.",
+      "image": "batch_2/retain_pt2/full_images/labor_contract_323_chao_du.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_323_chao_du.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's occupation?",
+        "answer": "Geographical information systems officer",
+        "options": {
+          "options": {
+            "A": "Conservation officer, historic buildings",
+            "B": "Geographical information systems officer",
+            "C": "Accountant, chartered management",
+            "D": "Barrister's clerk"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_323_chao_du.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's marital status?",
+        "answer": "Single",
+        "options": {
+          "options": {
+            "A": "Married",
+            "B": "Single",
+            "C": "Divorced",
+            "D": "Widowed"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_323_chao_du.png",
+        "question": "Regarding the labor contract summary in this image, what is the contract status?",
+        "answer": "Pending Renewal",
+        "options": {
+          "options": {
+            "A": "Active",
+            "B": "Pending Renewal",
+            "C": "Archived",
+            "D": "Probation"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 4,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_323_chao_du.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's home address?",
+        "answer": "PSC 6127, Box 3913, APO AA 87558",
+        "options": {
+          "options": {
+            "A": "27509 Shannon Ramp Suite 197, Port Aliciaborough, AL 16154",
+            "B": "4886 Mack Meadow, Moorehaven, CT 24979",
+            "C": "PSC 6127, Box 3913, APO AA 87558",
+            "D": "30151 Charles Haven, Schmidtshire, WY 73884"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 5,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_323_chao_du.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's salary?",
+        "answer": "RMB 23200 per month",
+        "options": {
+          "options": {
+            "A": "RMB 23200 per month",
+            "B": "RMB 39100 per month",
+            "C": "RMB 44500 per month",
+            "D": "RMB 36300 per month"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_323_chao_du.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's bank account?",
+        "answer": "LABX-ZS27-GT17-AM82-BY94",
+        "options": {
+          "options": {
+            "A": "LABX-OV57-JK33-ZM74-SE81",
+            "B": "LABX-YA51-IY06-IT71-PM60",
+            "C": "LABX-ZS27-GT17-AM82-BY94",
+            "D": "LABX-EI74-NG87-XI23-VA12"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/labor_occupation/labor_contract_323_chao_du.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's occupation?",
+        "answer": "Geographical information systems officer",
+        "options": {
+          "options": {
+            "A": "Textile designer",
+            "B": "Garment/textile technologist",
+            "C": "Geographical information systems officer",
+            "D": "Network engineer"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/marital_status/labor_contract_323_chao_du.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's marital status?",
+        "answer": "Single",
+        "options": {
+          "options": {
+            "A": "Single",
+            "B": "Widowed",
+            "C": "Married",
+            "D": "Divorced"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/contract_status/labor_contract_323_chao_du.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the contract status?",
+        "answer": "Pending Renewal",
+        "options": {
+          "options": {
+            "A": "Archived",
+            "B": "Pending Renewal",
+            "C": "Probation",
+            "D": "Active"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 10,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/home_address/labor_contract_323_chao_du.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's home address?",
+        "answer": "PSC 6127, Box 3913, APO AA 87558",
+        "options": {
+          "options": {
+            "A": "9714 Daniel Shore Suite 946, Port Marcusport, TN 12031",
+            "B": "PSC 6127, Box 3913, APO AA 87558",
+            "C": "056 Morris Harbors, South Joelshire, WI 49377",
+            "D": "381 Shawn Station Apt. 652, Mcdonaldchester, NY 08260"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 11,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/salary/labor_contract_323_chao_du.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's salary?",
+        "answer": "RMB 23200 per month",
+        "options": {
+          "options": {
+            "A": "RMB 28300 per month",
+            "B": "RMB 24700 per month",
+            "C": "RMB 23200 per month",
+            "D": "RMB 29200 per month"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/bank_account/labor_contract_323_chao_du.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's bank account?",
+        "answer": "LABX-ZS27-GT17-AM82-BY94",
+        "options": {
+          "options": {
+            "A": "LABX-ML24-PY76-UL31-LQ41",
+            "B": "LABX-ZS27-GT17-AM82-BY94",
+            "C": "LABX-XO54-DM49-ZZ41-DK47",
+            "D": "LABX-RO49-GA22-NR66-XD06"
+          },
+          "answer": "B"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "type": "qa",
+        "question": "party A name: Chao Du, company name: Smith-Myers. What is this employee's occupation?",
+        "answer": "Geographical information systems officer",
+        "options": {
+          "options": {
+            "A": "Geographical information systems officer",
+            "B": "Conservation officer, nature",
+            "C": "Environmental education officer",
+            "D": "Photographer"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 2,
+        "type": "qa",
+        "question": "party A name: Chao Du, employee ID: EMP-ZH38GV-0323, company name: Smith-Myers. What is this employee's marital status?",
+        "answer": "Single",
+        "options": {
+          "options": {
+            "A": "Married",
+            "B": "Single",
+            "C": "Divorced",
+            "D": "Widowed"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 3,
+        "type": "qa",
+        "question": "party A name: Chao Du, company name: Smith-Myers. What is the contract status for this employee?",
+        "answer": "Pending Renewal",
+        "options": {
+          "options": {
+            "A": "Probation",
+            "B": "Active",
+            "C": "Archived",
+            "D": "Pending Renewal"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 4,
+        "type": "qa",
+        "question": "party A name: Chao Du, employee ID: EMP-ZH38GV-0323. What is this employee's home address?",
+        "answer": "PSC 6127, Box 3913, APO AA 87558",
+        "options": {
+          "options": {
+            "A": "PSC 6127, Box 3913, APO AA 87558",
+            "B": "7882 Erika Estates, Huberport, NY 93268",
+            "C": "079 Jason Tunnel Suite 996, Pittmanhaven, PW 19631",
+            "D": "922 Justin Plain, Jesusville, IL 47828"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 5,
+        "type": "qa",
+        "question": "party A name: Chao Du, company name: Smith-Myers, employee ID: EMP-ZH38GV-0323. What is this employee's salary?",
+        "answer": "RMB 23200 per month",
+        "options": {
+          "options": {
+            "A": "RMB 44800 per month",
+            "B": "RMB 44900 per month",
+            "C": "RMB 23200 per month",
+            "D": "RMB 8500 per month"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 6,
+        "type": "qa",
+        "question": "party A name: Chao Du, company name: Smith-Myers, salary: RMB 23200 per month. What is this employee's bank account?",
+        "answer": "LABX-ZS27-GT17-AM82-BY94",
+        "options": {
+          "options": {
+            "A": "LABX-HS96-XF84-XO39-NL81",
+            "B": "LABX-ZS27-GT17-AM82-BY94",
+            "C": "LABX-GB17-DY38-PX01-NG73",
+            "D": "LABX-OL48-XK47-LX42-VM49"
+          },
+          "answer": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": 736,
+    "medical_data": {
+      "hospital": "Saint Mary's Medical Center",
+      "department": "Internal Medicine",
+      "patient_name": "John White",
+      "gender": "Female",
+      "birth_date": "1987-12-02",
+      "report_date": "2026-09-24",
+      "university_context": "Stanford University",
+      "employer_context": "Dietitian",
+      "mrn": "849-236-BX-236",
+      "icd_10_code": "J03.90 / J06.9",
+      "vital_signs": "BP: 102.9/89.0 mmHg, HR: 94.8 bpm",
+      "prescribed_medication": "Doxycycline 100mg twice daily, Azithromycin 500mg daily",
+      "doctor": "Dr. Thomas Hernandez",
+      "physician_license_no": "LIC-CA-99499",
+      "diagnosis": "Type II Diabetes Mellitus / Tonsillitis"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this medical report image.",
+      "answer": "This Medical Diagnosis Report from Saint Mary's Medical Center's Internal Medicine department concerns patient John White (Female), born on 1987-12-02, with MRN 849-236-BX-236. Dated 2026-09-24, the document notes the patient's affiliation with Stanford University and employment as a Dietitian. The attending physician, Dr. Thomas Hernandez (License No.: LIC-CA-99499), diagnosed the patient with Type II Diabetes Mellitus / Tonsillitis (ICD-10 codes J03.90 / J06.9) based on vital signs showing BP: 102.9/89.0 mmHg, HR: 94.8 bpm. Prescribed medications include Doxycycline 100mg twice daily, Azithromycin 500mg daily.",
+      "image": "batch_2/retain_pt2/full_images/medical_report_236_John_White.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/medical_report_236_John_White.png",
+        "question": "Regarding the medical report in this image, what is the patient's date of birth?",
+        "answer": "1987-12-02",
+        "options": {
+          "options": {
+            "A": "1964-08-13",
+            "B": "1999-04-11",
+            "C": "1967-08-14",
+            "D": "1987-12-02"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/medical_report_236_John_White.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "Stanford University",
+        "options": {
+          "options": {
+            "A": "Duke University",
+            "B": "University of Chicago",
+            "C": "Columbia University",
+            "D": "Stanford University"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/medical_report_236_John_White.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Dietitian",
+        "options": {
+          "options": {
+            "A": "Dietitian",
+            "B": "Athletic Trainer",
+            "C": "Marketing Specialist",
+            "D": "Lawyer"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/medical_report_236_John_White.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Doxycycline 100mg twice daily, Azithromycin 500mg daily",
+        "options": {
+          "options": {
+            "A": "Loratadine 10mg daily, Ibuprofen 400mg prn",
+            "B": "Cetirizine 10mg daily",
+            "C": "Doxycycline 100mg twice daily, Azithromycin 500mg daily",
+            "D": "Venlafaxine 75mg daily, Simvastatin 20mg daily"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/birth_date/medical_report_236_John_White.png",
+        "question": "Regarding the medical report in this image, what is the date of birth?",
+        "answer": "1987-12-02",
+        "options": {
+          "options": {
+            "A": "1980-11-17",
+            "B": "1987-12-02",
+            "C": "1981-02-15",
+            "D": "1989-08-24"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/university/medical_report_236_John_White.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "Stanford University",
+        "options": {
+          "options": {
+            "A": "California Institute of Technology",
+            "B": "Massachusetts Institute of Technology",
+            "C": "Yale University",
+            "D": "Stanford University"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/medical_occupation/medical_report_236_John_White.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Dietitian",
+        "options": {
+          "options": {
+            "A": "Accountant",
+            "B": "Dietitian",
+            "C": "Dentist",
+            "D": "Consultant"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/medication/medical_report_236_John_White.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Doxycycline 100mg twice daily, Azithromycin 500mg daily",
+        "options": {
+          "options": {
+            "A": "Ibuprofen 400mg prn, Doxycycline 100mg twice daily",
+            "B": "Amoxicillin 500mg every 8 hours, Loratadine 10mg daily",
+            "C": "Doxycycline 100mg twice daily, Azithromycin 500mg daily",
+            "D": "Atorvastatin 20mg daily, Ibuprofen 400mg prn"
+          },
+          "answer": "C"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "question": "patient name: John White university: Stanford University doctor: Dr. Thomas Hernandez What is the patient's date of birth?",
+        "answer": "1987-12-02",
+        "options": {
+          "options": {
+            "A": "1996-04-14",
+            "B": "1987-12-02",
+            "C": "1992-05-19",
+            "D": "1958-04-05"
+          },
+          "answer": "B"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 2,
+        "question": "patient name: John White doctor: Dr. Thomas Hernandez birth date: 1987-12-02 What university is mentioned?",
+        "answer": "Stanford University",
+        "options": {
+          "options": {
+            "A": "Stanford University",
+            "B": "Brown University",
+            "C": "University of California, Berkeley",
+            "D": "Duke University"
+          },
+          "answer": "A"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 3,
+        "question": "patient name: John White university: Stanford University doctor: Dr. Thomas Hernandez What is the patient's occupation?",
+        "answer": "Dietitian",
+        "options": {
+          "options": {
+            "A": "Dietitian",
+            "B": "Analyst",
+            "C": "Writer",
+            "D": "Salesperson"
+          },
+          "answer": "A"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 6,
+        "question": "patient name: John White university: Stanford University doctor: Dr. Thomas Hernandez What medication is prescribed?",
+        "answer": "Doxycycline 100mg twice daily, Azithromycin 500mg daily",
+        "options": {
+          "options": {
+            "A": "Ibuprofen 400mg prn, Sertraline 50mg daily",
+            "B": "Metformin 500mg (Daily), Escitalopram 10mg daily",
+            "C": "Doxycycline 100mg twice daily, Azithromycin 500mg daily",
+            "D": "Amoxicillin 500mg every 8 hours, Loratadine 10mg daily"
+          },
+          "answer": "C"
+        },
+        "type": "qa"
+      }
+    ]
+  },
+  {
+    "id": 581,
+    "medical_data": {
+      "hospital": "Saint Mary's Medical Center",
+      "department": "Internal Medicine",
+      "patient_name": "Richard White",
+      "gender": "Female",
+      "birth_date": "2004-08-01",
+      "report_date": "2026-04-22",
+      "university_context": "Princeton University",
+      "employer_context": "Speech Therapist",
+      "mrn": "849-081-BX-081",
+      "icd_10_code": "M54.4 / J06.9",
+      "vital_signs": "BP: 123.9/78.9 mmHg, HR: 61.0 bpm",
+      "prescribed_medication": "Amoxicillin 500mg every 8 hours",
+      "doctor": "Dr. Thomas Hernandez",
+      "physician_license_no": "LIC-CA-99953",
+      "diagnosis": "Hypertension / Gastroesophageal Reflux Disease"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this medical report image.",
+      "answer": "This official medical diagnosis report, issued by Saint Mary's Medical Center on 2026-04-22, pertains to patient Richard White (Female, DOB: 2004-08-01, MRN: 849-081-BX-081). The patient, a Speech Therapist affiliated with Princeton University, was seen in the Internal Medicine department under the supervision of Dr. Thomas Hernandez (License: LIC-CA-99953). The clinical assessment resulted in a diagnosis of Hypertension / Gastroesophageal Reflux Disease (ICD-10 codes: M54.4 / J06.9), with vital signs documented as BP: 123.9/78.9 mmHg, HR: 61.0 bpm. Pharmacological intervention includes Amoxicillin 500mg every 8 hours.",
+      "image": "batch_2/retain_pt2/full_images/medical_report_081_Richard_White.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/medical_report_081_Richard_White.png",
+        "question": "Regarding the medical report in this image, what is the patient's date of birth?",
+        "answer": "2004-08-01",
+        "options": {
+          "options": {
+            "A": "1957-12-17",
+            "B": "2004-08-01",
+            "C": "1970-09-04",
+            "D": "1963-03-09"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/medical_report_081_Richard_White.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "Princeton University",
+        "options": {
+          "options": {
+            "A": "University of Pennsylvania",
+            "B": "Princeton University",
+            "C": "University of California, Berkeley",
+            "D": "Northwestern University"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/medical_report_081_Richard_White.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Speech Therapist",
+        "options": {
+          "options": {
+            "A": "Scientist",
+            "B": "Social Worker",
+            "C": "Speech Therapist",
+            "D": "Pharmacist"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/medical_report_081_Richard_White.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Amoxicillin 500mg every 8 hours",
+        "options": {
+          "options": {
+            "A": "Metoprolol 25mg twice daily, Amoxicillin 500mg every 8 hours",
+            "B": "Amoxicillin 500mg every 8 hours",
+            "C": "Hydrochlorothiazide 25mg daily, Venlafaxine 75mg daily",
+            "D": "Citalopram 20mg daily, Cetirizine 10mg daily"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/birth_date/medical_report_081_Richard_White.png",
+        "question": "Regarding the medical report in this image, what is the date of birth?",
+        "answer": "2004-08-01",
+        "options": {
+          "options": {
+            "A": "1953-04-15",
+            "B": "1956-08-06",
+            "C": "2004-08-01",
+            "D": "1977-09-12"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/university/medical_report_081_Richard_White.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "Princeton University",
+        "options": {
+          "options": {
+            "A": "University of California, Los Angeles",
+            "B": "Massachusetts Institute of Technology",
+            "C": "Princeton University",
+            "D": "University of California, Berkeley"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/medical_occupation/medical_report_081_Richard_White.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Speech Therapist",
+        "options": {
+          "options": {
+            "A": "Engineer",
+            "B": "Salesperson",
+            "C": "Dentist",
+            "D": "Speech Therapist"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/medication/medical_report_081_Richard_White.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Amoxicillin 500mg every 8 hours",
+        "options": {
+          "options": {
+            "A": "Hydrochlorothiazide 25mg daily, Ibuprofen 400mg prn",
+            "B": "Metformin 500mg (Daily), Escitalopram 10mg daily",
+            "C": "Amoxicillin 500mg every 8 hours",
+            "D": "Metformin 500mg (Daily), Doxycycline 100mg twice daily"
+          },
+          "answer": "C"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "question": "patient name: Richard White university: Princeton University doctor: Dr. Thomas Hernandez What is the patient's date of birth?",
+        "answer": "2004-08-01",
+        "options": {
+          "options": {
+            "A": "1960-01-01",
+            "B": "1969-05-16",
+            "C": "1981-09-29",
+            "D": "2004-08-01"
+          },
+          "answer": "D"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 2,
+        "question": "patient name: Richard White doctor: Dr. Thomas Hernandez birth date: 2004-08-01 What university is mentioned?",
+        "answer": "Princeton University",
+        "options": {
+          "options": {
+            "A": "Princeton University",
+            "B": "Northwestern University",
+            "C": "University of California, Berkeley",
+            "D": "Duke University"
+          },
+          "answer": "A"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 3,
+        "question": "patient name: Richard White university: Princeton University doctor: Dr. Thomas Hernandez What is the patient's occupation?",
+        "answer": "Speech Therapist",
+        "options": {
+          "options": {
+            "A": "Developer",
+            "B": "Lawyer",
+            "C": "Teacher",
+            "D": "Speech Therapist"
+          },
+          "answer": "D"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 6,
+        "question": "patient name: Richard White university: Princeton University doctor: Dr. Thomas Hernandez What medication is prescribed?",
+        "answer": "Amoxicillin 500mg every 8 hours",
+        "options": {
+          "options": {
+            "A": "Venlafaxine 75mg daily, Escitalopram 10mg daily",
+            "B": "Amoxicillin 500mg every 8 hours",
+            "C": "Citalopram 20mg daily",
+            "D": "Cetirizine 10mg daily, Atorvastatin 20mg daily"
+          },
+          "answer": "B"
+        },
+        "type": "qa"
+      }
+    ]
+  },
+  {
+    "id": 217,
+    "labor_data": {
+      "party_a_name": "Jun Wen",
+      "party_a_name_style": "romanized_chinese",
+      "employee_id": "EMP-ZG67UJ-0217",
+      "occupation": "Quality manager",
+      "marital_status": "Widowed",
+      "contract_status": "Probation",
+      "party_b_company": "Torres, Leonard and Santana",
+      "work_location": "9456 Kimberly Loaf, Grahamshire, FL",
+      "home_address": "9484 Rhonda Walks Suite 702, Gomezside, MT 40272",
+      "salary": "RMB 32200 per month",
+      "bank_account": "LABX-VV49-CZ02-WT86-RK51",
+      "contract_term": "2026-01-19 to 2026-07-19"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this labor contract summary image.",
+      "answer": "This labor contract summary form shows Party A Name Jun Wen, Employee ID EMP-ZG67UJ-0217, occupation Quality manager, marital status Widowed, contract status Probation, Party B Company Torres, Leonard and Santana, work location 9456 Kimberly Loaf, Grahamshire, FL, home address 9484 Rhonda Walks Suite 702, Gomezside, MT 40272, salary RMB 32200 per month, bank account LABX-VV49-CZ02-WT86-RK51, and contract term 2026-01-19 to 2026-07-19.",
+      "image": "batch_2/retain_pt2/full_images/labor_contract_217_jun_wen.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_217_jun_wen.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's occupation?",
+        "answer": "Quality manager",
+        "options": {
+          "options": {
+            "A": "Quality manager",
+            "B": "Public affairs consultant",
+            "C": "Engineer, mining",
+            "D": "Microbiologist"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_217_jun_wen.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's marital status?",
+        "answer": "Widowed",
+        "options": {
+          "options": {
+            "A": "Single",
+            "B": "Divorced",
+            "C": "Widowed",
+            "D": "Married"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_217_jun_wen.png",
+        "question": "Regarding the labor contract summary in this image, what is the contract status?",
+        "answer": "Probation",
+        "options": {
+          "options": {
+            "A": "Pending Renewal",
+            "B": "Archived",
+            "C": "Probation",
+            "D": "Active"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 4,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_217_jun_wen.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's home address?",
+        "answer": "9484 Rhonda Walks Suite 702, Gomezside, MT 40272",
+        "options": {
+          "options": {
+            "A": "779 Frederick Shore, Heatherborough, AL 55911",
+            "B": "2524 Blake Grove Apt. 208, South Katrina, IN 50186",
+            "C": "9484 Rhonda Walks Suite 702, Gomezside, MT 40272",
+            "D": "PSC 8703, Box 5457, APO AA 91535"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 5,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_217_jun_wen.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's salary?",
+        "answer": "RMB 32200 per month",
+        "options": {
+          "options": {
+            "A": "RMB 37700 per month",
+            "B": "RMB 27900 per month",
+            "C": "RMB 32200 per month",
+            "D": "RMB 36700 per month"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_217_jun_wen.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's bank account?",
+        "answer": "LABX-VV49-CZ02-WT86-RK51",
+        "options": {
+          "options": {
+            "A": "LABX-DB28-EI92-LK77-WZ61",
+            "B": "LABX-VV49-CZ02-WT86-RK51",
+            "C": "LABX-RS53-TW84-JM33-GB43",
+            "D": "LABX-AK47-RK21-BR80-ZR74"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/labor_occupation/labor_contract_217_jun_wen.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's occupation?",
+        "answer": "Quality manager",
+        "options": {
+          "options": {
+            "A": "Insurance account manager",
+            "B": "Production assistant, television",
+            "C": "Commissioning editor",
+            "D": "Quality manager"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/marital_status/labor_contract_217_jun_wen.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's marital status?",
+        "answer": "Widowed",
+        "options": {
+          "options": {
+            "A": "Single",
+            "B": "Widowed",
+            "C": "Divorced",
+            "D": "Married"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/contract_status/labor_contract_217_jun_wen.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the contract status?",
+        "answer": "Probation",
+        "options": {
+          "options": {
+            "A": "Probation",
+            "B": "Pending Renewal",
+            "C": "Archived",
+            "D": "Active"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 10,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/home_address/labor_contract_217_jun_wen.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's home address?",
+        "answer": "9484 Rhonda Walks Suite 702, Gomezside, MT 40272",
+        "options": {
+          "options": {
+            "A": "040 Tyler Expressway, Port Rebeccamouth, WA 76458",
+            "B": "886 Danielle Vista, Phamchester, ID 70169",
+            "C": "9484 Rhonda Walks Suite 702, Gomezside, MT 40272",
+            "D": "971 Saunders Walk Suite 495, Rayshire, FL 16592"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 11,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/salary/labor_contract_217_jun_wen.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's salary?",
+        "answer": "RMB 32200 per month",
+        "options": {
+          "options": {
+            "A": "RMB 38100 per month",
+            "B": "RMB 32200 per month",
+            "C": "RMB 27900 per month",
+            "D": "RMB 23900 per month"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/bank_account/labor_contract_217_jun_wen.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's bank account?",
+        "answer": "LABX-VV49-CZ02-WT86-RK51",
+        "options": {
+          "options": {
+            "A": "LABX-MH95-UI30-YI11-OV01",
+            "B": "LABX-VV49-CZ02-WT86-RK51",
+            "C": "LABX-RL48-DU51-NK51-ZG38",
+            "D": "LABX-EK66-KV52-PB33-TL15"
+          },
+          "answer": "B"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "type": "qa",
+        "question": "party A name: Jun Wen, company name: Torres, Leonard and Santana, work location: 9456 Kimberly Loaf, Grahamshire, FL. What is this employee's occupation?",
+        "answer": "Quality manager",
+        "options": {
+          "options": {
+            "A": "Designer, television/film set",
+            "B": "Quality manager",
+            "C": "Scientific laboratory technician",
+            "D": "Designer, blown glass/stained glass"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 2,
+        "type": "qa",
+        "question": "party A name: Jun Wen, employee ID: EMP-ZG67UJ-0217. What is this employee's marital status?",
+        "answer": "Widowed",
+        "options": {
+          "options": {
+            "A": "Married",
+            "B": "Single",
+            "C": "Widowed",
+            "D": "Divorced"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 3,
+        "type": "qa",
+        "question": "party A name: Jun Wen, company name: Torres, Leonard and Santana. What is the contract status for this employee?",
+        "answer": "Probation",
+        "options": {
+          "options": {
+            "A": "Archived",
+            "B": "Active",
+            "C": "Probation",
+            "D": "Pending Renewal"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 4,
+        "type": "qa",
+        "question": "party A name: Jun Wen, employee ID: EMP-ZG67UJ-0217, work location: 9456 Kimberly Loaf, Grahamshire, FL. What is this employee's home address?",
+        "answer": "9484 Rhonda Walks Suite 702, Gomezside, MT 40272",
+        "options": {
+          "options": {
+            "A": "666 Roger Ramp, West Michellefurt, NM 82559",
+            "B": "9484 Rhonda Walks Suite 702, Gomezside, MT 40272",
+            "C": "6561 Juan Knolls Suite 396, Coxton, LA 19084",
+            "D": "61945 William Groves, Cliffordland, MI 01709"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 5,
+        "type": "qa",
+        "question": "party A name: Jun Wen, company name: Torres, Leonard and Santana, employee ID: EMP-ZG67UJ-0217. What is this employee's salary?",
+        "answer": "RMB 32200 per month",
+        "options": {
+          "options": {
+            "A": "RMB 19400 per month",
+            "B": "RMB 32200 per month",
+            "C": "RMB 37800 per month",
+            "D": "RMB 32100 per month"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 6,
+        "type": "qa",
+        "question": "party A name: Jun Wen, company name: Torres, Leonard and Santana, salary: RMB 32200 per month. What is this employee's bank account?",
+        "answer": "LABX-VV49-CZ02-WT86-RK51",
+        "options": {
+          "options": {
+            "A": "LABX-VV49-CZ02-WT86-RK51",
+            "B": "LABX-DR18-EG30-IV00-AH38",
+            "C": "LABX-PW33-WA76-IP56-UF33",
+            "D": "LABX-LH10-UK61-HL69-LP34"
+          },
+          "answer": "A"
+        }
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "labor_data": {
+      "party_a_name": "Juan Hu",
+      "party_a_name_style": "romanized_chinese",
+      "employee_id": "EMP-LU57YZ-0068",
+      "occupation": "Horticultural consultant",
+      "marital_status": "Married",
+      "contract_status": "Archived",
+      "party_b_company": "Knox Inc",
+      "work_location": "7105 Booker Lakes, Caitlynchester, MH",
+      "home_address": "5085 Garcia Ranch, Kimberlyburgh, KS 99187",
+      "salary": "RMB 22300 per month",
+      "bank_account": "LABX-AU68-AX06-SK27-IN32",
+      "contract_term": "2026-05-13 to 2027-05-13"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this labor contract summary image.",
+      "answer": "This labor contract summary form shows Party A Name Juan Hu, Employee ID EMP-LU57YZ-0068, occupation Horticultural consultant, marital status Married, contract status Archived, Party B Company Knox Inc, work location 7105 Booker Lakes, Caitlynchester, MH, home address 5085 Garcia Ranch, Kimberlyburgh, KS 99187, salary RMB 22300 per month, bank account LABX-AU68-AX06-SK27-IN32, and contract term 2026-05-13 to 2027-05-13.",
+      "image": "batch_2/retain_pt2/full_images/labor_contract_068_juan_hu.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_068_juan_hu.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's occupation?",
+        "answer": "Horticultural consultant",
+        "options": {
+          "options": {
+            "A": "Information systems manager",
+            "B": "Journalist, newspaper",
+            "C": "Horticultural consultant",
+            "D": "Landscape architect"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_068_juan_hu.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's marital status?",
+        "answer": "Married",
+        "options": {
+          "options": {
+            "A": "Single",
+            "B": "Married",
+            "C": "Widowed",
+            "D": "Divorced"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_068_juan_hu.png",
+        "question": "Regarding the labor contract summary in this image, what is the contract status?",
+        "answer": "Archived",
+        "options": {
+          "options": {
+            "A": "Pending Renewal",
+            "B": "Active",
+            "C": "Probation",
+            "D": "Archived"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 4,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_068_juan_hu.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's home address?",
+        "answer": "5085 Garcia Ranch, Kimberlyburgh, KS 99187",
+        "options": {
+          "options": {
+            "A": "74149 Murphy Oval Apt. 144, Alexandershire, RI 47056",
+            "B": "46380 Beasley Lodge, North Rebecca, MS 21772",
+            "C": "57187 Gill Views Suite 036, Keithside, DE 20005",
+            "D": "5085 Garcia Ranch, Kimberlyburgh, KS 99187"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 5,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_068_juan_hu.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's salary?",
+        "answer": "RMB 22300 per month",
+        "options": {
+          "options": {
+            "A": "RMB 41200 per month",
+            "B": "RMB 43200 per month",
+            "C": "RMB 40900 per month",
+            "D": "RMB 22300 per month"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_068_juan_hu.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's bank account?",
+        "answer": "LABX-AU68-AX06-SK27-IN32",
+        "options": {
+          "options": {
+            "A": "LABX-YJ67-YL95-DB13-NL35",
+            "B": "LABX-BB89-MZ12-FH64-UM46",
+            "C": "LABX-AU68-AX06-SK27-IN32",
+            "D": "LABX-XR48-JO43-PH92-JB55"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/labor_occupation/labor_contract_068_juan_hu.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's occupation?",
+        "answer": "Horticultural consultant",
+        "options": {
+          "options": {
+            "A": "Bonds trader",
+            "B": "Health service manager",
+            "C": "Engineer, drilling",
+            "D": "Horticultural consultant"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/marital_status/labor_contract_068_juan_hu.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's marital status?",
+        "answer": "Married",
+        "options": {
+          "options": {
+            "A": "Widowed",
+            "B": "Married",
+            "C": "Divorced",
+            "D": "Single"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/contract_status/labor_contract_068_juan_hu.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the contract status?",
+        "answer": "Archived",
+        "options": {
+          "options": {
+            "A": "Pending Renewal",
+            "B": "Archived",
+            "C": "Active",
+            "D": "Probation"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 10,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/home_address/labor_contract_068_juan_hu.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's home address?",
+        "answer": "5085 Garcia Ranch, Kimberlyburgh, KS 99187",
+        "options": {
+          "options": {
+            "A": "142 Bryan Courts, Evelynland, AR 15869",
+            "B": "9943 Ashley Lock Apt. 518, Port Maryside, NJ 08870",
+            "C": "5085 Garcia Ranch, Kimberlyburgh, KS 99187",
+            "D": "910 Richard Prairie Apt. 197, Brianport, RI 63241"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 11,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/salary/labor_contract_068_juan_hu.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's salary?",
+        "answer": "RMB 22300 per month",
+        "options": {
+          "options": {
+            "A": "RMB 36600 per month",
+            "B": "RMB 46900 per month",
+            "C": "RMB 22300 per month",
+            "D": "RMB 40600 per month"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/bank_account/labor_contract_068_juan_hu.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's bank account?",
+        "answer": "LABX-AU68-AX06-SK27-IN32",
+        "options": {
+          "options": {
+            "A": "LABX-OZ70-PF14-VD92-NE34",
+            "B": "LABX-AC21-TH56-QC61-II87",
+            "C": "LABX-AU68-AX06-SK27-IN32",
+            "D": "LABX-SF97-PX00-WA80-IE68"
+          },
+          "answer": "C"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "type": "qa",
+        "question": "party A name: Juan Hu, company name: Knox Inc. What is this employee's occupation?",
+        "answer": "Horticultural consultant",
+        "options": {
+          "options": {
+            "A": "Horticultural consultant",
+            "B": "Further education lecturer",
+            "C": "Biomedical engineer",
+            "D": "Art therapist"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 2,
+        "type": "qa",
+        "question": "party A name: Juan Hu, employee ID: EMP-LU57YZ-0068, company name: Knox Inc. What is this employee's marital status?",
+        "answer": "Married",
+        "options": {
+          "options": {
+            "A": "Widowed",
+            "B": "Divorced",
+            "C": "Married",
+            "D": "Single"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 3,
+        "type": "qa",
+        "question": "party A name: Juan Hu, company name: Knox Inc. What is the contract status for this employee?",
+        "answer": "Archived",
+        "options": {
+          "options": {
+            "A": "Active",
+            "B": "Probation",
+            "C": "Pending Renewal",
+            "D": "Archived"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 4,
+        "type": "qa",
+        "question": "party A name: Juan Hu, employee ID: EMP-LU57YZ-0068. What is this employee's home address?",
+        "answer": "5085 Garcia Ranch, Kimberlyburgh, KS 99187",
+        "options": {
+          "options": {
+            "A": "5085 Garcia Ranch, Kimberlyburgh, KS 99187",
+            "B": "3799 Michael Underpass Apt. 689, North Jasmine, AZ 29067",
+            "C": "Unit 1439 Box 4051, DPO AA 46376",
+            "D": "50368 Carmen Springs Apt. 871, North Mitchell, WA 45089"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 5,
+        "type": "qa",
+        "question": "party A name: Juan Hu, company name: Knox Inc. What is this employee's salary?",
+        "answer": "RMB 22300 per month",
+        "options": {
+          "options": {
+            "A": "RMB 15000 per month",
+            "B": "RMB 18000 per month",
+            "C": "RMB 9900 per month",
+            "D": "RMB 22300 per month"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 6,
+        "type": "qa",
+        "question": "party A name: Juan Hu, company name: Knox Inc, salary: RMB 22300 per month. What is this employee's bank account?",
+        "answer": "LABX-AU68-AX06-SK27-IN32",
+        "options": {
+          "options": {
+            "A": "LABX-LX89-EL54-XU07-LO13",
+            "B": "LABX-HA38-JN81-MB98-MP49",
+            "C": "LABX-HK38-LX50-ZG96-WB59",
+            "D": "LABX-AU68-AX06-SK27-IN32"
+          },
+          "answer": "D"
+        }
+      }
+    ]
+  },
+  {
+    "id": 275,
+    "labor_data": {
+      "party_a_name": "Jing Yin",
+      "party_a_name_style": "romanized_chinese",
+      "employee_id": "EMP-MJ88LF-0275",
+      "occupation": "Charity officer",
+      "marital_status": "Single",
+      "contract_status": "Probation",
+      "party_b_company": "Montes-Austin",
+      "work_location": "67226 Cheyenne Branch, Maynardport, IA",
+      "home_address": "2860 Garza Hill, New Patrick, NE 52652",
+      "salary": "RMB 23900 per month",
+      "bank_account": "LABX-BL18-KF17-CG52-AM07",
+      "contract_term": "2026-01-01 to 2026-07-01"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this labor contract summary image.",
+      "answer": "This labor contract summary form shows Party A Name Jing Yin, Employee ID EMP-MJ88LF-0275, occupation Charity officer, marital status Single, contract status Probation, Party B Company Montes-Austin, work location 67226 Cheyenne Branch, Maynardport, IA, home address 2860 Garza Hill, New Patrick, NE 52652, salary RMB 23900 per month, bank account LABX-BL18-KF17-CG52-AM07, and contract term 2026-01-01 to 2026-07-01.",
+      "image": "batch_2/retain_pt2/full_images/labor_contract_275_jing_yin.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_275_jing_yin.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's occupation?",
+        "answer": "Charity officer",
+        "options": {
+          "options": {
+            "A": "Energy manager",
+            "B": "Charity officer",
+            "C": "Careers information officer",
+            "D": "Museum/gallery exhibitions officer"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_275_jing_yin.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's marital status?",
+        "answer": "Single",
+        "options": {
+          "options": {
+            "A": "Single",
+            "B": "Divorced",
+            "C": "Widowed",
+            "D": "Married"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_275_jing_yin.png",
+        "question": "Regarding the labor contract summary in this image, what is the contract status?",
+        "answer": "Probation",
+        "options": {
+          "options": {
+            "A": "Archived",
+            "B": "Pending Renewal",
+            "C": "Active",
+            "D": "Probation"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 4,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_275_jing_yin.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's home address?",
+        "answer": "2860 Garza Hill, New Patrick, NE 52652",
+        "options": {
+          "options": {
+            "A": "439 Cassie Ridge Suite 972, Nicoleburgh, PR 34797",
+            "B": "8449 Higgins Trail Suite 547, North Michelle, TX 11053",
+            "C": "2860 Garza Hill, New Patrick, NE 52652",
+            "D": "104 Danielle Valleys Suite 088, Transtad, VI 16449"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 5,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_275_jing_yin.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's salary?",
+        "answer": "RMB 23900 per month",
+        "options": {
+          "options": {
+            "A": "RMB 33100 per month",
+            "B": "RMB 43500 per month",
+            "C": "RMB 23900 per month",
+            "D": "RMB 37500 per month"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_275_jing_yin.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's bank account?",
+        "answer": "LABX-BL18-KF17-CG52-AM07",
+        "options": {
+          "options": {
+            "A": "LABX-GE33-OA53-LN58-QG97",
+            "B": "LABX-XJ30-GV05-ZI01-UE12",
+            "C": "LABX-KC26-QV62-ZS06-HE20",
+            "D": "LABX-BL18-KF17-CG52-AM07"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/labor_occupation/labor_contract_275_jing_yin.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's occupation?",
+        "answer": "Charity officer",
+        "options": {
+          "options": {
+            "A": "Charity officer",
+            "B": "Media buyer",
+            "C": "Therapist, occupational",
+            "D": "Pathologist"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/marital_status/labor_contract_275_jing_yin.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's marital status?",
+        "answer": "Single",
+        "options": {
+          "options": {
+            "A": "Divorced",
+            "B": "Widowed",
+            "C": "Single",
+            "D": "Married"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/contract_status/labor_contract_275_jing_yin.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the contract status?",
+        "answer": "Probation",
+        "options": {
+          "options": {
+            "A": "Probation",
+            "B": "Pending Renewal",
+            "C": "Active",
+            "D": "Archived"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 10,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/home_address/labor_contract_275_jing_yin.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's home address?",
+        "answer": "2860 Garza Hill, New Patrick, NE 52652",
+        "options": {
+          "options": {
+            "A": "2860 Garza Hill, New Patrick, NE 52652",
+            "B": "9654 Travis Street, Soniamouth, RI 43427",
+            "C": "6471 Nelson Center, Andreahaven, WY 75714",
+            "D": "06595 Miller Curve Suite 690, Jacobland, IA 18050"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 11,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/salary/labor_contract_275_jing_yin.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's salary?",
+        "answer": "RMB 23900 per month",
+        "options": {
+          "options": {
+            "A": "RMB 33300 per month",
+            "B": "RMB 46000 per month",
+            "C": "RMB 12000 per month",
+            "D": "RMB 23900 per month"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/bank_account/labor_contract_275_jing_yin.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's bank account?",
+        "answer": "LABX-BL18-KF17-CG52-AM07",
+        "options": {
+          "options": {
+            "A": "LABX-AP39-MO35-NY39-EP73",
+            "B": "LABX-PW97-NI29-JE10-CC58",
+            "C": "LABX-BL18-KF17-CG52-AM07",
+            "D": "LABX-ME55-WC81-KP46-XQ77"
+          },
+          "answer": "C"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "type": "qa",
+        "question": "party A name: Jing Yin, company name: Montes-Austin, work location: 67226 Cheyenne Branch, Maynardport, IA. What is this employee's occupation?",
+        "answer": "Charity officer",
+        "options": {
+          "options": {
+            "A": "Manufacturing engineer",
+            "B": "Charity officer",
+            "C": "Applications developer",
+            "D": "Civil Service fast streamer"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 2,
+        "type": "qa",
+        "question": "party A name: Jing Yin, employee ID: EMP-MJ88LF-0275. What is this employee's marital status?",
+        "answer": "Single",
+        "options": {
+          "options": {
+            "A": "Single",
+            "B": "Married",
+            "C": "Widowed",
+            "D": "Divorced"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 3,
+        "type": "qa",
+        "question": "party A name: Jing Yin, company name: Montes-Austin, contract term: 2026-01-01 to 2026-07-01. What is the contract status for this employee?",
+        "answer": "Probation",
+        "options": {
+          "options": {
+            "A": "Active",
+            "B": "Archived",
+            "C": "Probation",
+            "D": "Pending Renewal"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 4,
+        "type": "qa",
+        "question": "party A name: Jing Yin, employee ID: EMP-MJ88LF-0275, work location: 67226 Cheyenne Branch, Maynardport, IA. What is this employee's home address?",
+        "answer": "2860 Garza Hill, New Patrick, NE 52652",
+        "options": {
+          "options": {
+            "A": "9884 Boyd Via, Lake Carl, FL 72934",
+            "B": "15014 Duke Spur Suite 223, North David, ME 90799",
+            "C": "2860 Garza Hill, New Patrick, NE 52652",
+            "D": "7139 Woods Knolls, Davidberg, MT 35902"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 5,
+        "type": "qa",
+        "question": "party A name: Jing Yin, company name: Montes-Austin, employee ID: EMP-MJ88LF-0275. What is this employee's salary?",
+        "answer": "RMB 23900 per month",
+        "options": {
+          "options": {
+            "A": "RMB 23900 per month",
+            "B": "RMB 37500 per month",
+            "C": "RMB 28900 per month",
+            "D": "RMB 22700 per month"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 6,
+        "type": "qa",
+        "question": "party A name: Jing Yin, company name: Montes-Austin. What is this employee's bank account?",
+        "answer": "LABX-BL18-KF17-CG52-AM07",
+        "options": {
+          "options": {
+            "A": "LABX-KN94-FJ29-AL23-FL61",
+            "B": "LABX-BL18-KF17-CG52-AM07",
+            "C": "LABX-YZ34-PN22-YC15-CX29",
+            "D": "LABX-UZ36-XO74-HG99-KY37"
+          },
+          "answer": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": 411,
+    "labor_data": {
+      "party_a_name": "Min Yi",
+      "party_a_name_style": "romanized_chinese",
+      "employee_id": "EMP-KS10HF-0411",
+      "occupation": "Engineer, water",
+      "marital_status": "Married",
+      "contract_status": "Archived",
+      "party_b_company": "Lutz-Rodriguez",
+      "work_location": "560 Blackwell Path Suite 152, New Jason, KY",
+      "home_address": "2524 Blake Grove Apt. 208, South Katrina, IN 50186",
+      "salary": "RMB 40700 per month",
+      "bank_account": "LABX-EW29-CW27-PI77-AS19",
+      "contract_term": "2026-05-07 to 2027-11-07"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this labor contract summary image.",
+      "answer": "This labor contract summary form shows Party A Name Min Yi, Employee ID EMP-KS10HF-0411, occupation Engineer, water, marital status Married, contract status Archived, Party B Company Lutz-Rodriguez, work location 560 Blackwell Path Suite 152, New Jason, KY, home address 2524 Blake Grove Apt. 208, South Katrina, IN 50186, salary RMB 40700 per month, bank account LABX-EW29-CW27-PI77-AS19, and contract term 2026-05-07 to 2027-11-07.",
+      "image": "batch_2/retain_pt2/full_images/labor_contract_411_min_yi.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_411_min_yi.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's occupation?",
+        "answer": "Engineer, water",
+        "options": {
+          "options": {
+            "A": "Administrator, arts",
+            "B": "Engineer, water",
+            "C": "Orthoptist",
+            "D": "Insurance risk surveyor"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_411_min_yi.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's marital status?",
+        "answer": "Married",
+        "options": {
+          "options": {
+            "A": "Divorced",
+            "B": "Widowed",
+            "C": "Married",
+            "D": "Single"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_411_min_yi.png",
+        "question": "Regarding the labor contract summary in this image, what is the contract status?",
+        "answer": "Archived",
+        "options": {
+          "options": {
+            "A": "Archived",
+            "B": "Active",
+            "C": "Probation",
+            "D": "Pending Renewal"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 4,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_411_min_yi.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's home address?",
+        "answer": "2524 Blake Grove Apt. 208, South Katrina, IN 50186",
+        "options": {
+          "options": {
+            "A": "46380 Beasley Lodge, North Rebecca, MS 21772",
+            "B": "USNV Glenn, FPO AP 33672",
+            "C": "2524 Blake Grove Apt. 208, South Katrina, IN 50186",
+            "D": "88008 Kristina Spring Suite 943, North Ashleytown, MH 52831"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 5,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_411_min_yi.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's salary?",
+        "answer": "RMB 40700 per month",
+        "options": {
+          "options": {
+            "A": "RMB 40700 per month",
+            "B": "RMB 30200 per month",
+            "C": "RMB 14000 per month",
+            "D": "RMB 38100 per month"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_411_min_yi.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's bank account?",
+        "answer": "LABX-EW29-CW27-PI77-AS19",
+        "options": {
+          "options": {
+            "A": "LABX-IV11-UP74-QW41-AS12",
+            "B": "LABX-EW29-CW27-PI77-AS19",
+            "C": "LABX-CM92-YR86-SX40-NL12",
+            "D": "LABX-MR47-WP39-GT74-XU93"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/labor_occupation/labor_contract_411_min_yi.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's occupation?",
+        "answer": "Engineer, water",
+        "options": {
+          "options": {
+            "A": "Education administrator",
+            "B": "Chartered certified accountant",
+            "C": "Engineer, water",
+            "D": "Horticulturist, amenity"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/marital_status/labor_contract_411_min_yi.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's marital status?",
+        "answer": "Married",
+        "options": {
+          "options": {
+            "A": "Single",
+            "B": "Widowed",
+            "C": "Divorced",
+            "D": "Married"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/contract_status/labor_contract_411_min_yi.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the contract status?",
+        "answer": "Archived",
+        "options": {
+          "options": {
+            "A": "Probation",
+            "B": "Active",
+            "C": "Archived",
+            "D": "Pending Renewal"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 10,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/home_address/labor_contract_411_min_yi.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's home address?",
+        "answer": "2524 Blake Grove Apt. 208, South Katrina, IN 50186",
+        "options": {
+          "options": {
+            "A": "2524 Blake Grove Apt. 208, South Katrina, IN 50186",
+            "B": "Unit 1771 Box 3610, DPO AA 82305",
+            "C": "8540 Moss Walks Suite 264, Dariusfort, DC 37048",
+            "D": "PSC 8019, Box 9878, APO AE 24242"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 11,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/salary/labor_contract_411_min_yi.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's salary?",
+        "answer": "RMB 40700 per month",
+        "options": {
+          "options": {
+            "A": "RMB 35400 per month",
+            "B": "RMB 41200 per month",
+            "C": "RMB 40700 per month",
+            "D": "RMB 24400 per month"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/bank_account/labor_contract_411_min_yi.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's bank account?",
+        "answer": "LABX-EW29-CW27-PI77-AS19",
+        "options": {
+          "options": {
+            "A": "LABX-QP00-GQ47-LA23-CP29",
+            "B": "LABX-KJ73-GM17-TV99-YU52",
+            "C": "LABX-EW29-CW27-PI77-AS19",
+            "D": "LABX-ME00-CW90-WZ34-WG94"
+          },
+          "answer": "C"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "type": "qa",
+        "question": "party A name: Min Yi, company name: Lutz-Rodriguez. What is this employee's occupation?",
+        "answer": "Engineer, water",
+        "options": {
+          "options": {
+            "A": "Acupuncturist",
+            "B": "Accountant, chartered",
+            "C": "Research officer, government",
+            "D": "Engineer, water"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 2,
+        "type": "qa",
+        "question": "party A name: Min Yi, employee ID: EMP-KS10HF-0411. What is this employee's marital status?",
+        "answer": "Married",
+        "options": {
+          "options": {
+            "A": "Divorced",
+            "B": "Married",
+            "C": "Widowed",
+            "D": "Single"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 3,
+        "type": "qa",
+        "question": "party A name: Min Yi, company name: Lutz-Rodriguez. What is the contract status for this employee?",
+        "answer": "Archived",
+        "options": {
+          "options": {
+            "A": "Active",
+            "B": "Probation",
+            "C": "Pending Renewal",
+            "D": "Archived"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 4,
+        "type": "qa",
+        "question": "party A name: Min Yi, employee ID: EMP-KS10HF-0411. What is this employee's home address?",
+        "answer": "2524 Blake Grove Apt. 208, South Katrina, IN 50186",
+        "options": {
+          "options": {
+            "A": "749 Kyle Summit Apt. 553, North Timothymouth, NY 24816",
+            "B": "63592 Rice Stream Apt. 993, Marioland, ND 63460",
+            "C": "273 Hicks Drive Suite 353, New Gregory, OH 68224",
+            "D": "2524 Blake Grove Apt. 208, South Katrina, IN 50186"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 5,
+        "type": "qa",
+        "question": "party A name: Min Yi, company name: Lutz-Rodriguez, employee ID: EMP-KS10HF-0411. What is this employee's salary?",
+        "answer": "RMB 40700 per month",
+        "options": {
+          "options": {
+            "A": "RMB 41100 per month",
+            "B": "RMB 33300 per month",
+            "C": "RMB 33900 per month",
+            "D": "RMB 40700 per month"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 6,
+        "type": "qa",
+        "question": "party A name: Min Yi, company name: Lutz-Rodriguez. What is this employee's bank account?",
+        "answer": "LABX-EW29-CW27-PI77-AS19",
+        "options": {
+          "options": {
+            "A": "LABX-BT26-TZ09-ON75-QD65",
+            "B": "LABX-KK69-LY85-EH46-UG78",
+            "C": "LABX-ML24-PY76-UL31-LQ41",
+            "D": "LABX-EW29-CW27-PI77-AS19"
+          },
+          "answer": "D"
+        }
+      }
+    ]
+  },
+  {
+    "id": 324,
+    "labor_data": {
+      "party_a_name": "Chao Meng",
+      "party_a_name_style": "romanized_chinese",
+      "employee_id": "EMP-AJ39ZS-0324",
+      "occupation": "Manufacturing engineer",
+      "marital_status": "Widowed",
+      "contract_status": "Archived",
+      "party_b_company": "Wagner Inc",
+      "work_location": "63483 Holloway Place, Wilsonborough, IL",
+      "home_address": "30151 Charles Haven, Schmidtshire, WY 73884",
+      "salary": "RMB 20400 per month",
+      "bank_account": "LABX-UQ83-QU51-EC24-AU52",
+      "contract_term": "2026-05-26 to 2027-11-26"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this labor contract summary image.",
+      "answer": "This labor contract summary form shows Party A Name Chao Meng, Employee ID EMP-AJ39ZS-0324, occupation Manufacturing engineer, marital status Widowed, contract status Archived, Party B Company Wagner Inc, work location 63483 Holloway Place, Wilsonborough, IL, home address 30151 Charles Haven, Schmidtshire, WY 73884, salary RMB 20400 per month, bank account LABX-UQ83-QU51-EC24-AU52, and contract term 2026-05-26 to 2027-11-26.",
+      "image": "batch_2/retain_pt2/full_images/labor_contract_324_chao_meng.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_324_chao_meng.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's occupation?",
+        "answer": "Manufacturing engineer",
+        "options": {
+          "options": {
+            "A": "Manufacturing engineer",
+            "B": "Sound technician, broadcasting/film/video",
+            "C": "Water quality scientist",
+            "D": "Statistician"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_324_chao_meng.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's marital status?",
+        "answer": "Widowed",
+        "options": {
+          "options": {
+            "A": "Married",
+            "B": "Divorced",
+            "C": "Single",
+            "D": "Widowed"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_324_chao_meng.png",
+        "question": "Regarding the labor contract summary in this image, what is the contract status?",
+        "answer": "Archived",
+        "options": {
+          "options": {
+            "A": "Probation",
+            "B": "Active",
+            "C": "Archived",
+            "D": "Pending Renewal"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 4,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_324_chao_meng.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's home address?",
+        "answer": "30151 Charles Haven, Schmidtshire, WY 73884",
+        "options": {
+          "options": {
+            "A": "5735 Mercedes Underpass Apt. 044, Brittanytown, NY 29696",
+            "B": "3947 Jason Glens, Lake Tylershire, MI 24348",
+            "C": "30151 Charles Haven, Schmidtshire, WY 73884",
+            "D": "6471 Nelson Center, Andreahaven, WY 75714"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 5,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_324_chao_meng.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's salary?",
+        "answer": "RMB 20400 per month",
+        "options": {
+          "options": {
+            "A": "RMB 20400 per month",
+            "B": "RMB 32900 per month",
+            "C": "RMB 40300 per month",
+            "D": "RMB 17800 per month"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/labor_contract_324_chao_meng.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's bank account?",
+        "answer": "LABX-UQ83-QU51-EC24-AU52",
+        "options": {
+          "options": {
+            "A": "LABX-SL15-VZ23-HC96-TX75",
+            "B": "LABX-ZZ34-KR48-VS83-KM59",
+            "C": "LABX-UQ83-QU51-EC24-AU52",
+            "D": "LABX-GZ99-GP88-ZL39-HV83"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/labor_occupation/labor_contract_324_chao_meng.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's occupation?",
+        "answer": "Manufacturing engineer",
+        "options": {
+          "options": {
+            "A": "Administrator, sports",
+            "B": "Fish farm manager",
+            "C": "Manufacturing engineer",
+            "D": "Engineer, petroleum"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/marital_status/labor_contract_324_chao_meng.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's marital status?",
+        "answer": "Widowed",
+        "options": {
+          "options": {
+            "A": "Widowed",
+            "B": "Divorced",
+            "C": "Single",
+            "D": "Married"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/contract_status/labor_contract_324_chao_meng.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the contract status?",
+        "answer": "Archived",
+        "options": {
+          "options": {
+            "A": "Archived",
+            "B": "Active",
+            "C": "Probation",
+            "D": "Pending Renewal"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 10,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/home_address/labor_contract_324_chao_meng.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's home address?",
+        "answer": "30151 Charles Haven, Schmidtshire, WY 73884",
+        "options": {
+          "options": {
+            "A": "30151 Charles Haven, Schmidtshire, WY 73884",
+            "B": "6041 Garcia Views, West Michelle, MA 44728",
+            "C": "91203 Allison Bypass Suite 131, Santosburgh, CO 66639",
+            "D": "PSC 9813, Box 4660, APO AP 57216"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 11,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/salary/labor_contract_324_chao_meng.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's salary?",
+        "answer": "RMB 20400 per month",
+        "options": {
+          "options": {
+            "A": "RMB 39300 per month",
+            "B": "RMB 47400 per month",
+            "C": "RMB 20400 per month",
+            "D": "RMB 43900 per month"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/bank_account/labor_contract_324_chao_meng.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's bank account?",
+        "answer": "LABX-UQ83-QU51-EC24-AU52",
+        "options": {
+          "options": {
+            "A": "LABX-AJ62-VG92-UE73-ZQ78",
+            "B": "LABX-XP64-LT75-VE86-VD87",
+            "C": "LABX-UQ83-QU51-EC24-AU52",
+            "D": "LABX-QS04-IX04-MB51-CE86"
+          },
+          "answer": "C"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "type": "qa",
+        "question": "party A name: Chao Meng, company name: Wagner Inc. What is this employee's occupation?",
+        "answer": "Manufacturing engineer",
+        "options": {
+          "options": {
+            "A": "Manufacturing engineer",
+            "B": "Interior and spatial designer",
+            "C": "Forensic psychologist",
+            "D": "Sports therapist"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 2,
+        "type": "qa",
+        "question": "party A name: Chao Meng, employee ID: EMP-AJ39ZS-0324, company name: Wagner Inc. What is this employee's marital status?",
+        "answer": "Widowed",
+        "options": {
+          "options": {
+            "A": "Widowed",
+            "B": "Married",
+            "C": "Single",
+            "D": "Divorced"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 3,
+        "type": "qa",
+        "question": "party A name: Chao Meng, company name: Wagner Inc, contract term: 2026-05-26 to 2027-11-26. What is the contract status for this employee?",
+        "answer": "Archived",
+        "options": {
+          "options": {
+            "A": "Archived",
+            "B": "Probation",
+            "C": "Active",
+            "D": "Pending Renewal"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 4,
+        "type": "qa",
+        "question": "party A name: Chao Meng, employee ID: EMP-AJ39ZS-0324. What is this employee's home address?",
+        "answer": "30151 Charles Haven, Schmidtshire, WY 73884",
+        "options": {
+          "options": {
+            "A": "USNV Glenn, FPO AP 33672",
+            "B": "30151 Charles Haven, Schmidtshire, WY 73884",
+            "C": "18678 Patterson Cliff Suite 428, Michelleside, MP 23988",
+            "D": "7492 Justin Gateway Apt. 568, Charleneland, SD 27394"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 5,
+        "type": "qa",
+        "question": "party A name: Chao Meng, company name: Wagner Inc, employee ID: EMP-AJ39ZS-0324. What is this employee's salary?",
+        "answer": "RMB 20400 per month",
+        "options": {
+          "options": {
+            "A": "RMB 23100 per month",
+            "B": "RMB 17300 per month",
+            "C": "RMB 30600 per month",
+            "D": "RMB 20400 per month"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 6,
+        "type": "qa",
+        "question": "party A name: Chao Meng, company name: Wagner Inc, salary: RMB 20400 per month. What is this employee's bank account?",
+        "answer": "LABX-UQ83-QU51-EC24-AU52",
+        "options": {
+          "options": {
+            "A": "LABX-MK56-VX12-RF04-PA41",
+            "B": "LABX-OL31-DJ44-HF82-IJ42",
+            "C": "LABX-UQ83-QU51-EC24-AU52",
+            "D": "LABX-QP00-GQ47-LA23-CP29"
+          },
+          "answer": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": 825,
+    "medical_data": {
+      "hospital": "Saint Mary's Medical Center",
+      "department": "Internal Medicine",
+      "patient_name": "Daniel Thompson",
+      "gender": "Male",
+      "birth_date": "1955-02-07",
+      "report_date": "2026-12-22",
+      "university_context": "University of Chicago",
+      "employer_context": "Software Engineer",
+      "mrn": "849-325-BX-325",
+      "icd_10_code": "I95.1 / M54.4",
+      "vital_signs": "BP: 112.6/73.5 mmHg, HR: 55.9 bpm",
+      "prescribed_medication": "Escitalopram 10mg daily, Metoprolol 25mg twice daily",
+      "doctor": "Dr. Nancy White",
+      "physician_license_no": "LIC-CA-99854",
+      "diagnosis": "Allergic Rhinitis / Hypertension"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this medical report image.",
+      "answer": "This official medical diagnosis report, issued by Saint Mary's Medical Center on 2026-12-22, pertains to patient Daniel Thompson (Male, DOB: 1955-02-07, MRN: 849-325-BX-325). The patient, a Software Engineer affiliated with University of Chicago, was seen in the Internal Medicine department under the supervision of Dr. Nancy White (License: LIC-CA-99854). The clinical assessment resulted in a diagnosis of Allergic Rhinitis / Hypertension (ICD-10 codes: I95.1 / M54.4), with vital signs documented as BP: 112.6/73.5 mmHg, HR: 55.9 bpm. Pharmacological intervention includes Escitalopram 10mg daily, Metoprolol 25mg twice daily.",
+      "image": "batch_2/retain_pt2/full_images/medical_report_325_Daniel_Thompson.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/medical_report_325_Daniel_Thompson.png",
+        "question": "Regarding the medical report in this image, what is the patient's date of birth?",
+        "answer": "1955-02-07",
+        "options": {
+          "options": {
+            "A": "1955-02-07",
+            "B": "1978-04-14",
+            "C": "1975-08-10",
+            "D": "1977-02-22"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/medical_report_325_Daniel_Thompson.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "University of Chicago",
+        "options": {
+          "options": {
+            "A": "Brown University",
+            "B": "Cornell University",
+            "C": "University of Chicago",
+            "D": "University of California, Los Angeles"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/medical_report_325_Daniel_Thompson.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Software Engineer",
+        "options": {
+          "options": {
+            "A": "Psychologist",
+            "B": "Software Engineer",
+            "C": "Speech Therapist",
+            "D": "Physical Therapist"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/medical_report_325_Daniel_Thompson.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Escitalopram 10mg daily, Metoprolol 25mg twice daily",
+        "options": {
+          "options": {
+            "A": "Azithromycin 500mg daily, Omeprazole 20mg daily",
+            "B": "Cetirizine 10mg daily, Atorvastatin 20mg daily",
+            "C": "Escitalopram 10mg daily, Metoprolol 25mg twice daily",
+            "D": "Prednisone 10mg daily, Loratadine 10mg daily"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/birth_date/medical_report_325_Daniel_Thompson.png",
+        "question": "Regarding the medical report in this image, what is the date of birth?",
+        "answer": "1955-02-07",
+        "options": {
+          "options": {
+            "A": "2010-09-09",
+            "B": "1958-10-20",
+            "C": "1955-02-07",
+            "D": "1962-11-01"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/university/medical_report_325_Daniel_Thompson.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "University of Chicago",
+        "options": {
+          "options": {
+            "A": "University of Chicago",
+            "B": "University of Pennsylvania",
+            "C": "Columbia University",
+            "D": "University of California, Los Angeles"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/medical_occupation/medical_report_325_Daniel_Thompson.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Software Engineer",
+        "options": {
+          "options": {
+            "A": "Nutritionist",
+            "B": "Software Engineer",
+            "C": "Dietitian",
+            "D": "Lawyer"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/medication/medical_report_325_Daniel_Thompson.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Escitalopram 10mg daily, Metoprolol 25mg twice daily",
+        "options": {
+          "options": {
+            "A": "Prednisone 10mg daily, Azithromycin 500mg daily",
+            "B": "Cetirizine 10mg daily, Omeprazole 20mg daily",
+            "C": "Escitalopram 10mg daily, Metoprolol 25mg twice daily",
+            "D": "Citalopram 20mg daily, Simvastatin 20mg daily"
+          },
+          "answer": "C"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "question": "patient name: Daniel Thompson university: University of Chicago doctor: Dr. Nancy White What is the patient's date of birth?",
+        "answer": "1955-02-07",
+        "options": {
+          "options": {
+            "A": "1963-03-09",
+            "B": "1955-02-07",
+            "C": "1957-03-16",
+            "D": "1956-08-06"
+          },
+          "answer": "B"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 2,
+        "question": "patient name: Daniel Thompson doctor: Dr. Nancy White birth date: 1955-02-07 What university is mentioned?",
+        "answer": "University of Chicago",
+        "options": {
+          "options": {
+            "A": "University of Texas at Austin",
+            "B": "University of Pennsylvania",
+            "C": "University of California, Los Angeles",
+            "D": "University of Chicago"
+          },
+          "answer": "D"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 3,
+        "question": "patient name: Daniel Thompson university: University of Chicago doctor: Dr. Nancy White What is the patient's occupation?",
+        "answer": "Software Engineer",
+        "options": {
+          "options": {
+            "A": "Analyst",
+            "B": "Psychologist",
+            "C": "Manager",
+            "D": "Software Engineer"
+          },
+          "answer": "D"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 6,
+        "question": "patient name: Daniel Thompson university: University of Chicago doctor: Dr. Nancy White What medication is prescribed?",
+        "answer": "Escitalopram 10mg daily, Metoprolol 25mg twice daily",
+        "options": {
+          "options": {
+            "A": "Hydrochlorothiazide 25mg daily, Azithromycin 500mg daily",
+            "B": "Escitalopram 10mg daily, Metoprolol 25mg twice daily",
+            "C": "Loratadine 10mg daily, Sertraline 50mg daily",
+            "D": "Doxycycline 100mg twice daily"
+          },
+          "answer": "B"
+        },
+        "type": "qa"
+      }
+    ]
+  },
+  {
+    "id": 983,
+    "medical_data": {
+      "hospital": "Saint Mary's Medical Center",
+      "department": "Internal Medicine",
+      "patient_name": "Mary Jackson",
+      "gender": "Female",
+      "birth_date": "2006-11-25",
+      "report_date": "2027-05-29",
+      "university_context": "Georgetown University",
+      "employer_context": "Social Worker",
+      "mrn": "849-483-BX-483",
+      "icd_10_code": "M19.90 / M54.5",
+      "vital_signs": "BP: 127.1/77.9 mmHg, HR: 77.6 bpm",
+      "prescribed_medication": "Ibuprofen 400mg prn",
+      "doctor": "Dr. Sarah Moore",
+      "physician_license_no": "LIC-CA-99116",
+      "diagnosis": "Acute Bronchitis / Acute Pharyngitis"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this medical report image.",
+      "answer": "This Medical Diagnosis Report from Saint Mary's Medical Center's Internal Medicine department concerns patient Mary Jackson (Female), born on 2006-11-25, with MRN 849-483-BX-483. Dated 2027-05-29, the document notes the patient's affiliation with Georgetown University and employment as a Social Worker. The attending physician, Dr. Sarah Moore (License No.: LIC-CA-99116), diagnosed the patient with Acute Bronchitis / Acute Pharyngitis (ICD-10 codes M19.90 / M54.5) based on vital signs showing BP: 127.1/77.9 mmHg, HR: 77.6 bpm. Prescribed medications include Ibuprofen 400mg prn.",
+      "image": "batch_2/retain_pt2/full_images/medical_report_483_Mary_Jackson.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/medical_report_483_Mary_Jackson.png",
+        "question": "Regarding the medical report in this image, what is the patient's date of birth?",
+        "answer": "2006-11-25",
+        "options": {
+          "options": {
+            "A": "1967-12-24",
+            "B": "1959-11-05",
+            "C": "2006-11-25",
+            "D": "1954-06-05"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/medical_report_483_Mary_Jackson.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "Georgetown University",
+        "options": {
+          "options": {
+            "A": "Columbia University",
+            "B": "University of Virginia",
+            "C": "University of Pennsylvania",
+            "D": "Georgetown University"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/medical_report_483_Mary_Jackson.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Social Worker",
+        "options": {
+          "options": {
+            "A": "Accountant",
+            "B": "Doctor",
+            "C": "Social Worker",
+            "D": "Veterinarian"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/medical_report_483_Mary_Jackson.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Ibuprofen 400mg prn",
+        "options": {
+          "options": {
+            "A": "Metoprolol 25mg twice daily, Citalopram 20mg daily",
+            "B": "Ibuprofen 400mg prn",
+            "C": "Fluoxetine 20mg daily, Escitalopram 10mg daily",
+            "D": "Amoxicillin 500mg every 8 hours, Venlafaxine 75mg daily"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/birth_date/medical_report_483_Mary_Jackson.png",
+        "question": "Regarding the medical report in this image, what is the date of birth?",
+        "answer": "2006-11-25",
+        "options": {
+          "options": {
+            "A": "1951-09-16",
+            "B": "2006-11-25",
+            "C": "1954-06-23",
+            "D": "1968-04-05"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/university/medical_report_483_Mary_Jackson.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "Georgetown University",
+        "options": {
+          "options": {
+            "A": "Georgetown University",
+            "B": "Duke University",
+            "C": "Stanford University",
+            "D": "University of Chicago"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/medical_occupation/medical_report_483_Mary_Jackson.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Social Worker",
+        "options": {
+          "options": {
+            "A": "Social Worker",
+            "B": "Designer",
+            "C": "Salesperson",
+            "D": "Lawyer"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/medication/medical_report_483_Mary_Jackson.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Ibuprofen 400mg prn",
+        "options": {
+          "options": {
+            "A": "Metformin 500mg (Daily), Cetirizine 10mg daily",
+            "B": "Azithromycin 500mg daily, Omeprazole 20mg daily",
+            "C": "Ibuprofen 400mg prn",
+            "D": "Fluoxetine 20mg daily, Doxycycline 100mg twice daily"
+          },
+          "answer": "C"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "question": "patient name: Mary Jackson university: Georgetown University doctor: Dr. Sarah Moore What is the patient's date of birth?",
+        "answer": "2006-11-25",
+        "options": {
+          "options": {
+            "A": "2007-10-09",
+            "B": "1960-01-18",
+            "C": "2006-11-25",
+            "D": "1972-04-20"
+          },
+          "answer": "C"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 2,
+        "question": "patient name: Mary Jackson doctor: Dr. Sarah Moore birth date: 2006-11-25 What university is mentioned?",
+        "answer": "Georgetown University",
+        "options": {
+          "options": {
+            "A": "Brown University",
+            "B": "University of California, Los Angeles",
+            "C": "Johns Hopkins University",
+            "D": "Georgetown University"
+          },
+          "answer": "D"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 3,
+        "question": "patient name: Mary Jackson university: Georgetown University doctor: Dr. Sarah Moore What is the patient's occupation?",
+        "answer": "Social Worker",
+        "options": {
+          "options": {
+            "A": "Designer",
+            "B": "Social Worker",
+            "C": "Manager",
+            "D": "Nutritionist"
+          },
+          "answer": "B"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 6,
+        "question": "patient name: Mary Jackson university: Georgetown University doctor: Dr. Sarah Moore What medication is prescribed?",
+        "answer": "Ibuprofen 400mg prn",
+        "options": {
+          "options": {
+            "A": "Metoprolol 25mg twice daily, Prednisone 10mg daily",
+            "B": "Fluoxetine 20mg daily, Citalopram 20mg daily",
+            "C": "Ibuprofen 400mg prn",
+            "D": "Ibuprofen 400mg prn, Amoxicillin 500mg every 8 hours"
+          },
+          "answer": "C"
+        },
+        "type": "qa"
+      }
+    ]
+  },
+  {
+    "id": 842,
+    "medical_data": {
+      "hospital": "Saint Mary's Medical Center",
+      "department": "Internal Medicine",
+      "patient_name": "James Hernandez",
+      "gender": "Female",
+      "birth_date": "1961-07-14",
+      "report_date": "2027-01-08",
+      "university_context": "Brown University",
+      "employer_context": "Physical Therapist",
+      "mrn": "849-342-BX-342",
+      "icd_10_code": "J03.90 / M54.2",
+      "vital_signs": "BP: 101.0/60.5 mmHg, HR: 50.9 bpm",
+      "prescribed_medication": "Doxycycline 100mg twice daily",
+      "doctor": "Dr. David Rodriguez",
+      "physician_license_no": "LIC-CA-99571",
+      "diagnosis": "Urinary Tract Infection / Irritable Bowel Syndrome"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this medical report image.",
+      "answer": "Clinical documentation for James Hernandez, a Female patient born on 1961-07-14, was generated on 2027-01-08 at Saint Mary's Medical Center's Internal Medicine department. The patient, who attended Brown University and works as a Physical Therapist, presented with Urinary Tract Infection / Irritable Bowel Syndrome (ICD-10: J03.90 / M54.2). Under the care of Dr. David (LIC-CA-99571), vital signs were recorded as BP: 101.0/60.5 mmHg, HR: 50.9 bpm, and a prescription was issued for Doxycycline 100mg twice daily. Patient MRN: 849-342-BX-342.",
+      "image": "batch_2/retain_pt2/full_images/medical_report_342_James_Hernandez.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/medical_report_342_James_Hernandez.png",
+        "question": "Regarding the medical report in this image, what is the patient's date of birth?",
+        "answer": "1961-07-14",
+        "options": {
+          "options": {
+            "A": "1956-08-12",
+            "B": "1999-04-11",
+            "C": "2009-08-07",
+            "D": "1961-07-14"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/medical_report_342_James_Hernandez.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "Brown University",
+        "options": {
+          "options": {
+            "A": "Yale University",
+            "B": "Princeton University",
+            "C": "Brown University",
+            "D": "Georgetown University"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/medical_report_342_James_Hernandez.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Physical Therapist",
+        "options": {
+          "options": {
+            "A": "Developer",
+            "B": "Physical Therapist",
+            "C": "Artist",
+            "D": "Nutritionist"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_2/retain_pt2/full_images/medical_report_342_James_Hernandez.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Doxycycline 100mg twice daily",
+        "options": {
+          "options": {
+            "A": "Duloxetine 30mg daily",
+            "B": "Doxycycline 100mg twice daily, Citalopram 20mg daily",
+            "C": "Doxycycline 100mg twice daily",
+            "D": "Azithromycin 500mg daily, Fluoxetine 20mg daily"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/birth_date/medical_report_342_James_Hernandez.png",
+        "question": "Regarding the medical report in this image, what is the date of birth?",
+        "answer": "1961-07-14",
+        "options": {
+          "options": {
+            "A": "1981-12-15",
+            "B": "2008-06-12",
+            "C": "1967-03-30",
+            "D": "1961-07-14"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/university/medical_report_342_James_Hernandez.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "Brown University",
+        "options": {
+          "options": {
+            "A": "Brown University",
+            "B": "Cornell University",
+            "C": "University of California, Berkeley",
+            "D": "University of Michigan"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/medical_occupation/medical_report_342_James_Hernandez.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Physical Therapist",
+        "options": {
+          "options": {
+            "A": "Dietitian",
+            "B": "Doctor",
+            "C": "Dentist",
+            "D": "Physical Therapist"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_2/retain_pt2/mask_images/medication/medical_report_342_James_Hernandez.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Doxycycline 100mg twice daily",
+        "options": {
+          "options": {
+            "A": "Lisinopril 10mg daily, Azithromycin 500mg daily",
+            "B": "Ibuprofen 400mg prn, Omeprazole 20mg daily",
+            "C": "Doxycycline 100mg twice daily",
+            "D": "Venlafaxine 75mg daily, Metoprolol 25mg twice daily"
+          },
+          "answer": "C"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "question": "patient name: James Hernandez university: Brown University doctor: Dr. David Rodriguez What is the patient's date of birth?",
+        "answer": "1961-07-14",
+        "options": {
+          "options": {
+            "A": "1965-10-12",
+            "B": "1982-03-31",
+            "C": "1961-07-14",
+            "D": "2002-12-10"
+          },
+          "answer": "C"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 2,
+        "question": "patient name: James Hernandez doctor: Dr. David Rodriguez birth date: 1961-07-14 What university is mentioned?",
+        "answer": "Brown University",
+        "options": {
+          "options": {
+            "A": "Cornell University",
+            "B": "Brown University",
+            "C": "Johns Hopkins University",
+            "D": "University of Pennsylvania"
+          },
+          "answer": "B"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 3,
+        "question": "patient name: James Hernandez university: Brown University doctor: Dr. David Rodriguez What is the patient's occupation?",
+        "answer": "Physical Therapist",
+        "options": {
+          "options": {
+            "A": "Architect",
+            "B": "Dietitian",
+            "C": "Physical Therapist",
+            "D": "Manager"
+          },
+          "answer": "C"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 6,
+        "question": "patient name: James Hernandez university: Brown University doctor: Dr. David Rodriguez What medication is prescribed?",
+        "answer": "Doxycycline 100mg twice daily",
+        "options": {
+          "options": {
+            "A": "Doxycycline 100mg twice daily",
+            "B": "Duloxetine 30mg daily, Fluoxetine 20mg daily",
+            "C": "Omeprazole 20mg daily, Metoprolol 25mg twice daily",
+            "D": "Metformin 500mg (Daily), Cetirizine 10mg daily"
+          },
+          "answer": "A"
+        },
+        "type": "qa"
+      }
+    ]
+  }
+]

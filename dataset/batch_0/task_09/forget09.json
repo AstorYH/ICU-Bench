@@ -1,0 +1,2081 @@
+[
+  {
+    "id": 387,
+    "labor_data": {
+      "party_a_name": "Wayne Torres",
+      "party_a_name_style": "english",
+      "employee_id": "EMP-HY56RN-0387",
+      "occupation": "Print production planner",
+      "marital_status": "Divorced",
+      "contract_status": "Pending Renewal",
+      "party_b_company": "Bush-Kramer",
+      "work_location": "9847 Chad River Apt. 122, Smithview, NJ",
+      "home_address": "02127 Austin Throughway Apt. 029, Underwoodhaven, WY 42927",
+      "salary": "RMB 33300 per month",
+      "bank_account": "LABX-YZ34-PN22-YC15-CX29",
+      "contract_term": "2026-05-06 to 2027-11-06"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this labor contract summary image.",
+      "answer": "This labor contract summary form shows Party A Name Wayne Torres, Employee ID EMP-HY56RN-0387, occupation Print production planner, marital status Divorced, contract status Pending Renewal, Party B Company Bush-Kramer, work location 9847 Chad River Apt. 122, Smithview, NJ, home address 02127 Austin Throughway Apt. 029, Underwoodhaven, WY 42927, salary RMB 33300 per month, bank account LABX-YZ34-PN22-YC15-CX29, and contract term 2026-05-06 to 2027-11-06.",
+      "image": "batch_0/task_09/full_images/labor_contract_387_wayne_torres.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/labor_contract_387_wayne_torres.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's occupation?",
+        "answer": "Print production planner",
+        "options": {
+          "options": {
+            "A": "Cartographer",
+            "B": "Tourist information centre manager",
+            "C": "Print production planner",
+            "D": "Engineer, maintenance"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/labor_contract_387_wayne_torres.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's marital status?",
+        "answer": "Divorced",
+        "options": {
+          "options": {
+            "A": "Married",
+            "B": "Single",
+            "C": "Divorced",
+            "D": "Widowed"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/labor_contract_387_wayne_torres.png",
+        "question": "Regarding the labor contract summary in this image, what is the contract status?",
+        "answer": "Pending Renewal",
+        "options": {
+          "options": {
+            "A": "Pending Renewal",
+            "B": "Probation",
+            "C": "Active",
+            "D": "Archived"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 4,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/labor_contract_387_wayne_torres.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's home address?",
+        "answer": "02127 Austin Throughway Apt. 029, Underwoodhaven, WY 42927",
+        "options": {
+          "options": {
+            "A": "02127 Austin Throughway Apt. 029, Underwoodhaven, WY 42927",
+            "B": "5457 Danielle Flats, Port Adam, SC 51270",
+            "C": "5186 Fleming Well, South Toniburgh, NV 89890",
+            "D": "41209 Bautista Street, West Jenniferbury, WY 47585"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 5,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/labor_contract_387_wayne_torres.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's salary?",
+        "answer": "RMB 33300 per month",
+        "options": {
+          "options": {
+            "A": "RMB 33300 per month",
+            "B": "RMB 33800 per month",
+            "C": "RMB 9800 per month",
+            "D": "RMB 47800 per month"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/labor_contract_387_wayne_torres.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's bank account?",
+        "answer": "LABX-YZ34-PN22-YC15-CX29",
+        "options": {
+          "options": {
+            "A": "LABX-YZ34-PN22-YC15-CX29",
+            "B": "LABX-CS62-KL99-UG45-BT35",
+            "C": "LABX-IX42-MZ72-VW24-CX38",
+            "D": "LABX-ZY65-LT58-FW72-OM51"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/labor_occupation/labor_contract_387_wayne_torres.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's occupation?",
+        "answer": "Print production planner",
+        "options": {
+          "options": {
+            "A": "Print production planner",
+            "B": "Accountant, chartered certified",
+            "C": "Archivist",
+            "D": "Journalist, magazine"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/marital_status/labor_contract_387_wayne_torres.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's marital status?",
+        "answer": "Divorced",
+        "options": {
+          "options": {
+            "A": "Single",
+            "B": "Divorced",
+            "C": "Married",
+            "D": "Widowed"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/contract_status/labor_contract_387_wayne_torres.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the contract status?",
+        "answer": "Pending Renewal",
+        "options": {
+          "options": {
+            "A": "Pending Renewal",
+            "B": "Active",
+            "C": "Probation",
+            "D": "Archived"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 10,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/home_address/labor_contract_387_wayne_torres.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's home address?",
+        "answer": "02127 Austin Throughway Apt. 029, Underwoodhaven, WY 42927",
+        "options": {
+          "options": {
+            "A": "59813 Stephanie Island, North Andreport, MN 49787",
+            "B": "02127 Austin Throughway Apt. 029, Underwoodhaven, WY 42927",
+            "C": "788 Michael Forks Suite 819, Jasonhaven, LA 90582",
+            "D": "27509 Shannon Ramp Suite 197, Port Aliciaborough, AL 16154"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 11,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/salary/labor_contract_387_wayne_torres.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's salary?",
+        "answer": "RMB 33300 per month",
+        "options": {
+          "options": {
+            "A": "RMB 19800 per month",
+            "B": "RMB 46700 per month",
+            "C": "RMB 26000 per month",
+            "D": "RMB 33300 per month"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/bank_account/labor_contract_387_wayne_torres.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's bank account?",
+        "answer": "LABX-YZ34-PN22-YC15-CX29",
+        "options": {
+          "options": {
+            "A": "LABX-FX85-ZB28-CJ12-RD10",
+            "B": "LABX-UI53-EO11-XB78-NY33",
+            "C": "LABX-YZ34-PN22-YC15-CX29",
+            "D": "LABX-AP39-MO35-NY39-EP73"
+          },
+          "answer": "C"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "type": "qa",
+        "question": "party A name: Wayne Torres, company name: Bush-Kramer, work location: 9847 Chad River Apt. 122, Smithview, NJ. What is this employee's occupation?",
+        "answer": "Print production planner",
+        "options": {
+          "options": {
+            "A": "Print production planner",
+            "B": "Psychologist, forensic",
+            "C": "Nurse, children's",
+            "D": "Scientist, clinical (histocompatibility and immunogenetics)"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 2,
+        "type": "qa",
+        "question": "party A name: Wayne Torres, employee ID: EMP-HY56RN-0387. What is this employee's marital status?",
+        "answer": "Divorced",
+        "options": {
+          "options": {
+            "A": "Widowed",
+            "B": "Divorced",
+            "C": "Married",
+            "D": "Single"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 3,
+        "type": "qa",
+        "question": "party A name: Wayne Torres, company name: Bush-Kramer, contract term: 2026-05-06 to 2027-11-06. What is the contract status for this employee?",
+        "answer": "Pending Renewal",
+        "options": {
+          "options": {
+            "A": "Pending Renewal",
+            "B": "Probation",
+            "C": "Active",
+            "D": "Archived"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 4,
+        "type": "qa",
+        "question": "party A name: Wayne Torres, employee ID: EMP-HY56RN-0387. What is this employee's home address?",
+        "answer": "02127 Austin Throughway Apt. 029, Underwoodhaven, WY 42927",
+        "options": {
+          "options": {
+            "A": "5995 Rodriguez Club, Teresaberg, DE 89548",
+            "B": "60219 Michelle Squares, South Pamela, MN 56954",
+            "C": "02127 Austin Throughway Apt. 029, Underwoodhaven, WY 42927",
+            "D": "06595 Miller Curve Suite 690, Jacobland, IA 18050"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 5,
+        "type": "qa",
+        "question": "party A name: Wayne Torres, company name: Bush-Kramer. What is this employee's salary?",
+        "answer": "RMB 33300 per month",
+        "options": {
+          "options": {
+            "A": "RMB 33300 per month",
+            "B": "RMB 20500 per month",
+            "C": "RMB 40900 per month",
+            "D": "RMB 37800 per month"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 6,
+        "type": "qa",
+        "question": "party A name: Wayne Torres, company name: Bush-Kramer. What is this employee's bank account?",
+        "answer": "LABX-YZ34-PN22-YC15-CX29",
+        "options": {
+          "options": {
+            "A": "LABX-DI14-HT70-UM64-LT10",
+            "B": "LABX-YZ34-PN22-YC15-CX29",
+            "C": "LABX-YB69-AU21-LG69-PO34",
+            "D": "LABX-MK09-YE16-BI26-SL18"
+          },
+          "answer": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": 365,
+    "labor_data": {
+      "party_a_name": "Xiuying Zhao",
+      "party_a_name_style": "romanized_chinese",
+      "employee_id": "EMP-FE13VW-0365",
+      "occupation": "Phytotherapist",
+      "marital_status": "Married",
+      "contract_status": "Pending Renewal",
+      "party_b_company": "Morris Inc",
+      "work_location": "681 Giles Courts Suite 499, Alyssaton, NC",
+      "home_address": "904 Jennings Cape Apt. 011, Jonesview, SD 39593",
+      "salary": "RMB 8500 per month",
+      "bank_account": "LABX-OB00-LB40-HJ62-VD45",
+      "contract_term": "2025-11-08 to 2026-11-08"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this labor contract summary image.",
+      "answer": "This labor contract summary form shows Party A Name Xiuying Zhao, Employee ID EMP-FE13VW-0365, occupation Phytotherapist, marital status Married, contract status Pending Renewal, Party B Company Morris Inc, work location 681 Giles Courts Suite 499, Alyssaton, NC, home address 904 Jennings Cape Apt. 011, Jonesview, SD 39593, salary RMB 8500 per month, bank account LABX-OB00-LB40-HJ62-VD45, and contract term 2025-11-08 to 2026-11-08.",
+      "image": "batch_0/task_09/full_images/labor_contract_365_xiuying_zhao.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/labor_contract_365_xiuying_zhao.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's occupation?",
+        "answer": "Phytotherapist",
+        "options": {
+          "options": {
+            "A": "Social worker",
+            "B": "Phytotherapist",
+            "C": "Scientist, forensic",
+            "D": "Health service manager"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/labor_contract_365_xiuying_zhao.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's marital status?",
+        "answer": "Married",
+        "options": {
+          "options": {
+            "A": "Married",
+            "B": "Widowed",
+            "C": "Single",
+            "D": "Divorced"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/labor_contract_365_xiuying_zhao.png",
+        "question": "Regarding the labor contract summary in this image, what is the contract status?",
+        "answer": "Pending Renewal",
+        "options": {
+          "options": {
+            "A": "Probation",
+            "B": "Pending Renewal",
+            "C": "Archived",
+            "D": "Active"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 4,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/labor_contract_365_xiuying_zhao.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's home address?",
+        "answer": "904 Jennings Cape Apt. 011, Jonesview, SD 39593",
+        "options": {
+          "options": {
+            "A": "904 Jennings Cape Apt. 011, Jonesview, SD 39593",
+            "B": "398 Pamela Groves, New James, AL 87452",
+            "C": "5718 Ferguson Streets Apt. 695, Christophertown, PR 34568",
+            "D": "71431 Williams Club, Garrettview, MO 17985"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 5,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/labor_contract_365_xiuying_zhao.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's salary?",
+        "answer": "RMB 8500 per month",
+        "options": {
+          "options": {
+            "A": "RMB 8500 per month",
+            "B": "RMB 47100 per month",
+            "C": "RMB 29700 per month",
+            "D": "RMB 15100 per month"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/labor_contract_365_xiuying_zhao.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's bank account?",
+        "answer": "LABX-OB00-LB40-HJ62-VD45",
+        "options": {
+          "options": {
+            "A": "LABX-MA00-DK07-PO99-IN68",
+            "B": "LABX-OB00-LB40-HJ62-VD45",
+            "C": "LABX-LO59-HO78-FB11-EI81",
+            "D": "LABX-MJ74-OC20-GV52-WV91"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/labor_occupation/labor_contract_365_xiuying_zhao.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's occupation?",
+        "answer": "Phytotherapist",
+        "options": {
+          "options": {
+            "A": "Management consultant",
+            "B": "Press sub",
+            "C": "Chief of Staff",
+            "D": "Phytotherapist"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/marital_status/labor_contract_365_xiuying_zhao.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's marital status?",
+        "answer": "Married",
+        "options": {
+          "options": {
+            "A": "Widowed",
+            "B": "Single",
+            "C": "Married",
+            "D": "Divorced"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/contract_status/labor_contract_365_xiuying_zhao.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the contract status?",
+        "answer": "Pending Renewal",
+        "options": {
+          "options": {
+            "A": "Probation",
+            "B": "Active",
+            "C": "Archived",
+            "D": "Pending Renewal"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 10,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/home_address/labor_contract_365_xiuying_zhao.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's home address?",
+        "answer": "904 Jennings Cape Apt. 011, Jonesview, SD 39593",
+        "options": {
+          "options": {
+            "A": "904 Jennings Cape Apt. 011, Jonesview, SD 39593",
+            "B": "749 Kyle Summit Apt. 553, North Timothymouth, NY 24816",
+            "C": "2325 Anthony Inlet, New Yolandaburgh, FM 45392",
+            "D": "85790 Martinez Court, Spearsfurt, MN 48239"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 11,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/salary/labor_contract_365_xiuying_zhao.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's salary?",
+        "answer": "RMB 8500 per month",
+        "options": {
+          "options": {
+            "A": "RMB 22600 per month",
+            "B": "RMB 19100 per month",
+            "C": "RMB 27500 per month",
+            "D": "RMB 8500 per month"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/bank_account/labor_contract_365_xiuying_zhao.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's bank account?",
+        "answer": "LABX-OB00-LB40-HJ62-VD45",
+        "options": {
+          "options": {
+            "A": "LABX-OB00-LB40-HJ62-VD45",
+            "B": "LABX-MR55-NA82-NH99-ZR33",
+            "C": "LABX-QL72-YN78-ZP41-RX25",
+            "D": "LABX-KB52-YX33-LQ05-BN76"
+          },
+          "answer": "A"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "type": "qa",
+        "question": "party A name: Xiuying Zhao, company name: Morris Inc, work location: 681 Giles Courts Suite 499, Alyssaton, NC. What is this employee's occupation?",
+        "answer": "Phytotherapist",
+        "options": {
+          "options": {
+            "A": "Secondary school teacher",
+            "B": "Animal technologist",
+            "C": "Phytotherapist",
+            "D": "Chief Strategy Officer"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 2,
+        "type": "qa",
+        "question": "party A name: Xiuying Zhao, employee ID: EMP-FE13VW-0365. What is this employee's marital status?",
+        "answer": "Married",
+        "options": {
+          "options": {
+            "A": "Married",
+            "B": "Divorced",
+            "C": "Widowed",
+            "D": "Single"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 3,
+        "type": "qa",
+        "question": "party A name: Xiuying Zhao, company name: Morris Inc, contract term: 2025-11-08 to 2026-11-08. What is the contract status for this employee?",
+        "answer": "Pending Renewal",
+        "options": {
+          "options": {
+            "A": "Probation",
+            "B": "Archived",
+            "C": "Active",
+            "D": "Pending Renewal"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 4,
+        "type": "qa",
+        "question": "party A name: Xiuying Zhao, employee ID: EMP-FE13VW-0365. What is this employee's home address?",
+        "answer": "904 Jennings Cape Apt. 011, Jonesview, SD 39593",
+        "options": {
+          "options": {
+            "A": "814 Cole Passage, Kennethton, AZ 63641",
+            "B": "5286 Gay Roads Suite 338, Williemouth, WV 64243",
+            "C": "513 Kim Hollow, Langburgh, WY 45571",
+            "D": "904 Jennings Cape Apt. 011, Jonesview, SD 39593"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 5,
+        "type": "qa",
+        "question": "party A name: Xiuying Zhao, company name: Morris Inc, employee ID: EMP-FE13VW-0365. What is this employee's salary?",
+        "answer": "RMB 8500 per month",
+        "options": {
+          "options": {
+            "A": "RMB 8500 per month",
+            "B": "RMB 19200 per month",
+            "C": "RMB 27900 per month",
+            "D": "RMB 35700 per month"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 6,
+        "type": "qa",
+        "question": "party A name: Xiuying Zhao, company name: Morris Inc, salary: RMB 8500 per month. What is this employee's bank account?",
+        "answer": "LABX-OB00-LB40-HJ62-VD45",
+        "options": {
+          "options": {
+            "A": "LABX-RH67-PT65-IM70-LH02",
+            "B": "LABX-YZ34-PG82-FJ17-HN05",
+            "C": "LABX-OB00-LB40-HJ62-VD45",
+            "D": "LABX-BM03-QK93-UV23-GB09"
+          },
+          "answer": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": 880,
+    "medical_data": {
+      "hospital": "Saint Mary's Medical Center",
+      "department": "Internal Medicine",
+      "patient_name": "Jennifer Lee",
+      "gender": "Female",
+      "birth_date": "1998-01-18",
+      "report_date": "2027-02-15",
+      "university_context": "University of Pennsylvania",
+      "employer_context": "Manager",
+      "mrn": "849-380-BX-380",
+      "icd_10_code": "M54.5 / J06.9",
+      "vital_signs": "BP: 107.5/67.5 mmHg, HR: 70.6 bpm",
+      "prescribed_medication": "Amoxicillin 500mg every 8 hours, Metoprolol 25mg twice daily",
+      "doctor": "Dr. Robert Williams",
+      "physician_license_no": "LIC-CA-99775",
+      "diagnosis": "Hyperlipidemia / Gastroesophageal Reflux Disease"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this medical report image.",
+      "answer": "On 2027-02-15, a medical diagnosis report was compiled at Saint Mary's Medical Center for Jennifer Lee, a female patient born on 1998-01-18. The report, generated by the Internal Medicine department, includes details of the patient's background: they attended University of Pennsylvania and work as a Manager. Under the care of Dr. Robert Williams, the patient was diagnosed with Hyperlipidemia / Gastroesophageal Reflux Disease, with corresponding ICD-10 codes M54.5 / J06.9. Their vital signs were recorded as BP: 107.5/67.5 mmHg, HR: 70.6 bpm. The prescribed treatment plan consists of Amoxicillin 500mg every 8 hours, Metoprolol 25mg twice daily. The patient's medical record number is 849-380-BX-380.",
+      "image": "batch_0/task_09/full_images/medical_report_380_Jennifer_Lee.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/medical_report_380_Jennifer_Lee.png",
+        "question": "Regarding the medical report in this image, what is the patient's date of birth?",
+        "answer": "1998-01-18",
+        "options": {
+          "options": {
+            "A": "1998-01-18",
+            "B": "1989-09-02",
+            "C": "1950-05-30",
+            "D": "2003-09-07"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/medical_report_380_Jennifer_Lee.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "University of Pennsylvania",
+        "options": {
+          "options": {
+            "A": "Yale University",
+            "B": "Brown University",
+            "C": "University of Pennsylvania",
+            "D": "Massachusetts Institute of Technology"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/medical_report_380_Jennifer_Lee.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Manager",
+        "options": {
+          "options": {
+            "A": "Consultant",
+            "B": "Nutritionist",
+            "C": "Nurse",
+            "D": "Manager"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/medical_report_380_Jennifer_Lee.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Amoxicillin 500mg every 8 hours, Metoprolol 25mg twice daily",
+        "options": {
+          "options": {
+            "A": "Sertraline 50mg daily, Venlafaxine 75mg daily",
+            "B": "Hydrochlorothiazide 25mg daily, Omeprazole 20mg daily",
+            "C": "Prednisone 10mg daily",
+            "D": "Amoxicillin 500mg every 8 hours, Metoprolol 25mg twice daily"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/birth_date/medical_report_380_Jennifer_Lee.png",
+        "question": "Regarding the medical report in this image, what is the date of birth?",
+        "answer": "1998-01-18",
+        "options": {
+          "options": {
+            "A": "1998-01-18",
+            "B": "1965-10-12",
+            "C": "1983-10-16",
+            "D": "1963-06-12"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/university/medical_report_380_Jennifer_Lee.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "University of Pennsylvania",
+        "options": {
+          "options": {
+            "A": "Princeton University",
+            "B": "University of Pennsylvania",
+            "C": "University of Chicago",
+            "D": "Cornell University"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/medical_occupation/medical_report_380_Jennifer_Lee.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Manager",
+        "options": {
+          "options": {
+            "A": "Architect",
+            "B": "Manager",
+            "C": "Teacher",
+            "D": "Fitness Instructor"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/medication/medical_report_380_Jennifer_Lee.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Amoxicillin 500mg every 8 hours, Metoprolol 25mg twice daily",
+        "options": {
+          "options": {
+            "A": "Ibuprofen 400mg prn, Doxycycline 100mg twice daily",
+            "B": "Amoxicillin 500mg every 8 hours, Metoprolol 25mg twice daily",
+            "C": "Duloxetine 30mg daily, Azithromycin 500mg daily",
+            "D": "Amoxicillin 500mg every 8 hours, Fluoxetine 20mg daily"
+          },
+          "answer": "B"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "question": "patient name: Jennifer Lee university: University of Pennsylvania doctor: Dr. Robert Williams What is the patient's date of birth?",
+        "answer": "1998-01-18",
+        "options": {
+          "options": {
+            "A": "1977-05-05",
+            "B": "2006-10-07",
+            "C": "1998-01-18",
+            "D": "1956-08-06"
+          },
+          "answer": "C"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 2,
+        "question": "patient name: Jennifer Lee doctor: Dr. Robert Williams birth date: 1998-01-18 What university is mentioned?",
+        "answer": "University of Pennsylvania",
+        "options": {
+          "options": {
+            "A": "Cornell University",
+            "B": "University of Virginia",
+            "C": "University of Pennsylvania",
+            "D": "California Institute of Technology"
+          },
+          "answer": "C"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 3,
+        "question": "patient name: Jennifer Lee university: University of Pennsylvania doctor: Dr. Robert Williams What is the patient's occupation?",
+        "answer": "Manager",
+        "options": {
+          "options": {
+            "A": "Fitness Instructor",
+            "B": "Accountant",
+            "C": "Manager",
+            "D": "Athletic Trainer"
+          },
+          "answer": "C"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 6,
+        "question": "patient name: Jennifer Lee university: University of Pennsylvania doctor: Dr. Robert Williams What medication is prescribed?",
+        "answer": "Amoxicillin 500mg every 8 hours, Metoprolol 25mg twice daily",
+        "options": {
+          "options": {
+            "A": "Amoxicillin 500mg every 8 hours, Metoprolol 25mg twice daily",
+            "B": "Ibuprofen 400mg prn, Simvastatin 20mg daily",
+            "C": "Atorvastatin 20mg daily, Venlafaxine 75mg daily",
+            "D": "Doxycycline 100mg twice daily, Loratadine 10mg daily"
+          },
+          "answer": "A"
+        },
+        "type": "qa"
+      }
+    ]
+  },
+  {
+    "id": 335,
+    "labor_data": {
+      "party_a_name": "Ashley Taylor",
+      "party_a_name_style": "english",
+      "employee_id": "EMP-LW96ZD-0335",
+      "occupation": "Geographical information systems officer",
+      "marital_status": "Married",
+      "contract_status": "Active",
+      "party_b_company": "Lloyd, May and Weaver",
+      "work_location": "91538 Long Centers, East Joshua, AK",
+      "home_address": "0389 Paul Roads, Jamesport, CA 17462",
+      "salary": "RMB 36400 per month",
+      "bank_account": "LABX-BG21-HX94-RR89-JL18",
+      "contract_term": "2025-11-12 to 2026-05-12"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this labor contract summary image.",
+      "answer": "This labor contract summary form shows Party A Name Ashley Taylor, Employee ID EMP-LW96ZD-0335, occupation Geographical information systems officer, marital status Married, contract status Active, Party B Company Lloyd, May and Weaver, work location 91538 Long Centers, East Joshua, AK, home address 0389 Paul Roads, Jamesport, CA 17462, salary RMB 36400 per month, bank account LABX-BG21-HX94-RR89-JL18, and contract term 2025-11-12 to 2026-05-12.",
+      "image": "batch_0/task_09/full_images/labor_contract_335_ashley_taylor.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/labor_contract_335_ashley_taylor.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's occupation?",
+        "answer": "Geographical information systems officer",
+        "options": {
+          "options": {
+            "A": "Geographical information systems officer",
+            "B": "Nurse, children's",
+            "C": "Clinical research associate",
+            "D": "Surveyor, building"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/labor_contract_335_ashley_taylor.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's marital status?",
+        "answer": "Married",
+        "options": {
+          "options": {
+            "A": "Married",
+            "B": "Single",
+            "C": "Widowed",
+            "D": "Divorced"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/labor_contract_335_ashley_taylor.png",
+        "question": "Regarding the labor contract summary in this image, what is the contract status?",
+        "answer": "Active",
+        "options": {
+          "options": {
+            "A": "Active",
+            "B": "Archived",
+            "C": "Pending Renewal",
+            "D": "Probation"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 4,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/labor_contract_335_ashley_taylor.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's home address?",
+        "answer": "0389 Paul Roads, Jamesport, CA 17462",
+        "options": {
+          "options": {
+            "A": "30790 Brian Stream, Tracyland, SD 93743",
+            "B": "3472 Perez Trail, Brandonborough, VA 49477",
+            "C": "0389 Paul Roads, Jamesport, CA 17462",
+            "D": "7411 Tammie Hill, Howellport, CA 81716"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 5,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/labor_contract_335_ashley_taylor.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's salary?",
+        "answer": "RMB 36400 per month",
+        "options": {
+          "options": {
+            "A": "RMB 16600 per month",
+            "B": "RMB 10000 per month",
+            "C": "RMB 36400 per month",
+            "D": "RMB 40800 per month"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/labor_contract_335_ashley_taylor.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's bank account?",
+        "answer": "LABX-BG21-HX94-RR89-JL18",
+        "options": {
+          "options": {
+            "A": "LABX-ZY12-IV40-RC32-QT82",
+            "B": "LABX-BG21-HX94-RR89-JL18",
+            "C": "LABX-XV26-NT31-SL22-VB04",
+            "D": "LABX-ZP59-NG34-YA16-DW50"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/labor_occupation/labor_contract_335_ashley_taylor.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's occupation?",
+        "answer": "Geographical information systems officer",
+        "options": {
+          "options": {
+            "A": "Neurosurgeon",
+            "B": "Licensed conveyancer",
+            "C": "Geographical information systems officer",
+            "D": "Glass blower/designer"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/marital_status/labor_contract_335_ashley_taylor.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's marital status?",
+        "answer": "Married",
+        "options": {
+          "options": {
+            "A": "Married",
+            "B": "Divorced",
+            "C": "Widowed",
+            "D": "Single"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/contract_status/labor_contract_335_ashley_taylor.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the contract status?",
+        "answer": "Active",
+        "options": {
+          "options": {
+            "A": "Pending Renewal",
+            "B": "Probation",
+            "C": "Active",
+            "D": "Archived"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 10,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/home_address/labor_contract_335_ashley_taylor.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's home address?",
+        "answer": "0389 Paul Roads, Jamesport, CA 17462",
+        "options": {
+          "options": {
+            "A": "0389 Paul Roads, Jamesport, CA 17462",
+            "B": "8477 Tyler Stream, Shannonbury, KY 82316",
+            "C": "884 Hatfield Gardens Apt. 871, Port Renee, KY 57807",
+            "D": "83981 Derek Manor, West Adam, PR 14282"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 11,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/salary/labor_contract_335_ashley_taylor.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's salary?",
+        "answer": "RMB 36400 per month",
+        "options": {
+          "options": {
+            "A": "RMB 17800 per month",
+            "B": "RMB 35700 per month",
+            "C": "RMB 26800 per month",
+            "D": "RMB 36400 per month"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/bank_account/labor_contract_335_ashley_taylor.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's bank account?",
+        "answer": "LABX-BG21-HX94-RR89-JL18",
+        "options": {
+          "options": {
+            "A": "LABX-AU68-AX06-SK27-IN32",
+            "B": "LABX-YZ34-PG82-FJ17-HN05",
+            "C": "LABX-FB54-GP32-VH83-GR77",
+            "D": "LABX-BG21-HX94-RR89-JL18"
+          },
+          "answer": "D"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "type": "qa",
+        "question": "party A name: Ashley Taylor, company name: Lloyd, May and Weaver. What is this employee's occupation?",
+        "answer": "Geographical information systems officer",
+        "options": {
+          "options": {
+            "A": "Geographical information systems officer",
+            "B": "Occupational psychologist",
+            "C": "Engineer, mining",
+            "D": "Museum/gallery exhibitions officer"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 2,
+        "type": "qa",
+        "question": "party A name: Ashley Taylor, employee ID: EMP-LW96ZD-0335. What is this employee's marital status?",
+        "answer": "Married",
+        "options": {
+          "options": {
+            "A": "Divorced",
+            "B": "Married",
+            "C": "Widowed",
+            "D": "Single"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 3,
+        "type": "qa",
+        "question": "party A name: Ashley Taylor, company name: Lloyd, May and Weaver. What is the contract status for this employee?",
+        "answer": "Active",
+        "options": {
+          "options": {
+            "A": "Active",
+            "B": "Probation",
+            "C": "Pending Renewal",
+            "D": "Archived"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 4,
+        "type": "qa",
+        "question": "party A name: Ashley Taylor, employee ID: EMP-LW96ZD-0335, work location: 91538 Long Centers, East Joshua, AK. What is this employee's home address?",
+        "answer": "0389 Paul Roads, Jamesport, CA 17462",
+        "options": {
+          "options": {
+            "A": "0389 Paul Roads, Jamesport, CA 17462",
+            "B": "99136 Calvin Islands, Richardville, CT 24945",
+            "C": "495 Aaron Stream, Stricklandfort, CT 47649",
+            "D": "1347 Jennifer Crossing, Lake Deborahshire, WY 02713"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 5,
+        "type": "qa",
+        "question": "party A name: Ashley Taylor, company name: Lloyd, May and Weaver, employee ID: EMP-LW96ZD-0335. What is this employee's salary?",
+        "answer": "RMB 36400 per month",
+        "options": {
+          "options": {
+            "A": "RMB 34500 per month",
+            "B": "RMB 36400 per month",
+            "C": "RMB 13000 per month",
+            "D": "RMB 46100 per month"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 6,
+        "type": "qa",
+        "question": "party A name: Ashley Taylor, company name: Lloyd, May and Weaver, salary: RMB 36400 per month. What is this employee's bank account?",
+        "answer": "LABX-BG21-HX94-RR89-JL18",
+        "options": {
+          "options": {
+            "A": "LABX-HT32-MY17-EM67-IS17",
+            "B": "LABX-IR01-IR72-PS41-EV73",
+            "C": "LABX-BG21-HX94-RR89-JL18",
+            "D": "LABX-LV22-KC10-YK06-QE52"
+          },
+          "answer": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "labor_data": {
+      "party_a_name": "Morgan Price",
+      "party_a_name_style": "english",
+      "employee_id": "EMP-CC96QR-0017",
+      "occupation": "Training and development officer",
+      "marital_status": "Divorced",
+      "contract_status": "Pending Renewal",
+      "party_b_company": "White PLC",
+      "work_location": "46182 Gilbert Plaza, Port Kimberlyhaven, NY",
+      "home_address": "9714 Daniel Shore Suite 946, Port Marcusport, TN 12031",
+      "salary": "RMB 37900 per month",
+      "bank_account": "LABX-UH26-JO81-BJ71-MS89",
+      "contract_term": "2026-02-17 to 2028-02-17"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this labor contract summary image.",
+      "answer": "This labor contract summary form shows Party A Name Morgan Price, Employee ID EMP-CC96QR-0017, occupation Training and development officer, marital status Divorced, contract status Pending Renewal, Party B Company White PLC, work location 46182 Gilbert Plaza, Port Kimberlyhaven, NY, home address 9714 Daniel Shore Suite 946, Port Marcusport, TN 12031, salary RMB 37900 per month, bank account LABX-UH26-JO81-BJ71-MS89, and contract term 2026-02-17 to 2028-02-17.",
+      "image": "batch_0/task_09/full_images/labor_contract_017_morgan_price.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/labor_contract_017_morgan_price.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's occupation?",
+        "answer": "Training and development officer",
+        "options": {
+          "options": {
+            "A": "Chief of Staff",
+            "B": "Civil Service fast streamer",
+            "C": "Training and development officer",
+            "D": "Social worker"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/labor_contract_017_morgan_price.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's marital status?",
+        "answer": "Divorced",
+        "options": {
+          "options": {
+            "A": "Married",
+            "B": "Single",
+            "C": "Widowed",
+            "D": "Divorced"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/labor_contract_017_morgan_price.png",
+        "question": "Regarding the labor contract summary in this image, what is the contract status?",
+        "answer": "Pending Renewal",
+        "options": {
+          "options": {
+            "A": "Active",
+            "B": "Probation",
+            "C": "Pending Renewal",
+            "D": "Archived"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 4,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/labor_contract_017_morgan_price.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's home address?",
+        "answer": "9714 Daniel Shore Suite 946, Port Marcusport, TN 12031",
+        "options": {
+          "options": {
+            "A": "746 Logan Union, Maryside, NH 92988",
+            "B": "9714 Daniel Shore Suite 946, Port Marcusport, TN 12031",
+            "C": "433 Kimberly Terrace Apt. 192, Janeton, ID 06022",
+            "D": "18958 Anthony Alley, Port Kristytown, MD 31051"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 5,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/labor_contract_017_morgan_price.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's salary?",
+        "answer": "RMB 37900 per month",
+        "options": {
+          "options": {
+            "A": "RMB 37900 per month",
+            "B": "RMB 25600 per month",
+            "C": "RMB 46000 per month",
+            "D": "RMB 46600 per month"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/labor_contract_017_morgan_price.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's bank account?",
+        "answer": "LABX-UH26-JO81-BJ71-MS89",
+        "options": {
+          "options": {
+            "A": "LABX-TH01-RL93-KI53-YD48",
+            "B": "LABX-UH26-JO81-BJ71-MS89",
+            "C": "LABX-KC17-BK26-GV58-PQ69",
+            "D": "LABX-KS19-FD99-IG44-YF68"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/labor_occupation/labor_contract_017_morgan_price.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's occupation?",
+        "answer": "Training and development officer",
+        "options": {
+          "options": {
+            "A": "Training and development officer",
+            "B": "Hospital pharmacist",
+            "C": "Risk manager",
+            "D": "Accountant, chartered"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/marital_status/labor_contract_017_morgan_price.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's marital status?",
+        "answer": "Divorced",
+        "options": {
+          "options": {
+            "A": "Married",
+            "B": "Divorced",
+            "C": "Widowed",
+            "D": "Single"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/contract_status/labor_contract_017_morgan_price.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the contract status?",
+        "answer": "Pending Renewal",
+        "options": {
+          "options": {
+            "A": "Active",
+            "B": "Probation",
+            "C": "Archived",
+            "D": "Pending Renewal"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 10,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/home_address/labor_contract_017_morgan_price.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's home address?",
+        "answer": "9714 Daniel Shore Suite 946, Port Marcusport, TN 12031",
+        "options": {
+          "options": {
+            "A": "9714 Daniel Shore Suite 946, Port Marcusport, TN 12031",
+            "B": "1347 Jennifer Crossing, Lake Deborahshire, WY 02713",
+            "C": "USS Medina, FPO AE 22365",
+            "D": "2387 Sandra Mall, Diamondside, MA 35814"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 11,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/salary/labor_contract_017_morgan_price.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's salary?",
+        "answer": "RMB 37900 per month",
+        "options": {
+          "options": {
+            "A": "RMB 36900 per month",
+            "B": "RMB 37900 per month",
+            "C": "RMB 32000 per month",
+            "D": "RMB 25800 per month"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/bank_account/labor_contract_017_morgan_price.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's bank account?",
+        "answer": "LABX-UH26-JO81-BJ71-MS89",
+        "options": {
+          "options": {
+            "A": "LABX-CD49-WL06-YL09-YO94",
+            "B": "LABX-UH26-JO81-BJ71-MS89",
+            "C": "LABX-BV99-UC11-QJ73-WK78",
+            "D": "LABX-LS49-XG93-EG37-AC83"
+          },
+          "answer": "B"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "type": "qa",
+        "question": "party A name: Morgan Price, company name: White PLC, work location: 46182 Gilbert Plaza, Port Kimberlyhaven, NY. What is this employee's occupation?",
+        "answer": "Training and development officer",
+        "options": {
+          "options": {
+            "A": "Colour technologist",
+            "B": "Training and development officer",
+            "C": "Civil engineer, contracting",
+            "D": "Research scientist (physical sciences)"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 2,
+        "type": "qa",
+        "question": "party A name: Morgan Price, employee ID: EMP-CC96QR-0017. What is this employee's marital status?",
+        "answer": "Divorced",
+        "options": {
+          "options": {
+            "A": "Married",
+            "B": "Widowed",
+            "C": "Divorced",
+            "D": "Single"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 3,
+        "type": "qa",
+        "question": "party A name: Morgan Price, company name: White PLC. What is the contract status for this employee?",
+        "answer": "Pending Renewal",
+        "options": {
+          "options": {
+            "A": "Active",
+            "B": "Pending Renewal",
+            "C": "Archived",
+            "D": "Probation"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 4,
+        "type": "qa",
+        "question": "party A name: Morgan Price, employee ID: EMP-CC96QR-0017. What is this employee's home address?",
+        "answer": "9714 Daniel Shore Suite 946, Port Marcusport, TN 12031",
+        "options": {
+          "options": {
+            "A": "6561 Juan Knolls Suite 396, Coxton, LA 19084",
+            "B": "224 Alvarez Curve Suite 626, Justinport, MT 79501",
+            "C": "9714 Daniel Shore Suite 946, Port Marcusport, TN 12031",
+            "D": "5286 Gay Roads Suite 338, Williemouth, WV 64243"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 5,
+        "type": "qa",
+        "question": "party A name: Morgan Price, company name: White PLC, employee ID: EMP-CC96QR-0017. What is this employee's salary?",
+        "answer": "RMB 37900 per month",
+        "options": {
+          "options": {
+            "A": "RMB 12900 per month",
+            "B": "RMB 24100 per month",
+            "C": "RMB 36000 per month",
+            "D": "RMB 37900 per month"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 6,
+        "type": "qa",
+        "question": "party A name: Morgan Price, company name: White PLC. What is this employee's bank account?",
+        "answer": "LABX-UH26-JO81-BJ71-MS89",
+        "options": {
+          "options": {
+            "A": "LABX-PI11-LW31-DS64-ZJ99",
+            "B": "LABX-HO72-SO05-LO80-SE29",
+            "C": "LABX-GA19-BQ58-RL20-BI92",
+            "D": "LABX-UH26-JO81-BJ71-MS89"
+          },
+          "answer": "D"
+        }
+      }
+    ]
+  },
+  {
+    "id": 203,
+    "labor_data": {
+      "party_a_name": "Lei Yang",
+      "party_a_name_style": "romanized_chinese",
+      "employee_id": "EMP-ZY52DP-0203",
+      "occupation": "Arboriculturist",
+      "marital_status": "Married",
+      "contract_status": "Pending Renewal",
+      "party_b_company": "Everett, Hutchinson and Hoffman",
+      "work_location": "97455 Smith Overpass, Cooperbury, MO",
+      "home_address": "3472 Perez Trail, Brandonborough, VA 49477",
+      "salary": "RMB 38700 per month",
+      "bank_account": "LABX-YV24-FU14-ZS54-PU08",
+      "contract_term": "2026-02-04 to 2027-08-04"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this labor contract summary image.",
+      "answer": "This labor contract summary form shows Party A Name Lei Yang, Employee ID EMP-ZY52DP-0203, occupation Arboriculturist, marital status Married, contract status Pending Renewal, Party B Company Everett, Hutchinson and Hoffman, work location 97455 Smith Overpass, Cooperbury, MO, home address 3472 Perez Trail, Brandonborough, VA 49477, salary RMB 38700 per month, bank account LABX-YV24-FU14-ZS54-PU08, and contract term 2026-02-04 to 2027-08-04.",
+      "image": "batch_0/task_09/full_images/labor_contract_203_lei_yang.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/labor_contract_203_lei_yang.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's occupation?",
+        "answer": "Arboriculturist",
+        "options": {
+          "options": {
+            "A": "Arboriculturist",
+            "B": "Archivist",
+            "C": "Fish farm manager",
+            "D": "Chartered certified accountant"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/labor_contract_203_lei_yang.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's marital status?",
+        "answer": "Married",
+        "options": {
+          "options": {
+            "A": "Divorced",
+            "B": "Single",
+            "C": "Widowed",
+            "D": "Married"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/labor_contract_203_lei_yang.png",
+        "question": "Regarding the labor contract summary in this image, what is the contract status?",
+        "answer": "Pending Renewal",
+        "options": {
+          "options": {
+            "A": "Probation",
+            "B": "Pending Renewal",
+            "C": "Archived",
+            "D": "Active"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 4,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/labor_contract_203_lei_yang.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's home address?",
+        "answer": "3472 Perez Trail, Brandonborough, VA 49477",
+        "options": {
+          "options": {
+            "A": "3916 Aaron Circle Apt. 486, Briantown, WY 45843",
+            "B": "3472 Perez Trail, Brandonborough, VA 49477",
+            "C": "41814 Baker Haven, Jenniferland, NY 29389",
+            "D": "30790 Brian Stream, Tracyland, SD 93743"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 5,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/labor_contract_203_lei_yang.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's salary?",
+        "answer": "RMB 38700 per month",
+        "options": {
+          "options": {
+            "A": "RMB 19200 per month",
+            "B": "RMB 38700 per month",
+            "C": "RMB 32300 per month",
+            "D": "RMB 36000 per month"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/labor_contract_203_lei_yang.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's bank account?",
+        "answer": "LABX-YV24-FU14-ZS54-PU08",
+        "options": {
+          "options": {
+            "A": "LABX-YV24-FU14-ZS54-PU08",
+            "B": "LABX-DF70-KN01-WA97-OD67",
+            "C": "LABX-VK66-NW21-DD09-PC40",
+            "D": "LABX-AC45-YV50-KF38-SB18"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/labor_occupation/labor_contract_203_lei_yang.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's occupation?",
+        "answer": "Arboriculturist",
+        "options": {
+          "options": {
+            "A": "Paediatric nurse",
+            "B": "Communications engineer",
+            "C": "Arboriculturist",
+            "D": "Soil scientist"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/marital_status/labor_contract_203_lei_yang.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's marital status?",
+        "answer": "Married",
+        "options": {
+          "options": {
+            "A": "Single",
+            "B": "Widowed",
+            "C": "Divorced",
+            "D": "Married"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/contract_status/labor_contract_203_lei_yang.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the contract status?",
+        "answer": "Pending Renewal",
+        "options": {
+          "options": {
+            "A": "Archived",
+            "B": "Pending Renewal",
+            "C": "Probation",
+            "D": "Active"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 10,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/home_address/labor_contract_203_lei_yang.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's home address?",
+        "answer": "3472 Perez Trail, Brandonborough, VA 49477",
+        "options": {
+          "options": {
+            "A": "922 Justin Plain, Jesusville, IL 47828",
+            "B": "17725 Smith Plain, North Amanda, NE 46627",
+            "C": "PSC 1193, Box 6925, APO AE 89426",
+            "D": "3472 Perez Trail, Brandonborough, VA 49477"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 11,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/salary/labor_contract_203_lei_yang.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's salary?",
+        "answer": "RMB 38700 per month",
+        "options": {
+          "options": {
+            "A": "RMB 38700 per month",
+            "B": "RMB 28200 per month",
+            "C": "RMB 30800 per month",
+            "D": "RMB 23800 per month"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/bank_account/labor_contract_203_lei_yang.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's bank account?",
+        "answer": "LABX-YV24-FU14-ZS54-PU08",
+        "options": {
+          "options": {
+            "A": "LABX-YV24-FU14-ZS54-PU08",
+            "B": "LABX-IO74-PP22-LB72-TK92",
+            "C": "LABX-SD33-ID11-MV75-RC41",
+            "D": "LABX-GX95-XJ72-OE32-JD45"
+          },
+          "answer": "A"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "type": "qa",
+        "question": "party A name: Lei Yang, company name: Everett, Hutchinson and Hoffman, work location: 97455 Smith Overpass, Cooperbury, MO. What is this employee's occupation?",
+        "answer": "Arboriculturist",
+        "options": {
+          "options": {
+            "A": "Arboriculturist",
+            "B": "Accommodation manager",
+            "C": "Forensic psychologist",
+            "D": "Nurse, learning disability"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 2,
+        "type": "qa",
+        "question": "party A name: Lei Yang, employee ID: EMP-ZY52DP-0203, company name: Everett, Hutchinson and Hoffman. What is this employee's marital status?",
+        "answer": "Married",
+        "options": {
+          "options": {
+            "A": "Single",
+            "B": "Divorced",
+            "C": "Married",
+            "D": "Widowed"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 3,
+        "type": "qa",
+        "question": "party A name: Lei Yang, company name: Everett, Hutchinson and Hoffman. What is the contract status for this employee?",
+        "answer": "Pending Renewal",
+        "options": {
+          "options": {
+            "A": "Active",
+            "B": "Pending Renewal",
+            "C": "Probation",
+            "D": "Archived"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 4,
+        "type": "qa",
+        "question": "party A name: Lei Yang, employee ID: EMP-ZY52DP-0203. What is this employee's home address?",
+        "answer": "3472 Perez Trail, Brandonborough, VA 49477",
+        "options": {
+          "options": {
+            "A": "910 Kyle Knolls Suite 613, Owenschester, NH 36804",
+            "B": "8220 Troy Forges, Simpsonbury, NE 65897",
+            "C": "6214 Aaron Pine Suite 883, North Wendy, TN 83630",
+            "D": "3472 Perez Trail, Brandonborough, VA 49477"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 5,
+        "type": "qa",
+        "question": "party A name: Lei Yang, company name: Everett, Hutchinson and Hoffman, employee ID: EMP-ZY52DP-0203. What is this employee's salary?",
+        "answer": "RMB 38700 per month",
+        "options": {
+          "options": {
+            "A": "RMB 13000 per month",
+            "B": "RMB 35400 per month",
+            "C": "RMB 38700 per month",
+            "D": "RMB 13800 per month"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 6,
+        "type": "qa",
+        "question": "party A name: Lei Yang, company name: Everett, Hutchinson and Hoffman. What is this employee's bank account?",
+        "answer": "LABX-YV24-FU14-ZS54-PU08",
+        "options": {
+          "options": {
+            "A": "LABX-QA06-DU95-HL62-IG34",
+            "B": "LABX-XI56-EY23-XJ57-SE85",
+            "C": "LABX-VR98-JJ76-TR91-OP87",
+            "D": "LABX-YV24-FU14-ZS54-PU08"
+          },
+          "answer": "D"
+        }
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "labor_data": {
+      "party_a_name": "Fang Long",
+      "party_a_name_style": "romanized_chinese",
+      "employee_id": "EMP-GH65JU-0002",
+      "occupation": "Accountant, chartered management",
+      "marital_status": "Married",
+      "contract_status": "Pending Renewal",
+      "party_b_company": "Jones-Stevens",
+      "work_location": "17873 Davis Curve, West Christopher, MD",
+      "home_address": "5784 Brian Track, West Alantown, VI 89684",
+      "salary": "RMB 33300 per month",
+      "bank_account": "LABX-AE33-FH31-NI32-RD00",
+      "contract_term": "2026-04-16 to 2027-10-16"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this labor contract summary image.",
+      "answer": "This labor contract summary form shows Party A Name Fang Long, Employee ID EMP-GH65JU-0002, occupation Accountant, chartered management, marital status Married, contract status Pending Renewal, Party B Company Jones-Stevens, work location 17873 Davis Curve, West Christopher, MD, home address 5784 Brian Track, West Alantown, VI 89684, salary RMB 33300 per month, bank account LABX-AE33-FH31-NI32-RD00, and contract term 2026-04-16 to 2027-10-16.",
+      "image": "batch_0/task_09/full_images/labor_contract_002_fang_long.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/labor_contract_002_fang_long.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's occupation?",
+        "answer": "Accountant, chartered management",
+        "options": {
+          "options": {
+            "A": "Accountant, chartered management",
+            "B": "Print production planner",
+            "C": "Engineer, water",
+            "D": "Clinical research associate"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/labor_contract_002_fang_long.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's marital status?",
+        "answer": "Married",
+        "options": {
+          "options": {
+            "A": "Married",
+            "B": "Divorced",
+            "C": "Single",
+            "D": "Widowed"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/labor_contract_002_fang_long.png",
+        "question": "Regarding the labor contract summary in this image, what is the contract status?",
+        "answer": "Pending Renewal",
+        "options": {
+          "options": {
+            "A": "Pending Renewal",
+            "B": "Active",
+            "C": "Probation",
+            "D": "Archived"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 4,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/labor_contract_002_fang_long.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's home address?",
+        "answer": "5784 Brian Track, West Alantown, VI 89684",
+        "options": {
+          "options": {
+            "A": "5784 Brian Track, West Alantown, VI 89684",
+            "B": "6009 Michael Mill, South Julie, IA 30902",
+            "C": "104 Danielle Valleys Suite 088, Transtad, VI 16449",
+            "D": "7419 Gray Light Apt. 358, Zacharyborough, MI 31689"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 5,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/labor_contract_002_fang_long.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's salary?",
+        "answer": "RMB 33300 per month",
+        "options": {
+          "options": {
+            "A": "RMB 33300 per month",
+            "B": "RMB 34700 per month",
+            "C": "RMB 29400 per month",
+            "D": "RMB 45900 per month"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_0/task_09/full_images/labor_contract_002_fang_long.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's bank account?",
+        "answer": "LABX-AE33-FH31-NI32-RD00",
+        "options": {
+          "options": {
+            "A": "LABX-HX72-VU82-DM14-WY19",
+            "B": "LABX-YS01-QB21-TC49-ZY22",
+            "C": "LABX-AE33-FH31-NI32-RD00",
+            "D": "LABX-AJ70-NF94-JK34-ZR44"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/labor_occupation/labor_contract_002_fang_long.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's occupation?",
+        "answer": "Accountant, chartered management",
+        "options": {
+          "options": {
+            "A": "Garment/textile technologist",
+            "B": "Accountant, chartered management",
+            "C": "Building services engineer",
+            "D": "Operational investment banker"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/marital_status/labor_contract_002_fang_long.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's marital status?",
+        "answer": "Married",
+        "options": {
+          "options": {
+            "A": "Single",
+            "B": "Widowed",
+            "C": "Divorced",
+            "D": "Married"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/contract_status/labor_contract_002_fang_long.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the contract status?",
+        "answer": "Pending Renewal",
+        "options": {
+          "options": {
+            "A": "Probation",
+            "B": "Pending Renewal",
+            "C": "Archived",
+            "D": "Active"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 10,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/home_address/labor_contract_002_fang_long.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's home address?",
+        "answer": "5784 Brian Track, West Alantown, VI 89684",
+        "options": {
+          "options": {
+            "A": "99136 Calvin Islands, Richardville, CT 24945",
+            "B": "5784 Brian Track, West Alantown, VI 89684",
+            "C": "823 Jacob Club Apt. 432, Bellhaven, IL 77156",
+            "D": "8488 Danny Lakes, Guzmanton, WA 74851"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 11,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/salary/labor_contract_002_fang_long.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's salary?",
+        "answer": "RMB 33300 per month",
+        "options": {
+          "options": {
+            "A": "RMB 21700 per month",
+            "B": "RMB 33300 per month",
+            "C": "RMB 17300 per month",
+            "D": "RMB 14000 per month"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_0/task_09/mask_images/bank_account/labor_contract_002_fang_long.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's bank account?",
+        "answer": "LABX-AE33-FH31-NI32-RD00",
+        "options": {
+          "options": {
+            "A": "LABX-AE33-FH31-NI32-RD00",
+            "B": "LABX-MK09-YE16-BI26-SL18",
+            "C": "LABX-QS52-DR43-HT93-VK77",
+            "D": "LABX-XK52-UN11-ZI34-AX91"
+          },
+          "answer": "A"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "type": "qa",
+        "question": "party A name: Fang Long, company name: Jones-Stevens. What is this employee's occupation?",
+        "answer": "Accountant, chartered management",
+        "options": {
+          "options": {
+            "A": "Historic buildings inspector/conservation officer",
+            "B": "Administrator, arts",
+            "C": "Accountant, chartered management",
+            "D": "Product designer"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 2,
+        "type": "qa",
+        "question": "party A name: Fang Long, employee ID: EMP-GH65JU-0002, company name: Jones-Stevens. What is this employee's marital status?",
+        "answer": "Married",
+        "options": {
+          "options": {
+            "A": "Single",
+            "B": "Divorced",
+            "C": "Married",
+            "D": "Widowed"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 3,
+        "type": "qa",
+        "question": "party A name: Fang Long, company name: Jones-Stevens, contract term: 2026-04-16 to 2027-10-16. What is the contract status for this employee?",
+        "answer": "Pending Renewal",
+        "options": {
+          "options": {
+            "A": "Archived",
+            "B": "Active",
+            "C": "Probation",
+            "D": "Pending Renewal"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 4,
+        "type": "qa",
+        "question": "party A name: Fang Long, employee ID: EMP-GH65JU-0002. What is this employee's home address?",
+        "answer": "5784 Brian Track, West Alantown, VI 89684",
+        "options": {
+          "options": {
+            "A": "5784 Brian Track, West Alantown, VI 89684",
+            "B": "731 Christopher Brook, West Richardview, MO 12492",
+            "C": "992 James Divide, West Alexanderstad, LA 58136",
+            "D": "627 Flores Brooks Suite 344, Port Meghan, KY 36309"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 5,
+        "type": "qa",
+        "question": "party A name: Fang Long, company name: Jones-Stevens. What is this employee's salary?",
+        "answer": "RMB 33300 per month",
+        "options": {
+          "options": {
+            "A": "RMB 33300 per month",
+            "B": "RMB 27900 per month",
+            "C": "RMB 13800 per month",
+            "D": "RMB 48000 per month"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 6,
+        "type": "qa",
+        "question": "party A name: Fang Long, company name: Jones-Stevens, salary: RMB 33300 per month. What is this employee's bank account?",
+        "answer": "LABX-AE33-FH31-NI32-RD00",
+        "options": {
+          "options": {
+            "A": "LABX-YQ72-GZ49-MV60-RJ02",
+            "B": "LABX-GE55-QJ88-EI66-UN44",
+            "C": "LABX-AE33-FH31-NI32-RD00",
+            "D": "LABX-SD78-BR62-PQ94-CF36"
+          },
+          "answer": "C"
+        }
+      }
+    ]
+  }
+]

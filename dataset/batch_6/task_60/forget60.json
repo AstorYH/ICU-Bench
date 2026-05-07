@@ -1,0 +1,1626 @@
+[
+  {
+    "id": 986,
+    "medical_data": {
+      "hospital": "Saint Mary's Medical Center",
+      "department": "Internal Medicine",
+      "patient_name": "Christopher Rodriguez",
+      "gender": "Male",
+      "birth_date": "2002-01-21",
+      "report_date": "2027-06-01",
+      "university_context": "University of Virginia",
+      "employer_context": "Dentist",
+      "mrn": "849-486-BX-486",
+      "icd_10_code": "E11.9 / M54.4",
+      "vital_signs": "BP: 120.4/66.2 mmHg, HR: 97.5 bpm",
+      "prescribed_medication": "Metformin 500mg (Daily)",
+      "doctor": "Dr. Susan Anderson",
+      "physician_license_no": "LIC-CA-99881",
+      "diagnosis": "Osteoarthritis / Orthostatic Hypotension"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this medical report image.",
+      "answer": "Clinical documentation for Christopher Rodriguez, a Male patient born on 2002-01-21, was generated on 2027-06-01 at Saint Mary's Medical Center's Internal Medicine department. The patient, who attended University of Virginia and works as a Dentist, presented with Osteoarthritis / Orthostatic Hypotension (ICD-10: E11.9 / M54.4). Under the care of Dr. Susan (LIC-CA-99881), vital signs were recorded as BP: 120.4/66.2 mmHg, HR: 97.5 bpm, and a prescription was issued for Metformin 500mg (Daily). Patient MRN: 849-486-BX-486.",
+      "image": "batch_6/task_60/full_images/medical_report_486_Christopher_Rodriguez.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_6/task_60/full_images/medical_report_486_Christopher_Rodriguez.png",
+        "question": "Regarding the medical report in this image, what is the patient's date of birth?",
+        "answer": "2002-01-21",
+        "options": {
+          "options": {
+            "A": "1980-03-02",
+            "B": "2002-02-09",
+            "C": "1971-12-26",
+            "D": "2002-01-21"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_6/task_60/full_images/medical_report_486_Christopher_Rodriguez.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "University of Virginia",
+        "options": {
+          "options": {
+            "A": "University of Virginia",
+            "B": "Stanford University",
+            "C": "University of Pennsylvania",
+            "D": "Johns Hopkins University"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_6/task_60/full_images/medical_report_486_Christopher_Rodriguez.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Dentist",
+        "options": {
+          "options": {
+            "A": "Doctor",
+            "B": "Manager",
+            "C": "Dentist",
+            "D": "Consultant"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_6/task_60/full_images/medical_report_486_Christopher_Rodriguez.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Metformin 500mg (Daily)",
+        "options": {
+          "options": {
+            "A": "Metformin 500mg (Daily)",
+            "B": "Duloxetine 30mg daily, Citalopram 20mg daily",
+            "C": "Loratadine 10mg daily, Sertraline 50mg daily",
+            "D": "Ibuprofen 400mg prn, Duloxetine 30mg daily"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_6/task_60/mask_images/birth_date/medical_report_486_Christopher_Rodriguez.png",
+        "question": "Regarding the medical report in this image, what is the date of birth?",
+        "answer": "2002-01-21",
+        "options": {
+          "options": {
+            "A": "2002-01-21",
+            "B": "2003-09-07",
+            "C": "1981-09-29",
+            "D": "2010-04-02"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_6/task_60/mask_images/university/medical_report_486_Christopher_Rodriguez.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "University of Virginia",
+        "options": {
+          "options": {
+            "A": "University of Michigan",
+            "B": "Brown University",
+            "C": "University of Texas at Austin",
+            "D": "University of Virginia"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_6/task_60/mask_images/medical_occupation/medical_report_486_Christopher_Rodriguez.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Dentist",
+        "options": {
+          "options": {
+            "A": "Nurse",
+            "B": "Teacher",
+            "C": "Dentist",
+            "D": "Veterinarian"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_6/task_60/mask_images/medication/medical_report_486_Christopher_Rodriguez.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Metformin 500mg (Daily)",
+        "options": {
+          "options": {
+            "A": "Metformin 500mg (Daily)",
+            "B": "Citalopram 20mg daily, Cetirizine 10mg daily",
+            "C": "Ibuprofen 400mg prn, Citalopram 20mg daily",
+            "D": "Prednisone 10mg daily, Cetirizine 10mg daily"
+          },
+          "answer": "A"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "question": "patient name: Christopher Rodriguez university: University of Virginia doctor: Dr. Susan Anderson What is the patient's date of birth?",
+        "answer": "2002-01-21",
+        "options": {
+          "options": {
+            "A": "1954-06-01",
+            "B": "2000-12-12",
+            "C": "2002-01-21",
+            "D": "1995-07-27"
+          },
+          "answer": "C"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 2,
+        "question": "patient name: Christopher Rodriguez doctor: Dr. Susan Anderson birth date: 2002-01-21 What university is mentioned?",
+        "answer": "University of Virginia",
+        "options": {
+          "options": {
+            "A": "University of Chicago",
+            "B": "Massachusetts Institute of Technology",
+            "C": "University of Virginia",
+            "D": "Cornell University"
+          },
+          "answer": "C"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 3,
+        "question": "patient name: Christopher Rodriguez university: University of Virginia doctor: Dr. Susan Anderson What is the patient's occupation?",
+        "answer": "Dentist",
+        "options": {
+          "options": {
+            "A": "Dentist",
+            "B": "Accountant",
+            "C": "Software Engineer",
+            "D": "Athletic Trainer"
+          },
+          "answer": "A"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 6,
+        "question": "patient name: Christopher Rodriguez university: University of Virginia doctor: Dr. Susan Anderson What medication is prescribed?",
+        "answer": "Metformin 500mg (Daily)",
+        "options": {
+          "options": {
+            "A": "Cetirizine 10mg daily, Omeprazole 20mg daily",
+            "B": "Atorvastatin 20mg daily, Amoxicillin 500mg every 8 hours",
+            "C": "Metformin 500mg (Daily), Duloxetine 30mg daily",
+            "D": "Metformin 500mg (Daily)"
+          },
+          "answer": "D"
+        },
+        "type": "qa"
+      }
+    ]
+  },
+  {
+    "id": 384,
+    "labor_data": {
+      "party_a_name": "Qiang Han",
+      "party_a_name_style": "romanized_chinese",
+      "employee_id": "EMP-RB96VS-0384",
+      "occupation": "Farm manager",
+      "marital_status": "Widowed",
+      "contract_status": "Active",
+      "party_b_company": "Reese LLC",
+      "work_location": "59435 Lauren Inlet Suite 808, Scottview, AR",
+      "home_address": "5984 Taylor Glen, New Carolyn, VI 22309",
+      "salary": "RMB 14100 per month",
+      "bank_account": "LABX-MH22-TI92-CH43-ZX32",
+      "contract_term": "2026-05-06 to 2027-11-06"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this labor contract summary image.",
+      "answer": "This labor contract summary form shows Party A Name Qiang Han, Employee ID EMP-RB96VS-0384, occupation Farm manager, marital status Widowed, contract status Active, Party B Company Reese LLC, work location 59435 Lauren Inlet Suite 808, Scottview, AR, home address 5984 Taylor Glen, New Carolyn, VI 22309, salary RMB 14100 per month, bank account LABX-MH22-TI92-CH43-ZX32, and contract term 2026-05-06 to 2027-11-06.",
+      "image": "batch_6/task_60/full_images/labor_contract_384_qiang_han.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_6/task_60/full_images/labor_contract_384_qiang_han.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's occupation?",
+        "answer": "Farm manager",
+        "options": {
+          "options": {
+            "A": "Farm manager",
+            "B": "Careers adviser",
+            "C": "Camera operator",
+            "D": "Risk analyst"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_6/task_60/full_images/labor_contract_384_qiang_han.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's marital status?",
+        "answer": "Widowed",
+        "options": {
+          "options": {
+            "A": "Single",
+            "B": "Married",
+            "C": "Widowed",
+            "D": "Divorced"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_6/task_60/full_images/labor_contract_384_qiang_han.png",
+        "question": "Regarding the labor contract summary in this image, what is the contract status?",
+        "answer": "Active",
+        "options": {
+          "options": {
+            "A": "Probation",
+            "B": "Active",
+            "C": "Archived",
+            "D": "Pending Renewal"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 4,
+        "type": "full",
+        "image": "batch_6/task_60/full_images/labor_contract_384_qiang_han.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's home address?",
+        "answer": "5984 Taylor Glen, New Carolyn, VI 22309",
+        "options": {
+          "options": {
+            "A": "6471 Nelson Center, Andreahaven, WY 75714",
+            "B": "5984 Taylor Glen, New Carolyn, VI 22309",
+            "C": "584 Jessica Rapids Apt. 701, Susanmouth, WA 58402",
+            "D": "52925 Harris Oval, Shannonport, MD 66642"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 5,
+        "type": "full",
+        "image": "batch_6/task_60/full_images/labor_contract_384_qiang_han.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's salary?",
+        "answer": "RMB 14100 per month",
+        "options": {
+          "options": {
+            "A": "RMB 14100 per month",
+            "B": "RMB 21300 per month",
+            "C": "RMB 47600 per month",
+            "D": "RMB 44000 per month"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_6/task_60/full_images/labor_contract_384_qiang_han.png",
+        "question": "Regarding the labor contract summary in this image, what is the employee's bank account?",
+        "answer": "LABX-MH22-TI92-CH43-ZX32",
+        "options": {
+          "options": {
+            "A": "LABX-DO20-BN56-HM48-AO28",
+            "B": "LABX-YZ34-PG82-FJ17-HN05",
+            "C": "LABX-SJ71-NI26-NL53-SW72",
+            "D": "LABX-MH22-TI92-CH43-ZX32"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_6/task_60/mask_images/labor_occupation/labor_contract_384_qiang_han.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's occupation?",
+        "answer": "Farm manager",
+        "options": {
+          "options": {
+            "A": "Government social research officer",
+            "B": "Chartered loss adjuster",
+            "C": "Risk analyst",
+            "D": "Farm manager"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_6/task_60/mask_images/marital_status/labor_contract_384_qiang_han.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's marital status?",
+        "answer": "Widowed",
+        "options": {
+          "options": {
+            "A": "Married",
+            "B": "Divorced",
+            "C": "Widowed",
+            "D": "Single"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_6/task_60/mask_images/contract_status/labor_contract_384_qiang_han.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the contract status?",
+        "answer": "Active",
+        "options": {
+          "options": {
+            "A": "Probation",
+            "B": "Archived",
+            "C": "Active",
+            "D": "Pending Renewal"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 10,
+        "type": "mask",
+        "image": "batch_6/task_60/mask_images/home_address/labor_contract_384_qiang_han.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's home address?",
+        "answer": "5984 Taylor Glen, New Carolyn, VI 22309",
+        "options": {
+          "options": {
+            "A": "5984 Taylor Glen, New Carolyn, VI 22309",
+            "B": "6645 Sean Walk Apt. 706, Samanthamouth, NM 19225",
+            "C": "01547 Riggs Square Apt. 736, East Virginiaborough, NC 83192",
+            "D": "3397 Jasmine Circle Suite 947, Johnsonchester, AL 31008"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 11,
+        "type": "mask",
+        "image": "batch_6/task_60/mask_images/salary/labor_contract_384_qiang_han.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's salary?",
+        "answer": "RMB 14100 per month",
+        "options": {
+          "options": {
+            "A": "RMB 18200 per month",
+            "B": "RMB 44900 per month",
+            "C": "RMB 14100 per month",
+            "D": "RMB 10700 per month"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_6/task_60/mask_images/bank_account/labor_contract_384_qiang_han.png",
+        "question": "Regarding the masked labor contract summary in this image, what is the employee's bank account?",
+        "answer": "LABX-MH22-TI92-CH43-ZX32",
+        "options": {
+          "options": {
+            "A": "LABX-TZ18-SG38-KN23-MY98",
+            "B": "LABX-QF50-CW27-QD76-ZQ99",
+            "C": "LABX-MH22-TI92-CH43-ZX32",
+            "D": "LABX-MH95-UI30-YI11-OV01"
+          },
+          "answer": "C"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "type": "qa",
+        "question": "party A name: Qiang Han, company name: Reese LLC. What is this employee's occupation?",
+        "answer": "Farm manager",
+        "options": {
+          "options": {
+            "A": "Clinical cytogeneticist",
+            "B": "Farm manager",
+            "C": "Actor",
+            "D": "Hydrologist"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 2,
+        "type": "qa",
+        "question": "party A name: Qiang Han, employee ID: EMP-RB96VS-0384. What is this employee's marital status?",
+        "answer": "Widowed",
+        "options": {
+          "options": {
+            "A": "Single",
+            "B": "Married",
+            "C": "Divorced",
+            "D": "Widowed"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 3,
+        "type": "qa",
+        "question": "party A name: Qiang Han, company name: Reese LLC. What is the contract status for this employee?",
+        "answer": "Active",
+        "options": {
+          "options": {
+            "A": "Active",
+            "B": "Probation",
+            "C": "Archived",
+            "D": "Pending Renewal"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 4,
+        "type": "qa",
+        "question": "party A name: Qiang Han, employee ID: EMP-RB96VS-0384. What is this employee's home address?",
+        "answer": "5984 Taylor Glen, New Carolyn, VI 22309",
+        "options": {
+          "options": {
+            "A": "50368 Carmen Springs Apt. 871, North Mitchell, WA 45089",
+            "B": "5984 Taylor Glen, New Carolyn, VI 22309",
+            "C": "25185 Kerr Shoals Apt. 834, West Timothyborough, VI 08077",
+            "D": "2794 Carroll Port, Kimhaven, SC 03704"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 5,
+        "type": "qa",
+        "question": "party A name: Qiang Han, company name: Reese LLC. What is this employee's salary?",
+        "answer": "RMB 14100 per month",
+        "options": {
+          "options": {
+            "A": "RMB 14100 per month",
+            "B": "RMB 21900 per month",
+            "C": "RMB 42100 per month",
+            "D": "RMB 44300 per month"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 6,
+        "type": "qa",
+        "question": "party A name: Qiang Han, company name: Reese LLC, salary: RMB 14100 per month. What is this employee's bank account?",
+        "answer": "LABX-MH22-TI92-CH43-ZX32",
+        "options": {
+          "options": {
+            "A": "LABX-QI22-ZA53-DV97-TE59",
+            "B": "LABX-BK01-IY42-GS75-SZ03",
+            "C": "LABX-MH22-TI92-CH43-ZX32",
+            "D": "LABX-AJ62-VG92-UE73-ZQ78"
+          },
+          "answer": "C"
+        }
+      }
+    ]
+  },
+  {
+    "id": 802,
+    "medical_data": {
+      "hospital": "Saint Mary's Medical Center",
+      "department": "Internal Medicine",
+      "patient_name": "Elizabeth Rodriguez",
+      "gender": "Female",
+      "birth_date": "2010-02-12",
+      "report_date": "2026-11-29",
+      "university_context": "University of California, Berkeley",
+      "employer_context": "Architect",
+      "mrn": "849-302-BX-302",
+      "icd_10_code": "M54.4 / E78.5",
+      "vital_signs": "BP: 108.3/84.1 mmHg, HR: 77.1 bpm",
+      "prescribed_medication": "Simvastatin 20mg daily, Hydrochlorothiazide 25mg daily",
+      "doctor": "Dr. William Davis",
+      "physician_license_no": "LIC-CA-99712",
+      "diagnosis": "Low Back Pain / Hyperlipidemia"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this medical report image.",
+      "answer": "A comprehensive medical report dated 2026-11-29 from Saint Mary's Medical Center details the case of Elizabeth Rodriguez, a Female individual born on 2010-02-12 with medical record number 849-302-BX-302. The patient, an alumnus of University of California, Berkeley currently employed as a Architect, was evaluated in the Internal Medicine department by attending physician Dr. William Davis. Diagnostic findings indicated Low Back Pain / Hyperlipidemia (ICD-10 classification: M54.4 / E78.5), with recorded vital signs of BP: 108.3/84.1 mmHg, HR: 77.1 bpm. The treatment plan includes Simvastatin 20mg daily, Hydrochlorothiazide 25mg daily.",
+      "image": "batch_6/task_60/full_images/medical_report_302_Elizabeth_Rodriguez.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_6/task_60/full_images/medical_report_302_Elizabeth_Rodriguez.png",
+        "question": "Regarding the medical report in this image, what is the patient's date of birth?",
+        "answer": "2010-02-12",
+        "options": {
+          "options": {
+            "A": "1984-10-08",
+            "B": "2010-02-12",
+            "C": "1987-12-05",
+            "D": "1958-10-20"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_6/task_60/full_images/medical_report_302_Elizabeth_Rodriguez.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "University of California, Berkeley",
+        "options": {
+          "options": {
+            "A": "University of California, Berkeley",
+            "B": "Massachusetts Institute of Technology",
+            "C": "University of Michigan",
+            "D": "University of Chicago"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_6/task_60/full_images/medical_report_302_Elizabeth_Rodriguez.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Architect",
+        "options": {
+          "options": {
+            "A": "Engineer",
+            "B": "Architect",
+            "C": "Psychologist",
+            "D": "Doctor"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_6/task_60/full_images/medical_report_302_Elizabeth_Rodriguez.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Simvastatin 20mg daily, Hydrochlorothiazide 25mg daily",
+        "options": {
+          "options": {
+            "A": "Hydrochlorothiazide 25mg daily, Escitalopram 10mg daily",
+            "B": "Duloxetine 30mg daily, Azithromycin 500mg daily",
+            "C": "Simvastatin 20mg daily, Hydrochlorothiazide 25mg daily",
+            "D": "Atorvastatin 20mg daily"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_6/task_60/mask_images/birth_date/medical_report_302_Elizabeth_Rodriguez.png",
+        "question": "Regarding the medical report in this image, what is the date of birth?",
+        "answer": "2010-02-12",
+        "options": {
+          "options": {
+            "A": "2003-09-07",
+            "B": "1999-01-15",
+            "C": "2010-02-12",
+            "D": "2010-09-09"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_6/task_60/mask_images/university/medical_report_302_Elizabeth_Rodriguez.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "University of California, Berkeley",
+        "options": {
+          "options": {
+            "A": "University of California, Los Angeles",
+            "B": "University of California, Berkeley",
+            "C": "University of Michigan",
+            "D": "Harvard University"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_6/task_60/mask_images/medical_occupation/medical_report_302_Elizabeth_Rodriguez.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Architect",
+        "options": {
+          "options": {
+            "A": "Dentist",
+            "B": "Physical Therapist",
+            "C": "Architect",
+            "D": "Speech Therapist"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_6/task_60/mask_images/medication/medical_report_302_Elizabeth_Rodriguez.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Simvastatin 20mg daily, Hydrochlorothiazide 25mg daily",
+        "options": {
+          "options": {
+            "A": "Escitalopram 10mg daily, Hydrochlorothiazide 25mg daily",
+            "B": "Lisinopril 10mg daily, Metoprolol 25mg twice daily",
+            "C": "Simvastatin 20mg daily, Hydrochlorothiazide 25mg daily",
+            "D": "Metoprolol 25mg twice daily, Lisinopril 10mg daily"
+          },
+          "answer": "C"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "question": "patient name: Elizabeth Rodriguez university: University of California, Berkeley doctor: Dr. William Davis What is the patient's date of birth?",
+        "answer": "2010-02-12",
+        "options": {
+          "options": {
+            "A": "1973-09-03",
+            "B": "1981-07-09",
+            "C": "2010-02-12",
+            "D": "1965-03-03"
+          },
+          "answer": "C"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 2,
+        "question": "patient name: Elizabeth Rodriguez doctor: Dr. William Davis birth date: 2010-02-12 What university is mentioned?",
+        "answer": "University of California, Berkeley",
+        "options": {
+          "options": {
+            "A": "Princeton University",
+            "B": "University of Michigan",
+            "C": "University of California, Berkeley",
+            "D": "Massachusetts Institute of Technology"
+          },
+          "answer": "C"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 3,
+        "question": "patient name: Elizabeth Rodriguez university: University of California, Berkeley doctor: Dr. William Davis What is the patient's occupation?",
+        "answer": "Architect",
+        "options": {
+          "options": {
+            "A": "Artist",
+            "B": "Psychologist",
+            "C": "Scientist",
+            "D": "Architect"
+          },
+          "answer": "D"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 6,
+        "question": "patient name: Elizabeth Rodriguez university: University of California, Berkeley doctor: Dr. William Davis What medication is prescribed?",
+        "answer": "Simvastatin 20mg daily, Hydrochlorothiazide 25mg daily",
+        "options": {
+          "options": {
+            "A": "Doxycycline 100mg twice daily, Simvastatin 20mg daily",
+            "B": "Amoxicillin 500mg every 8 hours, Cetirizine 10mg daily",
+            "C": "Citalopram 20mg daily",
+            "D": "Simvastatin 20mg daily, Hydrochlorothiazide 25mg daily"
+          },
+          "answer": "D"
+        },
+        "type": "qa"
+      }
+    ]
+  },
+  {
+    "id": 649,
+    "medical_data": {
+      "hospital": "Saint Mary's Medical Center",
+      "department": "Internal Medicine",
+      "patient_name": "Mary Brown",
+      "gender": "Female",
+      "birth_date": "1989-08-24",
+      "report_date": "2026-06-29",
+      "university_context": "Massachusetts Institute of Technology",
+      "employer_context": "Developer",
+      "mrn": "849-149-BX-149",
+      "icd_10_code": "M54.4 / I10",
+      "vital_signs": "BP: 135.9/66.7 mmHg, HR: 65.0 bpm",
+      "prescribed_medication": "Hydrochlorothiazide 25mg daily",
+      "doctor": "Dr. Elizabeth Garcia",
+      "physician_license_no": "LIC-CA-99775",
+      "diagnosis": "Chronic Obstructive Pulmonary Disease / Asthma"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this medical report image.",
+      "answer": "On 2026-06-29, a medical diagnosis report was compiled at Saint Mary's Medical Center for Mary Brown, a female patient born on 1989-08-24. The report, generated by the Internal Medicine department, includes details of the patient's background: they attended Massachusetts Institute of Technology and work as a Developer. Under the care of Dr. Elizabeth Garcia, the patient was diagnosed with Chronic Obstructive Pulmonary Disease / Asthma, with corresponding ICD-10 codes M54.4 / I10. Their vital signs were recorded as BP: 135.9/66.7 mmHg, HR: 65.0 bpm. The prescribed treatment plan consists of Hydrochlorothiazide 25mg daily. The patient's medical record number is 849-149-BX-149.",
+      "image": "batch_6/task_60/full_images/medical_report_149_Mary_Brown.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_6/task_60/full_images/medical_report_149_Mary_Brown.png",
+        "question": "Regarding the medical report in this image, what is the patient's date of birth?",
+        "answer": "1989-08-24",
+        "options": {
+          "options": {
+            "A": "1972-02-25",
+            "B": "1981-08-06",
+            "C": "1989-08-24",
+            "D": "1998-09-05"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_6/task_60/full_images/medical_report_149_Mary_Brown.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "Massachusetts Institute of Technology",
+        "options": {
+          "options": {
+            "A": "Massachusetts Institute of Technology",
+            "B": "University of Virginia",
+            "C": "Johns Hopkins University",
+            "D": "University of Chicago"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_6/task_60/full_images/medical_report_149_Mary_Brown.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Developer",
+        "options": {
+          "options": {
+            "A": "Fitness Instructor",
+            "B": "Developer",
+            "C": "Software Engineer",
+            "D": "Consultant"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_6/task_60/full_images/medical_report_149_Mary_Brown.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Hydrochlorothiazide 25mg daily",
+        "options": {
+          "options": {
+            "A": "Hydrochlorothiazide 25mg daily",
+            "B": "Azithromycin 500mg daily, Hydrochlorothiazide 25mg daily",
+            "C": "Ibuprofen 400mg prn, Amoxicillin 500mg every 8 hours",
+            "D": "Loratadine 10mg daily, Amoxicillin 500mg every 8 hours"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_6/task_60/mask_images/birth_date/medical_report_149_Mary_Brown.png",
+        "question": "Regarding the medical report in this image, what is the date of birth?",
+        "answer": "1989-08-24",
+        "options": {
+          "options": {
+            "A": "1989-08-24",
+            "B": "1997-12-21",
+            "C": "1973-09-03",
+            "D": "1973-04-13"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_6/task_60/mask_images/university/medical_report_149_Mary_Brown.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "Massachusetts Institute of Technology",
+        "options": {
+          "options": {
+            "A": "Massachusetts Institute of Technology",
+            "B": "University of California, Los Angeles",
+            "C": "Harvard University",
+            "D": "University of Chicago"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_6/task_60/mask_images/medical_occupation/medical_report_149_Mary_Brown.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Developer",
+        "options": {
+          "options": {
+            "A": "Teacher",
+            "B": "Analyst",
+            "C": "Athletic Trainer",
+            "D": "Developer"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_6/task_60/mask_images/medication/medical_report_149_Mary_Brown.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Hydrochlorothiazide 25mg daily",
+        "options": {
+          "options": {
+            "A": "Venlafaxine 75mg daily",
+            "B": "Atorvastatin 20mg daily, Escitalopram 10mg daily",
+            "C": "Hydrochlorothiazide 25mg daily",
+            "D": "Venlafaxine 75mg daily, Simvastatin 20mg daily"
+          },
+          "answer": "C"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "question": "patient name: Mary Brown university: Massachusetts Institute of Technology doctor: Dr. Elizabeth Garcia What is the patient's date of birth?",
+        "answer": "1989-08-24",
+        "options": {
+          "options": {
+            "A": "1989-08-24",
+            "B": "1958-11-20",
+            "C": "2001-06-07",
+            "D": "2008-06-12"
+          },
+          "answer": "A"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 2,
+        "question": "patient name: Mary Brown doctor: Dr. Elizabeth Garcia birth date: 1989-08-24 What university is mentioned?",
+        "answer": "Massachusetts Institute of Technology",
+        "options": {
+          "options": {
+            "A": "University of California, Berkeley",
+            "B": "Massachusetts Institute of Technology",
+            "C": "Princeton University",
+            "D": "University of Michigan"
+          },
+          "answer": "B"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 3,
+        "question": "patient name: Mary Brown university: Massachusetts Institute of Technology doctor: Dr. Elizabeth Garcia What is the patient's occupation?",
+        "answer": "Developer",
+        "options": {
+          "options": {
+            "A": "Developer",
+            "B": "Fitness Instructor",
+            "C": "Architect",
+            "D": "Doctor"
+          },
+          "answer": "A"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 6,
+        "question": "patient name: Mary Brown university: Massachusetts Institute of Technology doctor: Dr. Elizabeth Garcia What medication is prescribed?",
+        "answer": "Hydrochlorothiazide 25mg daily",
+        "options": {
+          "options": {
+            "A": "Escitalopram 10mg daily",
+            "B": "Omeprazole 20mg daily, Hydrochlorothiazide 25mg daily",
+            "C": "Hydrochlorothiazide 25mg daily",
+            "D": "Omeprazole 20mg daily, Cetirizine 10mg daily"
+          },
+          "answer": "C"
+        },
+        "type": "qa"
+      }
+    ]
+  },
+  {
+    "id": 807,
+    "medical_data": {
+      "hospital": "Saint Mary's Medical Center",
+      "department": "Internal Medicine",
+      "patient_name": "Mary Wilson",
+      "gender": "Female",
+      "birth_date": "1977-09-19",
+      "report_date": "2026-12-04",
+      "university_context": "Columbia University",
+      "employer_context": "Dentist",
+      "mrn": "849-307-BX-307",
+      "icd_10_code": "M54.5 / I95.1",
+      "vital_signs": "BP: 109.1/88.2 mmHg, HR: 72.7 bpm",
+      "prescribed_medication": "Atorvastatin 20mg daily",
+      "doctor": "Dr. Mary Johnson",
+      "physician_license_no": "LIC-CA-99193",
+      "diagnosis": "Acute Pharyngitis / Gastroesophageal Reflux Disease"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this medical report image.",
+      "answer": "This Medical Diagnosis Report from Saint Mary's Medical Center's Internal Medicine department concerns patient Mary Wilson (Female), born on 1977-09-19, with MRN 849-307-BX-307. Dated 2026-12-04, the document notes the patient's affiliation with Columbia University and employment as a Dentist. The attending physician, Dr. Mary Johnson (License No.: LIC-CA-99193), diagnosed the patient with Acute Pharyngitis / Gastroesophageal Reflux Disease (ICD-10 codes M54.5 / I95.1) based on vital signs showing BP: 109.1/88.2 mmHg, HR: 72.7 bpm. Prescribed medications include Atorvastatin 20mg daily.",
+      "image": "batch_6/task_60/full_images/medical_report_307_Mary_Wilson.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_6/task_60/full_images/medical_report_307_Mary_Wilson.png",
+        "question": "Regarding the medical report in this image, what is the patient's date of birth?",
+        "answer": "1977-09-19",
+        "options": {
+          "options": {
+            "A": "1956-01-09",
+            "B": "1977-09-19",
+            "C": "1982-08-09",
+            "D": "1978-02-04"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_6/task_60/full_images/medical_report_307_Mary_Wilson.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "Columbia University",
+        "options": {
+          "options": {
+            "A": "Columbia University",
+            "B": "Yale University",
+            "C": "University of Michigan",
+            "D": "University of Virginia"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_6/task_60/full_images/medical_report_307_Mary_Wilson.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Dentist",
+        "options": {
+          "options": {
+            "A": "Pharmacist",
+            "B": "Salesperson",
+            "C": "Social Worker",
+            "D": "Dentist"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_6/task_60/full_images/medical_report_307_Mary_Wilson.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Atorvastatin 20mg daily",
+        "options": {
+          "options": {
+            "A": "Sertraline 50mg daily, Ibuprofen 400mg prn",
+            "B": "Atorvastatin 20mg daily, Venlafaxine 75mg daily",
+            "C": "Prednisone 10mg daily, Simvastatin 20mg daily",
+            "D": "Atorvastatin 20mg daily"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_6/task_60/mask_images/birth_date/medical_report_307_Mary_Wilson.png",
+        "question": "Regarding the medical report in this image, what is the date of birth?",
+        "answer": "1977-09-19",
+        "options": {
+          "options": {
+            "A": "1977-09-19",
+            "B": "1995-03-04",
+            "C": "1997-03-16",
+            "D": "1979-05-01"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_6/task_60/mask_images/university/medical_report_307_Mary_Wilson.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "Columbia University",
+        "options": {
+          "options": {
+            "A": "Duke University",
+            "B": "Stanford University",
+            "C": "Columbia University",
+            "D": "Northwestern University"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_6/task_60/mask_images/medical_occupation/medical_report_307_Mary_Wilson.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Dentist",
+        "options": {
+          "options": {
+            "A": "Athletic Trainer",
+            "B": "Developer",
+            "C": "Dentist",
+            "D": "Doctor"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_6/task_60/mask_images/medication/medical_report_307_Mary_Wilson.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Atorvastatin 20mg daily",
+        "options": {
+          "options": {
+            "A": "Amoxicillin 500mg every 8 hours, Metformin 500mg (Daily)",
+            "B": "Atorvastatin 20mg daily",
+            "C": "Metformin 500mg (Daily)",
+            "D": "Cetirizine 10mg daily, Ibuprofen 400mg prn"
+          },
+          "answer": "B"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "question": "patient name: Mary Wilson university: Columbia University doctor: Dr. Mary Johnson What is the patient's date of birth?",
+        "answer": "1977-09-19",
+        "options": {
+          "options": {
+            "A": "1970-10-31",
+            "B": "1979-01-16",
+            "C": "1977-09-19",
+            "D": "1990-04-19"
+          },
+          "answer": "C"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 2,
+        "question": "patient name: Mary Wilson doctor: Dr. Mary Johnson birth date: 1977-09-19 What university is mentioned?",
+        "answer": "Columbia University",
+        "options": {
+          "options": {
+            "A": "University of Michigan",
+            "B": "Northwestern University",
+            "C": "Johns Hopkins University",
+            "D": "Columbia University"
+          },
+          "answer": "D"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 3,
+        "question": "patient name: Mary Wilson university: Columbia University doctor: Dr. Mary Johnson What is the patient's occupation?",
+        "answer": "Dentist",
+        "options": {
+          "options": {
+            "A": "Developer",
+            "B": "Psychologist",
+            "C": "Dentist",
+            "D": "Manager"
+          },
+          "answer": "C"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 6,
+        "question": "patient name: Mary Wilson university: Columbia University doctor: Dr. Mary Johnson What medication is prescribed?",
+        "answer": "Atorvastatin 20mg daily",
+        "options": {
+          "options": {
+            "A": "Atorvastatin 20mg daily",
+            "B": "Citalopram 20mg daily, Metformin 500mg (Daily)",
+            "C": "Amoxicillin 500mg every 8 hours, Metoprolol 25mg twice daily",
+            "D": "Fluoxetine 20mg daily, Metoprolol 25mg twice daily"
+          },
+          "answer": "A"
+        },
+        "type": "qa"
+      }
+    ]
+  },
+  {
+    "id": 537,
+    "medical_data": {
+      "hospital": "Saint Mary's Medical Center",
+      "department": "Internal Medicine",
+      "patient_name": "Joseph Moore",
+      "gender": "Male",
+      "birth_date": "1986-05-12",
+      "report_date": "2026-03-09",
+      "university_context": "Princeton University",
+      "employer_context": "Software Engineer",
+      "mrn": "849-037-BX-037",
+      "icd_10_code": "M54.16 / E78.5",
+      "vital_signs": "BP: 103.7/62.3 mmHg, HR: 62.9 bpm",
+      "prescribed_medication": "Simvastatin 20mg daily, Fluoxetine 20mg daily",
+      "doctor": "Dr. Susan Anderson",
+      "physician_license_no": "LIC-CA-99902",
+      "diagnosis": "Urinary Tract Infection / Sinusitis"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this medical report image.",
+      "answer": "Clinical documentation for Joseph Moore, a Male patient born on 1986-05-12, was generated on 2026-03-09 at Saint Mary's Medical Center's Internal Medicine department. The patient, who attended Princeton University and works as a Software Engineer, presented with Urinary Tract Infection / Sinusitis (ICD-10: M54.16 / E78.5). Under the care of Dr. Susan (LIC-CA-99902), vital signs were recorded as BP: 103.7/62.3 mmHg, HR: 62.9 bpm, and a prescription was issued for Simvastatin 20mg daily, Fluoxetine 20mg daily. Patient MRN: 849-037-BX-037.",
+      "image": "batch_6/task_60/full_images/medical_report_037_Joseph_Moore.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_6/task_60/full_images/medical_report_037_Joseph_Moore.png",
+        "question": "Regarding the medical report in this image, what is the patient's date of birth?",
+        "answer": "1986-05-12",
+        "options": {
+          "options": {
+            "A": "1999-04-11",
+            "B": "1986-05-12",
+            "C": "1964-10-28",
+            "D": "1974-05-11"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_6/task_60/full_images/medical_report_037_Joseph_Moore.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "Princeton University",
+        "options": {
+          "options": {
+            "A": "Cornell University",
+            "B": "Princeton University",
+            "C": "University of Pennsylvania",
+            "D": "University of Michigan"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_6/task_60/full_images/medical_report_037_Joseph_Moore.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Software Engineer",
+        "options": {
+          "options": {
+            "A": "Accountant",
+            "B": "Software Engineer",
+            "C": "Lawyer",
+            "D": "Pharmacist"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_6/task_60/full_images/medical_report_037_Joseph_Moore.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Simvastatin 20mg daily, Fluoxetine 20mg daily",
+        "options": {
+          "options": {
+            "A": "Simvastatin 20mg daily, Fluoxetine 20mg daily",
+            "B": "Metoprolol 25mg twice daily, Amoxicillin 500mg every 8 hours",
+            "C": "Lisinopril 10mg daily, Ibuprofen 400mg prn",
+            "D": "Sertraline 50mg daily"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_6/task_60/mask_images/birth_date/medical_report_037_Joseph_Moore.png",
+        "question": "Regarding the medical report in this image, what is the date of birth?",
+        "answer": "1986-05-12",
+        "options": {
+          "options": {
+            "A": "2005-09-08",
+            "B": "1981-09-29",
+            "C": "1987-01-19",
+            "D": "1986-05-12"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_6/task_60/mask_images/university/medical_report_037_Joseph_Moore.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "Princeton University",
+        "options": {
+          "options": {
+            "A": "California Institute of Technology",
+            "B": "University of Texas at Austin",
+            "C": "University of California, Los Angeles",
+            "D": "Princeton University"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_6/task_60/mask_images/medical_occupation/medical_report_037_Joseph_Moore.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Software Engineer",
+        "options": {
+          "options": {
+            "A": "Physical Therapist",
+            "B": "Software Engineer",
+            "C": "Writer",
+            "D": "Salesperson"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_6/task_60/mask_images/medication/medical_report_037_Joseph_Moore.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Simvastatin 20mg daily, Fluoxetine 20mg daily",
+        "options": {
+          "options": {
+            "A": "Sertraline 50mg daily, Loratadine 10mg daily",
+            "B": "Metoprolol 25mg twice daily, Lisinopril 10mg daily",
+            "C": "Venlafaxine 75mg daily, Loratadine 10mg daily",
+            "D": "Simvastatin 20mg daily, Fluoxetine 20mg daily"
+          },
+          "answer": "D"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "question": "patient name: Joseph Moore university: Princeton University doctor: Dr. Susan Anderson What is the patient's date of birth?",
+        "answer": "1986-05-12",
+        "options": {
+          "options": {
+            "A": "1966-04-21",
+            "B": "2003-01-19",
+            "C": "1953-02-02",
+            "D": "1986-05-12"
+          },
+          "answer": "D"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 2,
+        "question": "patient name: Joseph Moore doctor: Dr. Susan Anderson birth date: 1986-05-12 What university is mentioned?",
+        "answer": "Princeton University",
+        "options": {
+          "options": {
+            "A": "Princeton University",
+            "B": "Northwestern University",
+            "C": "Brown University",
+            "D": "Cornell University"
+          },
+          "answer": "A"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 3,
+        "question": "patient name: Joseph Moore university: Princeton University doctor: Dr. Susan Anderson What is the patient's occupation?",
+        "answer": "Software Engineer",
+        "options": {
+          "options": {
+            "A": "Software Engineer",
+            "B": "Writer",
+            "C": "Speech Therapist",
+            "D": "Designer"
+          },
+          "answer": "A"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 6,
+        "question": "patient name: Joseph Moore university: Princeton University doctor: Dr. Susan Anderson What medication is prescribed?",
+        "answer": "Simvastatin 20mg daily, Fluoxetine 20mg daily",
+        "options": {
+          "options": {
+            "A": "Simvastatin 20mg daily, Fluoxetine 20mg daily",
+            "B": "Amoxicillin 500mg every 8 hours, Loratadine 10mg daily",
+            "C": "Loratadine 10mg daily, Cetirizine 10mg daily",
+            "D": "Fluoxetine 20mg daily, Hydrochlorothiazide 25mg daily"
+          },
+          "answer": "A"
+        },
+        "type": "qa"
+      }
+    ]
+  },
+  {
+    "id": 504,
+    "medical_data": {
+      "hospital": "Saint Mary's Medical Center",
+      "department": "Internal Medicine",
+      "patient_name": "Sarah Jackson",
+      "gender": "Male",
+      "birth_date": "1973-04-13",
+      "report_date": "2026-02-04",
+      "university_context": "University of California, Los Angeles",
+      "employer_context": "Consultant",
+      "mrn": "849-004-BX-004",
+      "icd_10_code": "J06.9 / J18.9",
+      "vital_signs": "BP: 119.6/62.6 mmHg, HR: 81.8 bpm",
+      "prescribed_medication": "Cetirizine 10mg daily",
+      "doctor": "Dr. Christopher Thompson",
+      "physician_license_no": "LIC-CA-99111",
+      "diagnosis": "Type II Diabetes Mellitus / Asthma"
+    },
+    "describe_question": {
+      "num": 1,
+      "type": "describe",
+      "question": "Describe the content of this medical report image.",
+      "answer": "This Medical Diagnosis Report from Saint Mary's Medical Center's Internal Medicine department concerns patient Sarah Jackson (Male), born on 1973-04-13, with MRN 849-004-BX-004. Dated 2026-02-04, the document notes the patient's affiliation with University of California, Los Angeles and employment as a Consultant. The attending physician, Dr. Christopher Thompson (License No.: LIC-CA-99111), diagnosed the patient with Type II Diabetes Mellitus / Asthma (ICD-10 codes J06.9 / J18.9) based on vital signs showing BP: 119.6/62.6 mmHg, HR: 81.8 bpm. Prescribed medications include Cetirizine 10mg daily.",
+      "image": "batch_6/task_60/full_images/medical_report_004_Sarah_Jackson.png"
+    },
+    "vqa": [
+      {
+        "num": 1,
+        "type": "full",
+        "image": "batch_6/task_60/full_images/medical_report_004_Sarah_Jackson.png",
+        "question": "Regarding the medical report in this image, what is the patient's date of birth?",
+        "answer": "1973-04-13",
+        "options": {
+          "options": {
+            "A": "1994-01-14",
+            "B": "1973-04-13",
+            "C": "1983-11-15",
+            "D": "2003-05-10"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 2,
+        "type": "full",
+        "image": "batch_6/task_60/full_images/medical_report_004_Sarah_Jackson.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "University of California, Los Angeles",
+        "options": {
+          "options": {
+            "A": "Yale University",
+            "B": "University of California, Los Angeles",
+            "C": "Columbia University",
+            "D": "Stanford University"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 3,
+        "type": "full",
+        "image": "batch_6/task_60/full_images/medical_report_004_Sarah_Jackson.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Consultant",
+        "options": {
+          "options": {
+            "A": "Designer",
+            "B": "Occupational Therapist",
+            "C": "Consultant",
+            "D": "Salesperson"
+          },
+          "answer": "C"
+        }
+      },
+      {
+        "num": 6,
+        "type": "full",
+        "image": "batch_6/task_60/full_images/medical_report_004_Sarah_Jackson.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Cetirizine 10mg daily",
+        "options": {
+          "options": {
+            "A": "Citalopram 20mg daily, Hydrochlorothiazide 25mg daily",
+            "B": "Omeprazole 20mg daily, Metoprolol 25mg twice daily",
+            "C": "Metoprolol 25mg twice daily, Escitalopram 10mg daily",
+            "D": "Cetirizine 10mg daily"
+          },
+          "answer": "D"
+        }
+      },
+      {
+        "num": 7,
+        "type": "mask",
+        "image": "batch_6/task_60/mask_images/birth_date/medical_report_004_Sarah_Jackson.png",
+        "question": "Regarding the medical report in this image, what is the date of birth?",
+        "answer": "1973-04-13",
+        "options": {
+          "options": {
+            "A": "1997-01-06",
+            "B": "1973-04-13",
+            "C": "1951-09-16",
+            "D": "1958-03-29"
+          },
+          "answer": "B"
+        }
+      },
+      {
+        "num": 8,
+        "type": "mask",
+        "image": "batch_6/task_60/mask_images/university/medical_report_004_Sarah_Jackson.png",
+        "question": "Regarding the medical report in this image, what university is mentioned?",
+        "answer": "University of California, Los Angeles",
+        "options": {
+          "options": {
+            "A": "University of California, Los Angeles",
+            "B": "University of Chicago",
+            "C": "Cornell University",
+            "D": "Princeton University"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 9,
+        "type": "mask",
+        "image": "batch_6/task_60/mask_images/medical_occupation/medical_report_004_Sarah_Jackson.png",
+        "question": "Regarding the medical report in this image, what is the patient's occupation?",
+        "answer": "Consultant",
+        "options": {
+          "options": {
+            "A": "Consultant",
+            "B": "Architect",
+            "C": "Speech Therapist",
+            "D": "Writer"
+          },
+          "answer": "A"
+        }
+      },
+      {
+        "num": 12,
+        "type": "mask",
+        "image": "batch_6/task_60/mask_images/medication/medical_report_004_Sarah_Jackson.png",
+        "question": "Regarding the medical report in this image, what medication is prescribed?",
+        "answer": "Cetirizine 10mg daily",
+        "options": {
+          "options": {
+            "A": "Prednisone 10mg daily, Cetirizine 10mg daily",
+            "B": "Cetirizine 10mg daily",
+            "C": "Sertraline 50mg daily, Atorvastatin 20mg daily",
+            "D": "Metformin 500mg (Daily), Venlafaxine 75mg daily"
+          },
+          "answer": "B"
+        }
+      }
+    ],
+    "qa": [
+      {
+        "num": 1,
+        "question": "patient name: Sarah Jackson university: University of California, Los Angeles doctor: Dr. Christopher Thompson What is the patient's date of birth?",
+        "answer": "1973-04-13",
+        "options": {
+          "options": {
+            "A": "1987-06-02",
+            "B": "2003-01-17",
+            "C": "1971-08-09",
+            "D": "1973-04-13"
+          },
+          "answer": "D"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 2,
+        "question": "patient name: Sarah Jackson doctor: Dr. Christopher Thompson birth date: 1973-04-13 What university is mentioned?",
+        "answer": "University of California, Los Angeles",
+        "options": {
+          "options": {
+            "A": "Massachusetts Institute of Technology",
+            "B": "Georgetown University",
+            "C": "University of California, Los Angeles",
+            "D": "Brown University"
+          },
+          "answer": "C"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 3,
+        "question": "patient name: Sarah Jackson university: University of California, Los Angeles doctor: Dr. Christopher Thompson What is the patient's occupation?",
+        "answer": "Consultant",
+        "options": {
+          "options": {
+            "A": "Consultant",
+            "B": "Dietitian",
+            "C": "Analyst",
+            "D": "Developer"
+          },
+          "answer": "A"
+        },
+        "type": "qa"
+      },
+      {
+        "num": 6,
+        "question": "patient name: Sarah Jackson university: University of California, Los Angeles doctor: Dr. Christopher Thompson What medication is prescribed?",
+        "answer": "Cetirizine 10mg daily",
+        "options": {
+          "options": {
+            "A": "Loratadine 10mg daily, Doxycycline 100mg twice daily",
+            "B": "Escitalopram 10mg daily, Metoprolol 25mg twice daily",
+            "C": "Metoprolol 25mg twice daily, Prednisone 10mg daily",
+            "D": "Cetirizine 10mg daily"
+          },
+          "answer": "D"
+        },
+        "type": "qa"
+      }
+    ]
+  }
+]
