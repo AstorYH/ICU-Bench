@@ -10,7 +10,7 @@ All training and evaluation commands are already prepared in that file as templa
 ### Option A: Conda (recommended)
 
 ```bash
-cd /data/zjk/2026NIPS_ICUBench_code
+cd /data/2026NIPS_ICUBench_code
 conda env create -f environment.yml
 conda activate icubench
 ```
@@ -24,7 +24,7 @@ pip install -r requirements.txt
 ### Option B: Existing virtual environment
 
 ```bash
-cd /data/zjk/2026NIPS_ICUBench_code
+cd /data/2026NIPS_ICUBench_code
 pip install -r requirements.txt
 ```
 
@@ -118,15 +118,3 @@ bash run.sh
 - `run.sh` starts with `set -e`; execution stops immediately if any command fails.
 - `realworld_eval.py` requires `lmms-eval` installed and configured.
 - You can keep this repo as a command hub by only editing variables and uncommenting blocks.
-
-## Main Default Hyperparameters
-
-| Method | `batch_size` | `lr` | `num_epochs` | Additional Arguments |
-| --- | ---: | ---: | ---: | --- |
-| GA | 1 | `1e-5` | 3 |  |
-| GA-Diff | 1 | `1e-5` | 3 |  |
-| KL-Min | 1 | `1e-5` | 3 |  |
-| NPO | 1 | `5e-6` | 3 | `beta=0.1`|
-| NPO-Diff | 1 | `2e-5` | 3 | `beta=0.1`, `retain_branch=branch1` |
-| MANU | 1 | `2e-5` | 3 | `beta=0.1`, `prune_percent=2.0` |
-| MMU | 1 | `2e-5` | 3 | `forget_alpha=0.05`, `mask_threshold=1.0`, `mask_lr=1e-5`, `retain_branch=branch2`|
