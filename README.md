@@ -2,6 +2,12 @@
 
 This repository provides the dataset and experimental code for the paper **"ICU-Bench: Benchmarking Continual Unlearning in Multimodal Large Language Models"**.
 
+Our vanilla model checkpoints are released on Hugging Face:
+
+https://huggingface.co/MaeVivy/ICU_Bench-Qwen2-VL-7B
+
+https://huggingface.co/MaeVivy/ICU_Bench-llava-1.5-7B
+
 This repository uses a single entry script: `run.sh`.
 All training and evaluation commands are already prepared in that file as templates.
 
